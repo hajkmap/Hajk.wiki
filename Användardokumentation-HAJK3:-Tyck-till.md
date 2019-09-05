@@ -8,4 +8,11 @@ Formuläret som användaren klickar sig igenom kan bestå av en eller flera sido
 
 
 ## Administration
-Test
+Som grund till formuläret används en av de redigeringstjänster som man sätter upp separat i editeringspluginet. Läs mer i avsnittet för editering för dokumentation av detta.
+
+Här nedan förklaras de plugin-specifika inställningar som ställs in i HAJK:s administrationsgränsnitt.
+#### Visa tacksida
+Bockas i för att en avslutande sida ska dyka upp efter man tryckt på Skicka-knappen sist i formuläret. Innehållet i tacksidan definieras i rutan "Text för tacksida". Ren text fylls i och det går att använda sig av viss html i form av < img >-taggar för bilder och < h1 >-taggar för rubriker.
+
+#### Redigeringstjänst
+Här väljs vilken redigeringstjänst som formuläret ska vara kopplat till. När man valt en tjänst visas de attribut som finns i redigeringstjänsten under "Editerbara fält". Dessa attribut kan sedan användas när man definierar formulären.
