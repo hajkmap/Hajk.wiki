@@ -1,4 +1,4 @@
 Welcome to the Hajk wiki!
 
-# Innehåll
+## Innehåll
 [[Användardokumentation HAJK3|Användardokumentation HAJK3: Innehåll]]
