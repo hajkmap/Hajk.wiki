@@ -1,4 +1,6 @@
+[Administration](#administration)
+
 ## Användargränssnitt
 Test
-## Administration
+(##Administration)
 Test
