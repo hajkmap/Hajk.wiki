@@ -1,3 +1,7 @@
+Dokumentationen är inte färdigställd, mer info om vilka kapitel som är klara:<br>
+[[Status på färdigställande av dokumentation|Användardokumentation HAJK3: Status]]
+
+
 ## Innehållsförteckning
 * [[Lagerhantering|Användardokumentation HAJK3: Lagerhantering]]
 * [[Sök|Användardokumentation HAJK3: Sök]]
