@@ -1,0 +1,18 @@
+| Kapitel  | Ansvarig | Färdigställd |
+| ------------- | ------------- | --------- |
+| Lagerhantering  | | |
+| Sök  | | |
+| Utskrift  | | |
+| Rita och mät  | | |
+| Infoklick | | |
+| Mät  | | |
+| Editering  | | |
+| Google Street View  | | |
+| Länk till kartan | | |
+| Skapa buffertzon  | | |
+| Dokumenthanterare (ÖP-funktionalitet)  | | |
+| Navigation  | | |
+| Om kartan | | |
+| Snabbval  | | |
+| Visa min position  | | |
+| Tyck till  | Kungsbacka | X |
