@@ -12,7 +12,10 @@ Som grund till formuläret används en av de redigeringstjänster som man sätte
 
 Här nedan förklaras de plugin-specifika inställningar som ställs in i HAJK:s administrationsgränsnitt.
 #### Visa tacksida
-Bockas i för att en avslutande sida ska dyka upp efter man tryckt på Skicka-knappen sist i formuläret. Innehållet i tacksidan definieras i rutan "Text för tacksida". Ren text fylls i och det går att använda sig av viss html i form av < img >-taggar för bilder och < h1 >-taggar för rubriker.
+Bockas i för att en avslutande sida ska dyka upp efter man tryckt på Skicka-knappen sist i formuläret. Innehållet i tacksidan definieras i rutan "Text för tacksida". Ren text fylls i och det går att använda sig av viss html i form av `<img>`-taggar för bilder och `<h>`-taggar för rubriker.
 
 #### Redigeringstjänst
 Här väljs vilken redigeringstjänst som formuläret ska vara kopplat till. När man valt en tjänst visas de attribut som finns i redigeringstjänsten under "Editerbara fält". Dessa attribut kan sedan användas när man definierar formulären.
+
+#### Formulär
+Här skapas själva formuläret. Valfritt antal sidor kan läggas till och flyttas runt genom att ta tag i dem och dra dem upp och ner bland de tillagda formulärsidorna. Det går att skriva in ren text, samt använda sig av `<h>`-taggar för att skapa rubriker i texten. För att lägga till indatafält skriver man `<div field="alder" label="Ålder"></div>  `, där field hänvisar till ett attribut i den redigeringstjänst som man valt ska användas till formuläret. Vilken typ av indatafält det blir (flerval, lista m.fl.) baseras på vad som är inställt för attributet under redigeringstjänstens inställningar. 
