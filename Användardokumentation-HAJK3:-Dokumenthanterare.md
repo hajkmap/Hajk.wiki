@@ -3,6 +3,42 @@
 Dokumenthanteraren gör det möjligt att lägga till utförliga texter och koppla dessa ett kartbokmärke. Det går att skapa flera dokument men en karta kan endast ha ett dokument.
 
 ## Användargränssnitt
-Test
+
+Klicka på knappen **Skapa nytt dokument**.
+
+Fyll i namn på dokumentet. Namnet får inte innehålla åäö, specialtecken eller mellanslag. Det går inte heller att mata in dessa tecken i formuläret.
+Välj därefter vilken karta som dokumentet skall kopplas till. Det går att koppla flera dokument till samma karta, men ett kan vara aktiverat åt gången. Gå till fliken Kartinställningar > Verktyg > Dokumenthanterare för att välja aktivt dokument.
+
+Klicka på knappen Lägg till kapitel för att lägga till en ny rubrik. 
+
+Ange därefter ett namn på kapitlet, tryck sedan på OK för att verkställa.
+
+Kapitlet läggs då till i listan över kapitel. I startläget är kapitlet i infällt läge. För att expandera kapitlet för att läsa/redigera text så tryck på kapitelnamnet eller pilen bredvid.
+
+När ett kapitel är expanderat går det att redigera och läsa text. Tryck på knappen Redigera text för att aktivera redigeringsläget.
+
+Skriv text och använd formateringsknapparna för att styra formatering och layout.
+Bilder läggs till genom att trycka på knappen men en bild-ikon. 
+Ange därefter en URL till bilden. Ställ markören på den plats i dokumentet som bilden skall klistras in och tryck på Lägg till. För att avbryta, tryck på bild-ikonen igen.
+
+Det går även att klistra in text från Word. Grundläggande formatering bibehålls så som rubrik, fet, kursiv osv. 
+Bilder kräver ett extra handgrepp för att komma med. Word lagrar bilder internt, så även om bilden refererar till en länk som håller word en lokal kopia. För att komma runt detta problem så högerklicka på bilder och välj Formatera bild.  Välj därefter den tredje fliken i dialogrutan och ange webbadressen till bilden i fältet Description. Då kommer bilden att läsas från den adressen när den klistras in. Bilder kommer att läsas från källan i originalstorlek och anpassas efter användarens skärmstorlek, därför kommer inte layoutformatering för text och bild inte ha någon effekt när det överförs från Word.
+
+Ordningen för kapitel ändras med pil-ikonerna.
+
+Tryck på knappen Flytta för att flytta ett kapitel till ett annat kapitel, även kapitlets eventuella underkapitel kommer att flyttas med.
+
+Klicka på det kapitel dit du vill att aktuellt kapitel skall flyttas.
+
+Underkapitel läggs till ett kapitel och syns efter kapitlets text-del.
+Kapitel kan kopplas till en karta genom att trycka på knappen Kartinställningar och sedan välja de lager som ska vara synliga i kartan.
+
+Markera de lager som skall vara synliga i kartan och ställ in zoomnivå och placering. Dessa inställningar kommer göra så att vald kartbild blir ett bokmärke till det kapitlet. På samma sätt kommer kapitlet att vara en länkas till de lager där det förekommer. Ett kartskikt kan alltså förekomma i flera kapitel. Har kapitlet ingen karta så visas heller ingen bokmärkeslänk. Nedan visas en bild där kapitlet Riksintresse har en bokmärkeslänk.
+
+Byt namn på ett kapitel genom att trycka på knappen Byt namn, ange därefter nytt namn för kapitlet och tryck på OK.
+
+Tryck på knappen Ta bort för att radera kapitlet. 
+OBS! När ett kapitel raderas försvinner också dess underkapitel.
+
 ## Administration
 Test
