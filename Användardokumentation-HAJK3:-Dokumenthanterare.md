@@ -6,8 +6,14 @@ Dokumenthanteraren gör det möjligt att lägga till utförliga texter och koppl
 
 Klicka på knappen **Skapa nytt dokument**.
 
+![Bild på knappen Skapa nytt dokument](https://user-images.githubusercontent.com/54808837/65250121-59350380-daf5-11e9-8e37-a265cab5c1e1.png)
+
 Fyll i namn på dokumentet. Namnet får inte innehålla åäö, specialtecken eller mellanslag. Det går inte heller att mata in dessa tecken i formuläret.
+
+![Bild på indatafält för namn på dokumentet.](https://user-images.githubusercontent.com/54808837/65250133-63570200-daf5-11e9-8873-f4f09dcc6bfa.png)
+
 Välj därefter vilken karta som dokumentet skall kopplas till. Det går att koppla flera dokument till samma karta, men ett kan vara aktiverat åt gången. Gå till fliken Kartinställningar > Verktyg > Dokumenthanterare för att välja aktivt dokument.
+![Bild på verktygsmenyer för Dokumenthanterare och val av dokument.](https://user-images.githubusercontent.com/54808837/65250169-71a51e00-daf5-11e9-9819-0ce8b7885401.png)
 
 Klicka på knappen Lägg till kapitel för att lägga till en ny rubrik. 
 
