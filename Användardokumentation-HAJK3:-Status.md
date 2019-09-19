@@ -10,7 +10,7 @@
 | Google Street View  | | |
 | Länk till kartan | | |
 | Skapa buffertzon  | Kungsbacka | |
-| Dokumenthanterare (ÖP-funktionalitet)  | | |
+| Dokumenthanterare (ÖP-funktionalitet)  | Uddevalla | |
 | Navigation  | | |
 | Om kartan | | |
 | Snabbval  | | |
