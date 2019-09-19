@@ -16,14 +16,24 @@ Välj därefter vilken karta som dokumentet skall kopplas till. Det går att kop
 ![Bild på verktygsmenyer för Dokumenthanterare och val av dokument.](https://user-images.githubusercontent.com/54808837/65250169-71a51e00-daf5-11e9-9819-0ce8b7885401.png)
 
 Klicka på knappen Lägg till kapitel för att lägga till en ny rubrik. 
-
 Ange därefter ett namn på kapitlet, tryck sedan på OK för att verkställa.
 
-Kapitlet läggs då till i listan över kapitel. I startläget är kapitlet i infällt läge. För att expandera kapitlet för att läsa/redigera text så tryck på kapitelnamnet eller pilen bredvid.
+![Bild på indatafält för att ange namn på kapitel](![image](https://user-images.githubusercontent.com/54808837/65252266-f2b1e480-daf8-11e9-9a76-ed4bff292a30.png))
 
-När ett kapitel är expanderat går det att redigera och läsa text. Tryck på knappen Redigera text för att aktivera redigeringsläget.
+Kapitlet läggs då till i listan över kapitel. I startläget är kapitlet i infällt läge.
+
+![Bild på startläge för kapitel i infäll läge.](![image](https://user-images.githubusercontent.com/54808837/65252283-f9405c00-daf8-11e9-9b82-cdc306b0e16b.png)) 
+
+För att expandera kapitlet för att läsa/redigera text så tryck på kapitelnamnet eller pilen bredvid.
+
+När ett kapitel är expanderat går det att redigera och läsa text. Tryck på knappen **Redigera text** för att aktivera redigeringsläget.
+
+![Bild på kapitel i expanderat läge.](![image](https://user-images.githubusercontent.com/54808837/65252297-ffced380-daf8-11e9-8128-7875bef45e74.png))
 
 Skriv text och använd formateringsknapparna för att styra formatering och layout.
+
+![Bild på Redigering av text.](![image](https://user-images.githubusercontent.com/54808837/65252851-f4c87300-daf9-11e9-8065-6efe5f197571.png))
+
 Bilder läggs till genom att trycka på knappen men en bild-ikon. 
 Ange därefter en URL till bilden. Ställ markören på den plats i dokumentet som bilden skall klistras in och tryck på Lägg till. För att avbryta, tryck på bild-ikonen igen.
 
