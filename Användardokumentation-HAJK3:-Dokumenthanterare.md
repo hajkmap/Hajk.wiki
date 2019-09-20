@@ -13,6 +13,7 @@ Fyll i namn på dokumentet. Namnet får inte innehålla åäö, specialtecken el
 ![Bild på indatafält för namn på dokumentet.](https://user-images.githubusercontent.com/54808837/65250133-63570200-daf5-11e9-8873-f4f09dcc6bfa.png)
 
 Välj därefter vilken karta som dokumentet skall kopplas till. Det går att koppla flera dokument till samma karta, men ett kan vara aktiverat åt gången. Gå till fliken _**Kartinställningar > Verktyg > Dokumenthanterare**_ för att välja aktivt dokument.
+
 ![Bild på verktygsmenyer för Dokumenthanterare och val av dokument.](https://user-images.githubusercontent.com/54808837/65250169-71a51e00-daf5-11e9-9819-0ce8b7885401.png)
 
 Klicka på knappen _**Lägg till kapitel**_ för att lägga till en ny rubrik. 
@@ -32,8 +33,10 @@ När ett kapitel är expanderat går det att redigera och läsa text. Tryck på 
 
 Skriv text och använd formateringsknapparna för att styra formatering och layout.
 
-Bilder läggs till genom att trycka på knappen men en bild-ikon.![Bild på Bild-ikon](https://user-images.githubusercontent.com/54808837/65305651-09514d80-db84-11e9-9d11-2d63b3c995d3.png) 
+Bilder läggs till genom att trycka på knappen men en bild-ikon.![Bild på Bild-ikon](https://user-images.githubusercontent.com/54808837/65305651-09514d80-db84-11e9-9d11-2d63b3c995d3.png)
+ 
 Ange därefter en URL till bilden. Ställ markören på den plats i dokumentet som bilden skall klistras in och tryck på _**Lägg till**_. För att avbryta, tryck på bild-ikonen igen.
+
 ![Bild på Lägg till-meny](https://user-images.githubusercontent.com/54808837/65305764-3aca1900-db84-11e9-8fc0-8c8bd6059e86.png)
 
 Det går även att klistra in text från Word. Grundläggande formatering bibehålls så som rubrik, fet, kursiv osv. 
