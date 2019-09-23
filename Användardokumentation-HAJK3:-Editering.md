@@ -36,8 +36,12 @@ Länk till den server och wfs-service som ska användas. Exempel med Geoserver: 
 
 **Projektion**
 
-Projektion på det lager man ska använda för redigering. Väljs i lista.
+Projektion på data i det lager man ska använda för redigering. Väljs i lista.
 
-**Valt lager**
+**Lagerlista**
 
-Här väljs ingenting utan det görs under `Lagerlista`. Valt lager visas sedan här och det går att byta valt lager genom att trycka på krysset på lagret.
+Efter att man tryckt på `Ladda lager` visas här alla lager som servern erbjuder. Det går endast att välja ett lager som ska användas per redigeringstjänst. Valt lager visas ovanför när man tryckt i knappen framför lagernamnet samt så hämtas alla attribut och visas under `Redigerbara fält`.
+
+**Redigerbara fält**
+
+När man valt ett lager fylls alla attribut/fält i här. För att ett fält ska kunna fyllas i samt redigeras av användaren kryssas `Redigerbar` i. Kryssas `Dold` i så kommer fältet inte att dyka upp i användargränssnittet alls. Om datatypen på fältet är `string` kommer man att kunna välja olika typer av inmatningsmetoder i kolumnen `Typ`. Tillgängliga metoder är `Fritext`, `Datum`, `Lista` (enkelval i rullista), `Flerval ` (kryssboxar) och Url. För typerna `Lista `och `Flerval ` behöver fördefinierade val läggas till i kolumnen `Listvärden`. Detta görs genom att skriva ett värde och trycka `Enter`, fortsätt sen att fylla på värden på samma sätt.
