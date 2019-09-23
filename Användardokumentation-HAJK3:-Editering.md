@@ -22,4 +22,22 @@ När redigeringarna är klara sparas ändringar ner till databas med `Spara`.
 ![1](https://user-images.githubusercontent.com/3994163/65302364-49f89900-db7b-11e9-85e9-631de11e0178.png)
 ![2](https://user-images.githubusercontent.com/3994163/65302301-13bb1980-db7b-11e9-806e-d24d17205458.png)
 ## Administration
-I administrationsgränssnittet sätts nya redigeringslager upp i fliken `Redigeringstjänster`
+I administrationsgränssnittet sätts nya redigeringslager upp i fliken `Redigeringstjänster`. För att sätta upp ett redigeringslager krävs att man har tillgång till en kartserver (ex. Geoserver eller ArcGIS Server) som har en eller flera `WFS-T`-tjänster uppsatta.
+
+Här nedan förklaras de plugin-specifika inställningar som ställs in i HAJK:s administrationsgränsnitt.
+
+**Visningsnamn**
+
+Namn på lagret som kommer att visas för användaren när redigeringslager ska väljas.
+
+**URL**
+
+Länk till den server och wfs-service som ska användas. Exempel med Geoserver: `https://domannamn.se/geoserver/wfs`. HAJK lägger sedan automatiskt till `?service=WFS&request=GetCapabilities` för att hämta alla tillgängliga tjänster. För att få upp listan med tillgängliga lager och fortsätta konfigurationen så trycker man på knappen `Ladda lager`.
+
+**Projektion**
+
+Projektion på det lager man ska använda för redigering. Väljs i lista.
+
+**Valt lager**
+
+Här väljs ingenting utan det görs under `Lagerlista`. Valt lager visas sedan här och det går att byta valt lager genom att trycka på krysset på lagret.
