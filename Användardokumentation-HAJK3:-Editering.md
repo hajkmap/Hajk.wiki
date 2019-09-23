@@ -44,4 +44,6 @@ Efter att man tryckt på `Ladda lager` visas här alla lager som servern erbjude
 
 **Redigerbara fält**
 
-När man valt ett lager fylls alla attribut/fält i här. För att ett fält ska kunna fyllas i samt redigeras av användaren kryssas `Redigerbar` i. Kryssas `Dold` i så kommer fältet inte att dyka upp i användargränssnittet alls. Om datatypen på fältet är `string` kommer man att kunna välja olika typer av inmatningsmetoder i kolumnen `Typ`. Tillgängliga metoder är `Fritext`, `Datum`, `Lista` (enkelval i rullista), `Flerval ` (kryssboxar) och Url. För typerna `Lista `och `Flerval ` behöver fördefinierade val läggas till i kolumnen `Listvärden`. Detta görs genom att skriva ett värde och trycka `Enter`, fortsätt sen att fylla på värden på samma sätt.
+När man valt ett lager fylls alla attribut/fält i här. För att ett fält ska kunna fyllas i samt redigeras av användaren kryssas `Redigerbar` i. Kryssas `Dold` i så kommer fältet inte att dyka upp i användargränssnittet alls. Om datatypen på fältet är `string` kommer man att kunna välja olika typer av inmatningsmetoder i kolumnen `Typ`. Tillgängliga metoder är `Fritext`, `Datum`, `Lista` (enkelval i rullista), `Flerval ` (kryssboxar) och Url. För typerna `Lista `och `Flerval ` behöver fördefinierade val läggas till i kolumnen `Listvärden`. Detta görs genom att skriva ett värde och trycka `Enter`, fortsätt sen att fylla på valfritt antal värden på samma sätt.
+
+![3](https://user-images.githubusercontent.com/3994163/65429795-133eaf00-de17-11e9-837e-0eda98848f4b.png)
