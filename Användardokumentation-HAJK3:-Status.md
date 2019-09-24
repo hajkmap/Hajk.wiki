@@ -6,7 +6,7 @@
 | Rita och mät  | | |
 | Infoklick | | |
 | Mät  | | |
-| Editering  | Kungsbacka | |
+| Editering  | Kungsbacka | X |
 | Google Street View  | | |
 | Länk till kartan | | |
 | Skapa buffertzon  | Kungsbacka | |
