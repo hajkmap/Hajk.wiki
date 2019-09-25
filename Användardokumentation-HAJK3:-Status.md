@@ -7,7 +7,7 @@
 | Infoklick | | |
 | Mät  | | |
 | Editering  | Kungsbacka | X |
-| Google Street View  | Kungsbacka | |
+| Google Street View  | Kungsbacka | X |
 | Länk till kartan | | |
 | Skapa buffertzon  | Kungsbacka | |
 | Dokumenthanterare (ÖP-funktionalitet)  | Uddevalla | |
