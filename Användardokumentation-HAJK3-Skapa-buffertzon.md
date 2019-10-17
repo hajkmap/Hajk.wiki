@@ -19,3 +19,10 @@ För att kunna skapa Buffert ska.
 
 ![1](https://user-images.githubusercontent.com/36195301/67004842-7c95a300-f0e1-11e9-9994-80a07d3c1cc9.png)
 
+# Administration
+I administrationsgränssnittet aktiveras verktyget _Skapa Buffertzon_ 
+Under fliken 1. _Kartor_, 2. Väljer man karta och 3. _Verktyg_
+![21](https://user-images.githubusercontent.com/36195301/67005360-b3b88400-f0e2-11e9-9ff9-6e5ca2f5faf5.png)
+
+Sedan Väljer man **Skapa buffertzon** som finns vänster om sidan sedan aktiverar man verktyget i _Verktygsinställningar_
+![1](https://user-images.githubusercontent.com/36195301/67005358-b3b88400-f0e2-11e9-8bdc-8652f6339307.png)
