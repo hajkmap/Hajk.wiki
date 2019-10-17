@@ -9,4 +9,13 @@ Bara objekt som är antingen klickbara (info-klick aktiverad), ritade objekt ell
 För att kunna skapa Buffert ska.
 1. Markera ett eller flera objekt som ska buffert skapas runt.
 
-![1](https://user-images.githubusercontent.com/36195301/66919917-8f956e00-f022-11e9-8ab4-3526d9a79aae.png)
+![1](https://user-images.githubusercontent.com/36195301/67004752-49531400-f0e1-11e9-9509-df126cc3fa1d.png)
+
+2. Ange buffertavstånd (i meter)
+
+![1](https://user-images.githubusercontent.com/36195301/67004703-29235500-f0e1-11e9-8c9f-c14500593ed1.png)
+
+3. Välj **SKAPA BUFFERT**
+
+![1](https://user-images.githubusercontent.com/36195301/67004842-7c95a300-f0e1-11e9-9994-80a07d3c1cc9.png)
+
