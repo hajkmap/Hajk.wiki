@@ -12,4 +12,9 @@ Det finns även möjlighet att se teckenförklaring samt ställa in transparens 
 ![2](https://user-images.githubusercontent.com/3994163/67182987-ab14c600-f3e0-11e9-82ed-8089e6258615.png)
 
 ## Administration
-Test 
+Konfiguration av lagerhantering sker i två steg i olika flikar i administrationsgränssnittet, `Lager` och `Kartor`. I första fliken definieras lagren upp och i andra fliken läggs lagren till i de kartor där användaren ska kunna se lagret. Där definieras även lagerstrukturen med grupper och undergrupper upp.
+
+### Konfiguration av lager
+I fliken `Lager` konfigureras inställningar på de enskilda lagren upp. För att sätta upp ett nytt lager börjar man med att välja lagertyp i rullisten `Välj lagertyp` (1). Beroende på vilken typ man valt får man olika inställningsmöjligheter.
+
+![3](https://user-images.githubusercontent.com/3994163/67185137-748d7a00-f3e5-11e9-8e52-95144660e044.png)
