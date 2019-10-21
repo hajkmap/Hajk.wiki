@@ -6,9 +6,10 @@ De vanliga kartlagerna kan ligga enskilt i lagerhanteraren eller vara indelade i
 
 På ett lager kan det, beroende på om administratören lagt till det, finnas en ikon för mer information (3). Detta kan vara lite enklare metadata samt länk till hemsida/dokument med mer information (4). Om dokumenthanteraren är aktiverad i kartan visas även länk till de kapitel som är kopplade till lagret (5).
 
-Det finns även möjlighet att se teckenförklaring samt ställa in transparens på ett lager genom att trycka på inställningsknappen på lagret (6).
+Det finns även möjlighet att se teckenförklaring samt ställa in transparens på ett lager genom att trycka på inställningsknappen på lagret (6). Om administratören skapat lagret som ett vektorlager och aktiverat filterfunktionaliteten så finns det möjlighet för användaren att skapa filter för att påverka vilka objekt som visas i kartan (7).
 
 ![1](https://user-images.githubusercontent.com/3994163/67179749-a4ce1c00-f3d7-11e9-9179-9a16637543c8.png)
+![2](https://user-images.githubusercontent.com/3994163/67182987-ab14c600-f3e0-11e9-82ed-8089e6258615.png)
 
 ## Administration
 Test 
