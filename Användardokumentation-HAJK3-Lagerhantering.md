@@ -1,12 +1,14 @@
 I lagerhanteraren hanterar användaren de lager som finns uppsatta i kartan. Administratören styr vilka lager som ska vara synliga i de olika kartorna. I lagerhanteraren kan användaren även få information om de olika lagerna och om man i kartan använder sig av dokumenthanteraren kan man se i vilka kapitel som ett specifikt lager omnämns i.
 
 ## Användargränssnitt
-Lagerhanteraren består av två flikar, `Kartlager` och `Bakgrund`. Bakgrundslagerna ligger alltid längst bak i kartan och det går bara att ha tänt ett åt gången. Det går heller inte att infoklicka på dessa lager i kartan.
-De vanliga kartlagerna kan ligga enskilt i lagerhanteraren eller vara indelade i grupper och undergrupper. Administratören kan ställa in om hela gruppen ska kunna tändas på en gång eller om endast de enskilda lagerna i en grupp kan tändas/släckas.
+Lagerhanteraren består av två flikar, `Kartlager` och `Bakgrund` (1). Bakgrundslagerna ligger alltid längst bak i kartan och det går bara att ha tänt ett åt gången. Det går heller inte att infoklicka på dessa lager i kartan.
+De vanliga kartlagerna kan ligga enskilt i lagerhanteraren eller vara indelade i grupper och undergrupper (2). Administratören kan ställa in om hela gruppen ska kunna tändas på en gång eller om endast de enskilda lagerna i en grupp kan tändas/släckas.
 
-På ett lager kan det, beroende på om administratören lagt till det, finnas en ikon för mer information. Detta kan vara lite enklare metadata samt länk till hemsida/dokument med mer information. Om dokumenthanteraren är aktiverad i kartan visas även länk till de kapitel som är kopplade till lagret.
+På ett lager kan det, beroende på om administratören lagt till det, finnas en ikon för mer information (3). Detta kan vara lite enklare metadata samt länk till hemsida/dokument med mer information (4). Om dokumenthanteraren är aktiverad i kartan visas även länk till de kapitel som är kopplade till lagret (5).
 
-Det finns även möjlighet att se teckenförklaring samt ställa in transparens på ett lager genom att trycka på inställningsknappen på lagret.
+Det finns även möjlighet att se teckenförklaring samt ställa in transparens på ett lager genom att trycka på inställningsknappen på lagret (6).
+
+![1](https://user-images.githubusercontent.com/3994163/67179749-a4ce1c00-f3d7-11e9-9179-9a16637543c8.png)
 
 ## Administration
 Test 
