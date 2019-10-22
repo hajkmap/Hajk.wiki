@@ -8,7 +8,7 @@ På ett lager kan det, beroende på om administratören lagt till det, finnas en
 
 Det finns även möjlighet att se teckenförklaring samt ställa in transparens på ett lager genom att trycka på inställningsknappen på lagret (6). Om administratören skapat lagret som ett vektorlager och aktiverat filterfunktionaliteten så finns det möjlighet för användaren att skapa filter för att påverka vilka objekt som visas i kartan (7).
 
-![1](https://user-images.githubusercontent.com/3994163/67179749-a4ce1c00-f3d7-11e9-9179-9a16637543c8.png)
+![1_2](https://user-images.githubusercontent.com/3994163/67282931-032bf500-f4d3-11e9-9423-bf6b0703b201.png)
 ![2](https://user-images.githubusercontent.com/3994163/67182987-ab14c600-f3e0-11e9-82ed-8089e6258615.png)
 
 ## Administration
