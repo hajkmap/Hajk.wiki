@@ -35,4 +35,4 @@ Bocka i ett eller flera wms-lager som ska ingå i ditt nyskapade lager. Väljer 
 
 **Inställningar för lager**
 
-
+![4](https://user-images.githubusercontent.com/3994163/67783842-1eff4000-fa6b-11e9-878e-e5d961ff4180.png)
