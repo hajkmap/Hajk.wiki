@@ -18,3 +18,21 @@ Konfiguration av lagerhantering sker i två steg i olika flikar i administration
 I fliken `Lager` konfigureras inställningar på de enskilda lagren upp. För att sätta upp ett nytt lager börjar man med att välja lagertyp i rullisten `Välj lagertyp` (1). Beroende på vilken typ man valt får man olika inställningsmöjligheter.
 
 ![3](https://user-images.githubusercontent.com/3994163/67185137-748d7a00-f3e5-11e9-8e52-95144660e044.png)
+
+**WMS-LAGER**
+
+**Url**
+
+Länk till den server och wms-service som ska användas. Exempel med Geoserver: `https://domannamn.se/geoserver/wms`. HAJK lägger sedan automatiskt till `?service=WMS&request=GetCapabilities` för att hämta alla tillgängliga tjänster. För att få upp listan med tillgängliga lager och fortsätta konfigurationen så trycker man på knappen Ladda lager.
+
+**Version**
+
+Version av WMS som ska efterfrågas mot servern. Välj mellan `1.1.1` och `1.3.0`. `Single tile` går endast att välja vid `1.1.1`. Vid `Single tile` hämtas hela kartfönstrets utbredning som en tile i en fråga mot servern, istället för att skicka multipla förfrågningar för mindre tiles.
+
+**Välj lager**
+
+Bocka i ett eller flera wms-lager som ska ingå i ditt nyskapade lager. Väljer du flera lager kommer det automatiskt att skapas en lagergrupp i lagerhanteraren som användaren ser. 
+
+**Inställningar för lager**
+
+
