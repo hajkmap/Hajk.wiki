@@ -72,3 +72,16 @@ Bocka i kryssrutan för att visa enklare metadata för användaren. Det går att
 **Geowebcache**
 
 Bockar i om lagret är ett cachat geowebcache-lager i Geoserver. HAJK kommer då att lägga till `?tiled=true` till wms-anropen och man får då tillbaka cahchade bilder från geowebcache istället för den direkta wms-tjänsten från Geoserver. Detta fungerar bara om man har aktiverat `direktintegration med Geoserver WMS` i Geoserver.
+
+**Sökning**
+Dessa inställningar används bland annat när man söker med hjälp av radie i sökverktyget. 
+
+_Url:_ Länk till wfs-tjänst, exempelvis `https://domannamn.se/geoserver/wfs`
+
+_Sökfält:_ Fält för sökning.
+
+_Visningsfält:_ Fält som visas i sökresultat.
+
+_Utdataformat:_ Format för `GetFeature`-anrop. Exempelvis `geojson`
+
+_Geometrifält:_ Fält med geometri i wfs-tjänsten. Exempelvis `geom`
