@@ -35,4 +35,40 @@ Bocka i ett eller flera wms-lager som ska ingå i ditt nyskapade lager. Väljer 
 
 **Inställningar för lager**
 
+Tryck på ett lager(den gröna boxen) för att få fram inställningar för lagret.
+
 ![4](https://user-images.githubusercontent.com/3994163/67783842-1eff4000-fa6b-11e9-878e-e5d961ff4180.png)
+
+Här kan man fylla i det visningsnamn som kommer att visas som lagrets namn i lagerhanteraren. Klickar man i kryssrutan vid `Infoklick` kan användaren i kartan klicka på ett objekt och få upp en fönster med information om det. Som standard visas objektets alla attribut i fönstret, men administratören kan definiera vilka som ska visas i rutan som heter `Inforuta`. HTML stöds i rutan  samt så läggs attributvärden in med klammerparanteser `{attributets_namn}`. Om WMS-tjänsten har alternativa stilfiler kan man även välja vilken som ska användas vid rullisten `Stil`.
+
+**Visningsnamn**
+
+Här kan man fylla i det visningsnamn som kommer att visas som lagrets namn i lagerhanteraren. Har man valt att lagret ska bestå av flera wms-lager så blir detta namnet på lagergruppen.
+
+**Upphovsrätt**
+
+Namn på upphovsrättsägare som fylls i här visas längst ner till höger i kartan om användaren trycker på copyright-symbolen.
+
+**Teckenförklaring**
+
+Här kan man ladda upp en egen teckenförklaring som en bildfil alternativt länka till en url med en åtkomlig bildfil. Lämnas detta fältet tomt kommer HAJK att automatiskt ta teckenförklaringen från WMS-tjänsten med ett `getLegendGraphics`-anrop. 
+
+**Infoklick-format**
+
+Format som ska efterfrågas i `GetFeatureInfo`-anropet som sker när man klickar på ett objekt i kartan. 
+
+**Servertyp**
+
+Vissa servertyper kräver att lagerförfrågan/infoklick ser ut på ett visst sätt. Välj `geoserver` om servertypen är okänd.
+
+**Opacitet**
+
+Användaren kan själv styra genomskinligheten i kartlagret, men administratören kan fördefiniera ett värde som lagret har när kartan startas. Anges i decimaltal mellan 0-1
+
+**Infodokument**
+
+Bocka i kryssrutan för att visa enklare metadata för användaren. Det går att lägga in text samt länka till externa dokument för mer information.
+
+**Geowebcache**
+
+Bockar i om lagret är ett cachat geowebcache-lager i Geoserver. HAJK kommer då att lägga till `?tiled=true` till wms-anropen och man får då tillbaka cahchade bilder från geowebcache istället för den direkta wms-tjänsten från Geoserver. Detta fungerar bara om man har aktiverat `direktintegration med Geoserver WMS` i Geoserver.
