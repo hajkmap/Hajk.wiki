@@ -1,3 +1,12 @@
+**Innehåll**
+
+* [Användargränssnitt](#Användargränssnitt)
+* [Administration](#Administration)
+  * [Konfiguration av lager](#konfiguration-av-lager)
+    * [WMS-lager](#wms-lager)
+    * [Vektorlager](#vektorlager)
+  * [Konfiguration av karta](#konfiguration-av-karta)
+
 I lagerhanteraren hanterar användaren de lager som finns uppsatta i kartan. Administratören styr vilka lager som ska vara synliga i de olika kartorna. I lagerhanteraren kan användaren även få information om de olika lagerna och om man i kartan använder sig av dokumenthanteraren kan man se i vilka kapitel som ett specifikt lager omnämns i.
 
 # Användargränssnitt
