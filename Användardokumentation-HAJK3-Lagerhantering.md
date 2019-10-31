@@ -19,6 +19,12 @@ I fliken `Lager` konfigureras inställningar på de enskilda lagren upp. För at
 
 ![3](https://user-images.githubusercontent.com/3994163/67185137-748d7a00-f3e5-11e9-8e52-95144660e044.png)
 
+> **Inställningar för olika lagertyper**
+> 
+> [WMS-lager](#wms-lager)
+> 
+> [Vektorlager](#vektorlager)
+
 ### WMS-lager
 
 **Url**
@@ -123,3 +129,36 @@ Användaren kan själv styra genomskinligheten i kartlagret, men administratöre
 **Infodokument**
 
 Bocka i kryssrutan för att visa enklare metadata för användaren. Det går att lägga in text samt länka till externa dokument för mer information.
+
+## Konfiguration av karta
+
+Konfiguration av vilka lager som ska ingå i en karta görs på fliken `Kartor`. 
+Kartan som ska konfigureras väljs i rullist (1) och vilka lager som ska ingå definieras via knappen `Lagermeny` (2).
+
+![5](https://user-images.githubusercontent.com/3994163/67949050-424efa00-fbe7-11e9-9adc-ec8fdd51fd92.png)
+
+I vänsterspalten finns alla tillgängliga lager och för att lägga till ett lager till kartan bockar man i kryssrutan framför lagernamnet. Lagret lägger sig då i spalten till höger under inställningarna. Lagret går att flytta upp och ner genom att hålla inne och dra. Lägg till en ny lagergrupp genom att klicka på knappen `Ny grupp` (3). Det är sedan möjligt att dra in lager i grupperna man skapat. Kartlager som läggs längst upp i listan av valda lager och inte ligger i en lagergrupp kommer automatiskt att bli bakgrundslager i kartan.
+
+![6](https://user-images.githubusercontent.com/3994163/67948382-dfa92e80-fbe5-11e9-8dcc-a3e9c6c1057e.png)
+
+Det går att klicka på både lagergrupper (4) och lager (5) i listan för att få upp mer inställningsmöjligheter.
+
+![7](https://user-images.githubusercontent.com/3994163/67948840-d4a2ce00-fbe6-11e9-9437-6ed2abf92d87.png)
+![8](https://user-images.githubusercontent.com/3994163/67948903-f8661400-fbe6-11e9-9c6d-bc214027e0fc.png)
+
+_Toggla-alla-knapp:_ Ger användaren möjlighet att tända/släcka alla lager i gruppen på en gång genom en kryssruta på gruppen.
+
+_Expanderad vid start:_ Låt gruppen vara öppnad från start så att användaren ser alla lager som ingår i gruppen.
+
+![9](https://user-images.githubusercontent.com/3994163/67949310-cb663100-fbe7-11e9-8442-b70233047bec.png)
+![10](https://user-images.githubusercontent.com/3994163/67949388-ee90e080-fbe7-11e9-8db7-f7c960a1a01e.png)
+
+_Synlig vid start:_ Låt lagret vara tänd direkt från start
+
+**Övriga inställningar**
+
+_Svart bakgrundskarta:_ Lägg automatiskt till en helt svart bakgrundskarta som användaren kan använda.
+
+_Vit bakgrundskarta:_ Lägg automatiskt till en helt vit bakgrundskarta som användaren kan använda.
+
+_Visa brödsmulor:_ Brödsmulor är små flikar längst ner i webbkartan som visar de lager som för tillfället är tända i kartan. Användaren kan välja att visa/dölja lagret direkt från brödsmulan. I brödsmulan finns även länk till kopplat kapitel i dokumenthanteraren om detta verktyg är aktiverat.
