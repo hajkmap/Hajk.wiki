@@ -19,11 +19,15 @@ I fliken `Lager` konfigureras inställningar på de enskilda lagren upp. För at
 
 ![3](https://user-images.githubusercontent.com/3994163/67185137-748d7a00-f3e5-11e9-8e52-95144660e044.png)
 
-> **Inställningar för olika lagertyper**
-> 
-> [WMS-lager](#wms-lager)
-> 
-> [Vektorlager](#vektorlager)
+**Inställningar för olika lagertyper**
+
+[WMS-lager](#wms-lager)
+
+[Vektorlager](#vektorlager)
+
+
+***
+
 
 ### WMS-lager
 
