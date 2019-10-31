@@ -1,6 +1,6 @@
 I lagerhanteraren hanterar användaren de lager som finns uppsatta i kartan. Administratören styr vilka lager som ska vara synliga i de olika kartorna. I lagerhanteraren kan användaren även få information om de olika lagerna och om man i kartan använder sig av dokumenthanteraren kan man se i vilka kapitel som ett specifikt lager omnämns i.
 
-## Användargränssnitt
+# Användargränssnitt
 Lagerhanteraren består av två flikar, `Kartlager` och `Bakgrund` (1). Bakgrundslagerna ligger alltid längst bak i kartan och det går bara att ha tänt ett åt gången. Det går heller inte att infoklicka på dessa lager i kartan.
 De vanliga kartlagerna kan ligga enskilt i lagerhanteraren eller vara indelade i grupper och undergrupper (2). Administratören kan ställa in om hela gruppen ska kunna tändas på en gång eller om endast de enskilda lagerna i en grupp kan tändas/släckas.
 
@@ -11,15 +11,15 @@ Det finns även möjlighet att se teckenförklaring samt ställa in transparens 
 ![1_2](https://user-images.githubusercontent.com/3994163/67282931-032bf500-f4d3-11e9-9423-bf6b0703b201.png)
 ![2](https://user-images.githubusercontent.com/3994163/67182987-ab14c600-f3e0-11e9-82ed-8089e6258615.png)
 
-## Administration
+# Administration
 Konfiguration av lagerhantering sker i två steg i olika flikar i administrationsgränssnittet, `Lager` och `Kartor`. I första fliken definieras lagren upp och i andra fliken läggs lagren till i de kartor där användaren ska kunna se lagret. Där definieras även lagerstrukturen med grupper och undergrupper upp.
 
-### Konfiguration av lager
+## Konfiguration av lager
 I fliken `Lager` konfigureras inställningar på de enskilda lagren upp. För att sätta upp ett nytt lager börjar man med att välja lagertyp i rullisten `Välj lagertyp` (1). Beroende på vilken typ man valt får man olika inställningsmöjligheter.
 
 ![3](https://user-images.githubusercontent.com/3994163/67185137-748d7a00-f3e5-11e9-8e52-95144660e044.png)
 
-**WMS-LAGER**
+### WMS-lager
 
 **Url**
 
@@ -76,12 +76,50 @@ Bockar i om lagret är ett cachat geowebcache-lager i Geoserver. HAJK kommer då
 **Sökning**
 Dessa inställningar används bland annat när man söker med hjälp av radie i sökverktyget. 
 
-_Url:_ Länk till wfs-tjänst, exempelvis `https://domannamn.se/geoserver/wfs`
+* _Url:_ Länk till wfs-tjänst, exempelvis `https://domannamn.se/geoserver/wfs`
 
-_Sökfält:_ Fält för sökning.
+* _Sökfält:_ Fält för sökning.
 
-_Visningsfält:_ Fält som visas i sökresultat.
+* _Visningsfält:_ Fält som visas i sökresultat.
 
-_Utdataformat:_ Format för `GetFeature`-anrop. Exempelvis `geojson`
+* _Utdataformat:_ Format för `GetFeature`-anrop. Exempelvis `geojson`
 
-_Geometrifält:_ Fält med geometri i wfs-tjänsten. Exempelvis `geom`
+* _Geometrifält:_ Fält med geometri i wfs-tjänsten. Exempelvis `geom`
+
+### Vektorlager
+
+**Dataformat**
+
+Välj vilken typ av datatjänst som ska användas för att hämta vektorlagret. Det kan vara antingen en WFS-tjänst eller en tjänst som levererar data som geojson. 
+
+**Url**
+
+Länk till den server och tjänst som ska användas. Exempel med Geoserver och WFS: `https://domannamn.se/geoserver/wfs`. HAJK lägger sedan automatiskt till `?service=WFS&request=GetCapabilities` för att hämta alla tillgängliga tjänster. För att få upp listan med tillgängliga lager och fortsätta konfigurationen så trycker man på knappen `Ladda`.
+
+**Lagerlista**
+
+Välj ett vektorlager som ska användas. För att få information om vilka attribut som lagret innehåller kan man klicka på informationsknappen till vänster om lagret. Kan exempelvis vara till nytta vid konfiguration av inforuta.
+
+**Inforuta**
+
+Klickar man i kryssrutan vid `Infoklickbar` längre ner bland inställningarna kan användaren i kartan klicka på ett objekt och få upp en fönster med information om det. Som standard visas objektets alla attribut i fönstret, men administratören kan definiera vilka som ska visas i rutan som heter `Inforuta`. HTML stöds i rutan  samt så läggs attributvärden in med klammerparanteser `{attributets_namn}`.
+
+**Filter**
+
+Vektorlager går att filtrera med hjälp av en filterfråga. I fältet `Filterattribut` väljs vilket attribut som filtreringen ska baseras på och i `Filtervärde` vilket värde som ska sökas ut. Värdet som väljs ut kan väljas att vara lika med eller skilt från det som skrivs in genom att välja operator vid `Filterjämförare` samt även större eller mindre än om det är numeriskt värde. Användaren kan även själv i lagerhanteraren filtrera om kryssrutan `Filtrerbar` längre ner bland inställningarna är ikryssad.
+
+**Utseende på symboler**
+
+Det finns möjlighet att stilsätta vektorobjekten antingen genom att ladda upp en ikon till punktobjekt eller att sätta färg och storlek på objekten. Vid `Ikon` laddas en bildfil upp som även kan förskjutas från objektet om man exempelvis vill ha en spets på ikonen rakt på punkten. Färg på linjer/kantlinjer och polygoner fylls i vid `Linjefärg` och `Fyllningsfärg`. 
+
+**Etiketter**
+
+Det går att visa etiketter på vektorlager. Texten hämtas från ett attribut vars namn ställs in vid `Attribut för text`. Därefter går det att stilsätta texten med färg, storlek och centrering.
+
+**Opacitet**
+
+Användaren kan själv styra genomskinligheten i kartlagret, men administratören kan fördefiniera ett värde som lagret har när kartan startas. Anges i decimaltal mellan 0-1
+
+**Infodokument**
+
+Bocka i kryssrutan för att visa enklare metadata för användaren. Det går att lägga in text samt länka till externa dokument för mer information.
