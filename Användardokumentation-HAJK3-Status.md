@@ -1,6 +1,6 @@
 | Kapitel  | Ansvarig | Färdigställd |
 | ------------- | ------------- | --------- |
-| Lagerhantering  | Kungsbacka | |
+| Lagerhantering  | Kungsbacka | X |
 | Sök  | | |
 | Utskrift  | | |
 | Rita och mät  | | |
