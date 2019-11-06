@@ -14,5 +14,5 @@
 | Navigation  | | |
 | Om kartan | | |
 | Snabbval  | | |
-| Visa min position  | | |
+| Visa min position  | Per Söderström | |
 | Tyck till  | Kungsbacka | X |
