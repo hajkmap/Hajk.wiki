@@ -1,4 +1,9 @@
+Positionera / Visa min position zoomar in kartan och visar en symbol på den plats där man är.
+
 ## Användargränssnitt
-Test
+
+Välj verktyget Positionera. I dialogrutan som visas kan man slå av och på Visa min position. För att funktionen ska fungera måste man godkänna att Hajk får tillåtelse att använda enhetens position. I dialogrutan visas precisionen på positionen, höjd över havet samt riktning och hastighet när man rör sig.
+
 ## Administration
-Test
+
+Verktyget har inga specifika inställningar.
