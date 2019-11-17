@@ -8,7 +8,7 @@
 | Mät  | | |
 | Editering  | Kungsbacka | X |
 | Google Street View  | Kungsbacka | X |
-| Länk till kartan | | |
+| Länk till kartan | Per Söderström | |
 | Skapa buffertzon  | Kungsbacka | X |
 | Dokumenthanterare (ÖP-funktionalitet)  | Uddevalla | |
 | Navigation  | | |
