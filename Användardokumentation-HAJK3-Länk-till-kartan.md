@@ -1,4 +1,4 @@
-**Dela **/ **Länk till kartan** skapar en länk med kartans synliga lager, aktuell zoomnivå och utbredning.
+**Dela**/ **Länk till kartan** skapar en länk med kartans synliga lager, aktuell zoomnivå och utbredning.
 
 ## Användargränssnitt
 
