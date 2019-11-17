@@ -7,3 +7,5 @@ Välj verktyget Positionera. I dialogrutan som visas kan man slå av och på Vis
 ## Administration
 
 Verktyget har inga specifika inställningar.
+
+Positioneringen sker med hjälp av HTML 5 Geolocation API. Vissa webbläsare, bland andra senare versioner av Chrome, kräver att kartservern använder HTTPS-protokoll för att Geolocation ska fungera.
