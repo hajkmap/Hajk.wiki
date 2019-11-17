@@ -2,7 +2,7 @@
 
 ## Användargränssnitt
 
-Välj verktyget **Positionera**. I dialogrutan som visas kan man slå av och på **Visa min position**. För att funktionen ska fungera måste man godkänna att Hajk får tillåtelse att använda enhetens position. I dialogrutan visas precisionen på positionen, höjd över havet samt riktning och hastighet när man rör sig.
+Välj verktyget **Positionera**. I dialogrutan som visas kan man slå av och på **Visa min position**. För att funktionen ska fungera måste man godkänna att Hajk får tillåtelse att använda enhetens position. I dialogrutan visas precisionen på positionen, höjd över havet samt riktning och hastighet när man rör sig. Positioneringen sker kontinuerligt tills dess att man slår av den med **Visa min position** igen.
 
 På mobiltelefon eller surfplatta med GPS krävs att GPS-funktionen är aktiverad. Utan GPS används WIFI, mobilmaster eller IP-adress, beroende på vilken typ av teknik som stöds av enheten. Precisionen skiljer sig stort beroende på styrkan på GPS-signalerna och mellan de olika teknikerna.
 
