@@ -13,6 +13,6 @@
 | Dokumenthanterare (ÖP-funktionalitet)  | Uddevalla | |
 | Navigation  | | |
 | Om kartan | | |
-| Snabbval  | | |
+| Snabbval  | Per Söderström | |
 | Visa min position  | Per Söderström | |
 | Tyck till  | Kungsbacka | X |
