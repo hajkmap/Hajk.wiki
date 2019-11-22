@@ -12,3 +12,5 @@ Använd först verktyget **Dela** i kartan för att skapa länken. Zooma till pl
 
 
 Klistra in länken i administrationsverktyget för **Snabbval**. När namn och länk är angivna, klicka på **Lägg till**.
+
+![Snabbval-admin](https://user-images.githubusercontent.com/51197693/69445320-5a331d00-0d52-11ea-983e-2b6fb3fa9e0e.png)
