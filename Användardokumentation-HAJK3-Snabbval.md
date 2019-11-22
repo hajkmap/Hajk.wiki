@@ -6,4 +6,9 @@ _Redigering pågår..._
 ![Snabbval-client](https://user-images.githubusercontent.com/51197693/69444002-c52f2480-0d4f-11ea-905e-e52b84a23555.png)
 
 ## Administration
-Test
+För att definiera ett snabbval ska man ange dels ett namn som visas för användaren samt en länk till platsen på kartan. 
+Använd först verktyget **Dela** i kartan för att skapa länken. Zooma till platsen, t ex en ort, och klicka på **Dela**. och kopiera länken till urklipp. 
+
+
+
+Klistra in länken i administrationsverktyget för **Snabbval**. När namn och länk är angivna, klicka på **Lägg till**.
