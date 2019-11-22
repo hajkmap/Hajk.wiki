@@ -1,4 +1,6 @@
+_Redigering pågår..._
+
 ## Användargränssnitt
-Test
+**Snabbval** visar en lista med platser man snabbt kan hoppa till. 
 ## Administration
 Test
