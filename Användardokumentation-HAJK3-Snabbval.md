@@ -5,6 +5,7 @@
 
 ## Administration
 För att definiera ett snabbval ska man ange dels ett namn som visas för användaren samt en länk till platsen på kartan. 
+
 Öppna kartan och zooma till platsen, t ex en ort. Välj verktyget [**Dela** (**Länk till kartan**)](https://github.com/hajkmap/Hajk/wiki/Anv%C3%A4ndardokumentation-HAJK3-L%C3%A4nk-till-kartan) och kopiera länken till urklipp. 
 
 Klistra in länken i administrationsverktyget för **Snabbval** och ge platsen ett namn. När namn och länk är angivna, klicka på **Lägg till**.
