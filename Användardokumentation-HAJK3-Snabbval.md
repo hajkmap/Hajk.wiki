@@ -1,5 +1,3 @@
-_Redigering pågår..._
-
 ## Användargränssnitt
 **Snabbval** visar en lista med platser, i exemplet nedan orter i Kungsbacka kommun. När man väljer en plats zoomas kartan till platsen.
 
