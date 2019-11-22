@@ -9,8 +9,6 @@ _Redigering pågår..._
 För att definiera ett snabbval ska man ange dels ett namn som visas för användaren samt en länk till platsen på kartan. 
 Använd först verktyget **Dela** i kartan för att skapa länken. Zooma till platsen, t ex en ort, och klicka på **Dela**. och kopiera länken till urklipp. 
 
-
-
 Klistra in länken i administrationsverktyget för **Snabbval**. När namn och länk är angivna, klicka på **Lägg till**.
 
 ![Snabbval-admin](https://user-images.githubusercontent.com/51197693/69445320-5a331d00-0d52-11ea-983e-2b6fb3fa9e0e.png)
