@@ -1,3 +1,5 @@
+**Snabbval** innebär att man kan zooma till olika fördefinierade platser på kartan.
+
 ## Användargränssnitt
 **Snabbval** visar en lista med platser, i exemplet nedan orter i Kungsbacka kommun. När man väljer en plats zoomas kartan till platsen.
 
