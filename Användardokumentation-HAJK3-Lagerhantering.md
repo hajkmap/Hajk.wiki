@@ -110,13 +110,17 @@ Dessa inställningar används bland annat när man söker med hjälp av radie i 
 
 **Dataformat**
 
-Välj vilken typ av datatjänst som ska användas för att hämta vektorlagret. Det kan vara antingen en WFS-tjänst eller en tjänst som levererar data som geojson. 
+Välj vilken typ av datatjänst som ska användas för att hämta vektorlagret. Det kan vara antingen en WFS-tjänst eller en tjänst som levererar data som GeoJSON. 
 
-**Url**
+**Url för WFS**
 
 Länk till den server och tjänst som ska användas. Exempel med Geoserver och WFS: `https://domannamn.se/geoserver/wfs`. HAJK lägger sedan automatiskt till `?service=WFS&request=GetCapabilities` för att hämta alla tillgängliga tjänster. För att få upp listan med tillgängliga lager och fortsätta konfigurationen så trycker man på knappen `Ladda`.
 
-**Lagerlista**
+**Url för GeoJSON**
+
+Länk till en GeoJSON-fil eller en tjänst som levererar GeoJSON-data. Exempel på fil: `https://domannamn.se/filnamn.json`. Exempel på tjänst: `https://domannamn.se/namn-på-tjänst`. (Knappen `Ladda` har ingen funktion för GeoJSON.)
+
+**Lagerlista (WFS)**
 
 Välj ett vektorlager som ska användas. För att få information om vilka attribut som lagret innehåller kan man klicka på informationsknappen till vänster om lagret. Kan exempelvis vara till nytta vid konfiguration av inforuta.
 
