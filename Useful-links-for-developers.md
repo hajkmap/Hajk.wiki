@@ -30,7 +30,7 @@ When we talk about Client, it's useful to distinguish between different parts of
 ### Core
 Core is the part of Client that is responsible for starting the application, reading config files, initiating plugins and rendering a map, as well as some special Components of the map (Zoom buttons, MapSwitcher, etc). 
 
-Currently Core is not a part of Client per se (it's more a concept then a module in code). Parts of code that we see as Core can be found everywhere in `new-client/src` except the `plugins` directory.
+Currently Core is not a part of Client per se (it's more a concept than a module in code). Parts of code that we see as Core can be found everywhere in `new-client/src` except the `plugins` directory.
 
 ### Plugin
 Most of Hajk's functionality is found in its plugins. A Plugin will (usually) render a button (either in Drawer or as Widget button). When a plugin's button is clicked it will result in displaying a Window (which mostly is based on the BaseWindowPlugin component). 
