@@ -4,3 +4,42 @@ Below are some useful links that will make you a better developer:
 
 # Better UI
 Hajk uses Material UI. As a dev, make sure that you know which components are available and how they can be used. For example, here's the [demo page for a Button component](https://material-ui.com/components/buttons/), but there are tons of other components which will help you build better plugins. Get to know them now!
+
+# Core? Plugin? Component?
+When talking about Hajk, it's good to have some common terminology. What follows is an attempt to explain some of Hajk's parts, what they are and what we call them.
+
+## Applications
+Hajk consists of three applications: Client, Admin and Backend.
+
+### Client
+A React application that renders the UI that user sees. We further differentiate between _Core_ and _Plugins_ within Client, see below. 
+
+### Admin
+Also a React app, but built using some older components than the Client application. Renders the administration UI, where site admin can set all properties for maps that will be rendered in Client. 
+
+### Backend
+A .NET application written in C# that essentially is a REST API. Client gets its config files from Backend, and uses it for some special use cases, such as creating a PDF with map content or exporting map features to KML. 
+
+Admin uses backend to both read and write config files.
+
+Backend is frequently called _MapService_ in Hajk.
+
+## More about Client
+When we talk about Client, it's useful to distinguish between different parts of the application. 
+
+### Core
+Core is the part of Client that is responsible for starting the application, reading config files, initiating plugins and rendering a map, as well as some special Components of the map (Zoom buttons, MapSwitcher, etc). 
+
+Currently Core is not a part of Client per se (it's more a concept then a module in code). Parts of code that we see as Core can be found everywhere in `new-client/src` except the `plugins` directory.
+
+### Plugin
+Most of Hajk's functionality is found in its plugins. A Plugin will (usually) render a button (either in Drawer or as Widget button). When a plugin's button is clicked it will result in displaying a Window (which mostly is based on the BaseWindowPlugin component). 
+
+There are some special cases: plugins that don't render a button and/or Window. One example is Search (that renders the search box directly on map). Another is Infoclick (that adds an onClick-handler to the map and displays infobox for clicked feature). 
+
+Hajk's plugins are found in `new-client/src/plugins`. 
+
+### Component
+As Client is a React application, everything that gets rendered is a Component. Both Core and the different Plugins consist of Components. 
+
+A Component (whether being part of Core or Plugin) will often consist of several more Components, which is a normal pattern for React components.
