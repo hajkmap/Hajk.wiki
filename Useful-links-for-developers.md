@@ -1,3 +1,6 @@
+# React
+New to React? Make sure to read (and code!), start with the [excellent official documentation](https://reactjs.org/docs/hello-world.html). 
+
 # Better coding
 Below are some useful links that will make you a better developer:
 * [Some best practices for writing React components](https://engineering.musefind.com/our-best-practices-for-writing-react-components-dec3eb5c3fc8)
