@@ -83,6 +83,10 @@ Här nedan förklaras de plugin-specifika inställningar som ställs in i HAJK:s
 
 Rubriken visas i verktygsmenyn och i verktygets fönster.
 
+**Titel**
+
+När användaren öppnar olika kapitel visas en navigeringshjälp överst i fönstret. Titeln anger den översta nivån och klickar man på den kommer man tillbaka till starten på dokumentet. Titeln kan t ex sättas till "Start".
+
 **Sammanfattning** 
 
 Här kan man ge en beskrivning av vad dokumentet innehåller. Sammanfattningen visas i verktygets fönster.
