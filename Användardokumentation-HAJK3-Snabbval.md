@@ -1,9 +1,11 @@
 **Snabbval** innebär att man kan zooma till olika fördefinierade platser på kartan.
 
 ## Användargränssnitt
-**Snabbval** visar en lista med platser, i exemplet nedan orter i Kungsbacka kommun. När man väljer en plats zoomas kartan till platsen.
+**Snabbval** visar en lista med platser, i exemplet nedan platser i Kungsbacka kommun. När man väljer en plats zoomas kartan till platsen.
 
-![Snabbval-client](https://user-images.githubusercontent.com/51197693/69444002-c52f2480-0d4f-11ea-905e-e52b84a23555.png)
+![img-snabbval](https://user-images.githubusercontent.com/51197693/70557764-c2bc2f80-1b83-11ea-9454-c9c5c39a53f4.jpeg) ==> 
+![img-snabbval-lista](https://user-images.githubusercontent.com/51197693/70557792-d6679600-1b83-11ea-96e7-31e44d9b05de.jpeg)
+
 
 ## Administration
 För att definiera ett snabbval ska man ange dels ett namn som visas för användaren samt en länk till platsen på kartan. 
