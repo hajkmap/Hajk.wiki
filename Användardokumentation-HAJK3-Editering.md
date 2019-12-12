@@ -33,6 +33,14 @@ Namn på lagret som kommer att visas för användaren när redigeringslager ska 
 
 Länk till den server och wfs-service som ska användas. Exempel med Geoserver: `https://domannamn.se/geoserver/wfs`. HAJK lägger sedan automatiskt till `?service=WFS&request=GetCapabilities` för att hämta alla tillgängliga tjänster. För att få upp listan med tillgängliga lager och fortsätta konfigurationen så trycker man på knappen `Ladda lager`.
 
+**Namespace Uri**
+
+Som Namespace URI ska du ange värdet på fältet `Namnutrymme URI` (på engelska heter det kort och gott `Namespace URI`) som finns definierat i GeoServers Arbetsyta som lagret tillhör. 
+
+För att få fram värdet antar vi att vi har ett lager som i GeoServer heter `geoservertest:jointConsultationRanagaard`. Som bekant är delen innan kolon (":") arbetsytans namn. I exemplet heter alltså arbetsytan `geoservertest`. 
+
+För att få fram `Namespace URI` öppnar vi arbetsytan `geoservertest` och tittar i värdet i det andra fältet som står direkt under arbetsytans namn. Där finns det en URI (ser ut som en webbadress). Det är det värdet vi använder i Hajks administration.
+
 **Projektion**
 
 Projektion på data i det lager man ska använda för redigering. Väljs i lista.
