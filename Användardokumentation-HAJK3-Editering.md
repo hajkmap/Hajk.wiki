@@ -23,6 +23,8 @@ När redigeringarna är klara sparas ändringar ner till databas med `Spara`.
 ## Administration
 I administrationsgränssnittet sätts nya redigeringslager upp i fliken `Redigeringstjänster`. För att sätta upp ett redigeringslager krävs att man har tillgång till en kartserver (ex. Geoserver eller ArcGIS Server) som har en eller flera `WFS-T`-tjänster uppsatta.
 
+HAJK letar själv upp kolumnnamnet på geometrikolumnen om det finns data sen tidigare i databastabellen. Finns det inte så antas det att kolumnen heter `geometry`.
+
 Här nedan förklaras de plugin-specifika inställningar som ställs in i HAJK:s administrationsgränsnitt.
 
 **Visningsnamn**
