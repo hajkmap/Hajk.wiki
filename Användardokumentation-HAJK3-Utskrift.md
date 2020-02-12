@@ -10,8 +10,16 @@ Fönsterplacering
 Placering av verktygets fönster. Anges som antingen 'left' eller 'right'.
 Fönsterbredd
 Bredd i pixlar på verktygets fönster. Anges som ett numeriskt värde. Lämna tomt för att använda standardbredd.
-Här kan man ge en beskrivning av vad dokumentet innehåller. Sammanfattningen visas i verktygets fönster.
-Länk till tjänst t ex: https://karta.se/mapservice/informative/load
-Länk till export t ex: https://karta.se/mapservice/export/document
-Virtuell mapp till tjänst t ex: https://karta.se/mapservice/temp/
-Den sista mappen "temp" ska skapas i mappservice-mappen och den användare som IIS körs av behöver skrivrättigheter till denna. Det är här utskriften, i form av en Pdf-fil, temporärt hamnar som användaren sedan kan ladda ner och skriva ut.
+Fönsterhöjd
+Höjd i pixlar på verktygets fönster. Anges som ett numeriskt värde. Lämna tomt för att använda standardbredd.
+Skalor
+Föreslagna skalor för utskrift. Anges som en serie av tal t. ex "250, 500, 1000, 2500, 5000, 10000, 25000, 50000, 100000, 250000".
+URL till PDF-tjänst
+REST-API länk, t ex "mapservice/export/pdf".
+URL till TIFF-tjänst
+REST-API länk, t ex "mapservice/export/tiff".
+PDF aktiverad / TIFF aktiverad
+Måste vara ibockade för att motsvarande länkar ovan ska kunna användas.
+
+När användaren skrivit ut och sen laddar ner sin utskrift så läggs denna med det virtuella namnet t ex https://karta.uddevalla.se/Temp/kartexport-2020-02-12-11-19-00_542.pdf. Fysiskt så läggs denna då exempelvis i mappen C:\inetpub\wwwwroot\Temp på servern. Se till att ha schemalagda skript som rensar denna mapp med jämna mellanrum.
+Den användare som IIS körs, t ex IIS_IUSRS behöver skrivrättigheter till denna temp-mapp.
