@@ -2,7 +2,7 @@
 | ------------- | ------------- | --------- |
 | Lagerhantering  | Kungsbacka | X |
 | Sök  | | |
-| Utskrift  | | |
+| Utskrift  | Uddevalla | |
 | Rita och mät  | | |
 | Infoklick | | |
 | Mät  | | |
