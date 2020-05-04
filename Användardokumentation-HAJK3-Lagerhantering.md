@@ -20,6 +20,19 @@ Det finns även möjlighet att se teckenförklaring samt ställa in transparens 
 ![1_2](https://user-images.githubusercontent.com/3994163/67282931-032bf500-f4d3-11e9-9423-bf6b0703b201.png)
 ![2](https://user-images.githubusercontent.com/3994163/67182987-ab14c600-f3e0-11e9-82ed-8089e6258615.png)
 
+## CQL-filter
+Sedan Hajk 3.3 finns möjligheten att finjustera visning genom att nyttja [CQL-filter](https://docs.geoserver.org/latest/en/user/services/wms/vendor.html#cql-filter). De anges i rutan med samma namn som finns under visningsalternativ för varje lager. 
+
+Om man exempelvis har ett lager som innehåller attributet `postnummer` kan vi filtera ut objekt som har ett specifikt postnummer genom att skriva `postnummer LIKE '302%'` i textfältet för CQL-filter. Konsultera dokumentationen för CQL för alla tillgängliga alternativ. 
+
+**OBS: Viktigt för CQL för lagergrupper!**
+För att nyttja CQL-filter för lagergrupper *måste filter anges för varje lager* som förekommer i listan `LAYERS` i requesten till WMS. *Filteren ska separeras med semikolon* och anges i samma ordning som lagren i anropet, parametern `LAYERS`. För att skapa ett filter som visar allt i ett lager kan man bara skriva `INCLUDE`, medan `NOT INCLUDE` döljer allt i lagret. I exemplet nedan har vi en lagergrupp med två lager: A och B. Filtret visar alla objekt i lager A vars värde i kolumnen 'fastighet' börjar med 'Ekan', samt döljer alla objekt för lager B.
+```
+fastighet LIKE 'Ekan%'; NOT INCLUDE
+      ^                      ^
+ { Lager A }            { Lager B }
+```
+
 # Administration
 Konfiguration av lagerhantering sker i två steg i olika flikar i administrationsgränssnittet, `Lager` och `Kartor`. I första fliken definieras lagren upp och i andra fliken läggs lagren till i de kartor där användaren ska kunna se lagret. Där definieras även lagerstrukturen med grupper och undergrupper upp.
 
