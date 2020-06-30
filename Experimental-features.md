@@ -8,6 +8,48 @@ All experimental features are hidden behind one or more experimental flags. The 
 
 # Features
 
+## Announcements
+### Description
+This function makes it possible for admins to show a snackbar to a user. 
+
+The snackbar should contain a short message to the user. The snackbar comes in 5 pre-defined styles for different kinds of messages (infos, errors, etc).
+
+The snackbar can be set to auto-hide or to be permanent. In that case it will contain a × icon that user can click to close the snackbar.
+
+The snackbar can be defined but disabled, which makes it possible to have certain pre-defined messages for different occasions and enable/disable them when needed.
+
+Admin can set the snackbar to show as soon as it is activated, or only when a certain timeframe is met. All combinations of dates and timestamps are possible.
+
+Admin can precisely pinpoint which maps will show a given announcement, or specific `maps: "all"` in order to show an item on all maps.
+
+Finally, the snackbar can be defined to show up only once on each device (this is achieved by setting a cookie in local storage), or to show on each app load.
+
+Below follows an example on how to configure this feature. Please note that configuration goes into `appConfig.json` which was needed to achieve map-wide configuration. Otherwise we would need to duplicate announcements in each `map_x.json` config that should show them, which would lead to more cumbersome administration. 
+
+### Example
+```javascript
+// Note that you MUST remove the comments prior inserting this to your appConfig.json
+// or else you will get a parsing error (JSON files don't allow comments).
+
+"announcements": [
+      {
+        "id": 1, // Numeric. Must be a unique ID for this item in array of objects.
+        "text": "Message to show to the user. Keep it short.", // String. Self-documenting. 
+        "active": true, // Boolean. Makes it possible to turn off messages completely without removing them.
+        "showOnlyOnce": true, // Boolean. If true, a cookie will be saved on users browser and message will show only once.
+        "maps": ["map_1", "another_map"], // Array. Only specified maps will show message.
+        "timeout": null, // null or Numeric. Snackbar will auto hide after specified amount of millisecond, or be persistent (if null).
+        "startTime": "2020-01-01", // DateTime. Earliest timestamp for this to be visible. Must be a string parsable by Date.parse().
+        "stopTime": "2020-12-31", // DateTime. Last timestamp when this will be visible.
+        "type": "info" // String. See Notistack docs for allowed options, usually "default", "info", "warning", "success" and "error".
+      }, {
+        "id": 2, 
+        // ... and so on
+      }, 
+      // ... and more objects here
+    ]
+```
+
 ## Download links
 
 ### Description
