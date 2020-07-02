@@ -22,6 +22,8 @@ Admin can set the snackbar to show as soon as it is activated, or only when a ce
 
 Admin can precisely pinpoint which maps will show a given announcement, or specific `maps: "all"` in order to show an item on all maps.
 
+Admin can also target only certain browsers by supplying an array of string as the `browsers` property. For valid browsers names, please refer to [detect-browser](https://github.com/DamonOehlman/detect-browser) package. Note that if `browsers: "all"` is specified, or if the `browsers` property is omitted, the message will show on all browsers.
+
 Finally, the snackbar can be defined to show up only once on each device (this is achieved by setting a cookie in local storage), or to show on each app load.
 
 Below follows an example on how to configure this feature. Please note that configuration goes into `appConfig.json` which was needed to achieve map-wide configuration. Otherwise we would need to duplicate announcements in each `map_x.json` config that should show them, which would lead to more cumbersome administration. 
@@ -41,6 +43,7 @@ Below follows an example on how to configure this feature. Please note that conf
         "timeout": null, // null or Numeric. Snackbar will auto hide after specified amount of millisecond, or be persistent (if null).
         "startTime": "2020-01-01", // DateTime. Earliest timestamp for this to be visible. Must be a string parsable by Date.parse().
         "stopTime": "2020-12-31", // DateTime. Last timestamp when this will be visible.
+        "browsers": ["ie"], // Array of browsers (see https://github.com/DamonOehlman/detect-browser for valid names) or String with value "all" 
         "type": "info" // String. See Notistack docs for allowed options, usually "default", "info", "warning", "success" and "error".
       }, {
         "id": 2, 
