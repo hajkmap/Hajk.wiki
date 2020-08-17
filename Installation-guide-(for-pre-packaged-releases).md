@@ -4,6 +4,7 @@ Here are the simple steps you must preform in order to setup Hajk.
 * Windows machine with IIS
 
 # Step-by-step
+1. Download the latest release from [here](https://github.com/hajkmap/Hajk/releases). Look for a file named `hajkXXX.zip`, at the bottom of the release notes. 
 1. Unpack the zip-file to a folder, e.g. `D:\hajk`
 1. Go to IIS
 1. Create a new website, point it to `D:\hajk` as root
