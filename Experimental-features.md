@@ -68,7 +68,7 @@ In order for this to work, your WMS service must support downloading KML for vec
 
 ### Example
 ```javascript
-"experimentalIntroductionEnabled": true
+"experimentalDownloadLink": true
 ```
 
 ## Step-by-step guide and feature introduction (IntroJS)
