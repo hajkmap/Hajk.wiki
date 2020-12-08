@@ -6,7 +6,7 @@
 | Rita och mät  |  |
 | Infoklick |  |
 | Mät  |  |
-| Editering  | X |
+| Editering  | 2020-11-24 |
 | Google Street View  | 2020-11-24 |
 | Länk till kartan | 2020-11-24 |
 | Skapa buffertzon  | 2020-11-24 |
