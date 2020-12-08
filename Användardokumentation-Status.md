@@ -1,18 +1,18 @@
-| Kapitel  | Ansvarig | Färdigställd |
+| Kapitel  | Reviderad |
 | ------------- | ------------- | --------- |
-| Lagerhantering  | Kungsbacka | X |
-| Sök  | | |
-| Utskrift  | Uddevalla | |
-| Rita och mät  | | |
-| Infoklick | | |
-| Mät  | | |
-| Editering  | Kungsbacka | X |
-| Google Street View  | Kungsbacka | X |
-| Länk till kartan | Per Söderström | X |
-| Skapa buffertzon  | Kungsbacka | X |
-| Dokumenthanterare (ÖP-funktionalitet)  | Uddevalla | |
-| Navigation  | | |
-| Om kartan | | |
-| Snabbval  | Per Söderström | X |
-| Visa min position  | Per Söderström | X |
-| Tyck till  | Kungsbacka | X |
+| Lagerhantering  | 2020-11-24 |
+| Sök  |  |
+| Utskrift  | 2020-11-24 |
+| Rita och mät  |  |
+| Infoklick |  |
+| Mät  |  |
+| Editering  | X |
+| Google Street View  | 2020-11-24 |
+| Länk till kartan | 2020-11-24 |
+| Skapa buffertzon  | 2020-11-24 |
+| Dokumenthanterare (ÖP-funktionalitet)  | 2020-11-24 |
+| Navigation  |  |
+| Om kartan |  |
+| Snabbval  | 2020-11-24 |
+| Visa min position  | 2020-11-24 |
+| Tyck till  | 2020-11-24 |
