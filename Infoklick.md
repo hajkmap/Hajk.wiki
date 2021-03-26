@@ -14,6 +14,13 @@ Postnummer: {postnr}
 och resulterar i följande ut till användaren:
 > Postnummer: 123 45
 
+Det är möjligt att **endast visa en viss text om ett visst värde finns**. Till det använder man if-syntaxen, enligt nedan:
+```
+Den här texten visas alltid. 
+<if {anll_id1}>Den här texten visas bara om anll_id1 har ett värde.</if>
+<if {anll_id1=foobar}>Den här texten visas bara om anll_id1s värde är "foobar".</if>
+```
+
 ### Formatering
 Formateringen av text som visas för användaren görs med hjälp av Markdown (rekommenderat tillvägagångssätt) eller HTML.
 
