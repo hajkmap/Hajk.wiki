@@ -18,7 +18,7 @@ Det är möjligt att **endast visa en viss text om ett visst värde finns**. Til
 ```
 Den här texten visas alltid. 
 {{if {anll_id1}}}Den här texten visas bara om anll_id1 har ett värde.{{/if}}
-{{if {anll_id1=foobar}}}Den här texten visas bara om anll_id1s värde är "foobar".{{/if}}
+{{if {anll_id1}="foobar"}}Den här texten visas bara om anll_id1s värde är "foobar".{{/if}}
 ```
 
 ### Formatering
