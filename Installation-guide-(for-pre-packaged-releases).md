@@ -66,22 +66,6 @@ Pre-requirements: Windows with IIS
 1. It's recommended to restrict access to the `admin` application. One way to achieve it is to use IIS's built in Authentication module. Disable `Anonymous Authentication` and enable your authentication method of choice, such as `Windows Authentication`. Now users who try to reach the `localhost/admin` endpoint will be prompted to login in with a valid Windows username and password. 
 1. For information on fine-tuning the setup, please refer to the following section.
 
-### Launch the Client app
-
-Now when Backend is up and running, it's time to start the Client (and optionally Admin) applications.
-
-1. You must tell the Client app the location of a running Backend. The configuration is made by editing `new-client/public/appConfig.json`. Make sure that `mapserviceBase` is a valid URL to a running instance of the Backend (if you're using the NodeJS application and your Backend is running on port 3002, you should set `mapserviceBase` to `"http://localhost:3002/api/v1"`.
-1. The client application resides inside `new-client`. Go there (`cd new-client`) and install the dependencies and start by typing: `npm i && npm start`.
-1. Verify that Client is running on `http://localhost:3000`.
-
-### Launch the (optional) Admin app
-
-This process is similar to the Client app.
-
-1. Set the correct URL to Backend by editing `new-admin/public/config.json`.
-1. The admin application is located in `new-admin`. To get it running do `cd new-admin && npm i && npm start`.
-1. Verify that Admin is running on `http://localhost:3001`.
-
 # Fine-tuning your installation
 ## NodeJS edition
 The Backend of the NodeJS edition is controlled by the settings in the `.env` file. The file is well-commented and it's recommended that you take some time to review the options available. If unsure, it's fine to leave the defaults. 
@@ -95,6 +79,11 @@ The .NET edition's Backend is an IIS application and can be controlled via the I
 
 ## Simple edition
 The Simple edition does not contain the Admin and Backend applications, hence the post-install fine-tuning is limited to configuring the Client application and its layers. That can be done in the `layers.json` and `map_1.json` files.
+
+# Running the entire solution from a Docker image
+A simple way to get Hajk up and running is to use a docker image. The images can be fetched from [Docker Hub](https://hub.docker.com/r/hallbergs/hajk)
+
+Fetch either the latest image, or a specifik release and follow the instructions on Docker Hub to get everything up and running.
 
 # Additional info: how Client and Admin communicate with the Backend
 As mentioned in the previous sections, Hajk consists of three separate applications: Client, Admin and Backend. 
