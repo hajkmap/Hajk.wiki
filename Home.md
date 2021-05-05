@@ -1,7 +1,7 @@
 # Hajk Wiki
 
 ## Contents
-1. [[Quick setup guide|Installation-guide-(for-pre-packaged-releases)]]
+1. [[Installation guide|Installation-guide-(for-pre-packaged-releases)]]
 1. [[User documentation (Swedish only)|Användardokumentation-HAJK3]]
 1. [[Admin documentation of experimental features |Experimental-features]]
 1. [[Must-read for developers|Useful-links-for-developers]]
