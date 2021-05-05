@@ -80,8 +80,8 @@ The .NET edition's Backend is an IIS application and can be controlled via the I
 ## Simple edition
 The Simple edition does not contain the Admin and Backend applications, hence the post-install fine-tuning is limited to configuring the Client application and its layers. That can be done in the `layers.json` and `map_1.json` files.
 
-# Running the entire solution from a Docker image
-A simple way to get Hajk up and running is to use a docker image. The images can be fetched from [Docker Hub](https://hub.docker.com/r/hallbergs/hajk)
+# Running the entire solution as a Docker image
+A simple way to get Hajk up and running is to use a docker image. The images can be fetched from [Docker Hub](https://hub.docker.com/r/hallbergs/hajk).
 
 Fetch either the latest image, or a specifik release and follow the instructions on Docker Hub to get everything up and running.
 
