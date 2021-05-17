@@ -1,1 +1,1 @@
-Text
+Ett eget plugin för Västtrafik. Flyttar sökrutan in i ett eget fönster istället för uppe till höger som standard. Observera att detta plugin inte går att köra rakt av utan alla speciella inställningar från Västtrafik. 
