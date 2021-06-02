@@ -14,7 +14,7 @@ Välj därefter vilken karta som dokumentet skall kopplas till. Det går att kop
 
 ![Bild på verktygsmenyer för Dokumenthanterare och val av dokument.](https://user-images.githubusercontent.com/54808837/65250169-71a51e00-daf5-11e9-9819-0ce8b7885401.png)
 
-Klicka på knappen _**Lägg till kapitel**_ för att lägga till en ny rubrik. 
+Klicka på knappen _**KAPITEL**_ för att lägga till en ny rubrik. 
 Ange därefter ett namn på kapitlet, tryck sedan på **OK** för att verkställa.
 
 ![Bild på Ange kapitelnamn](https://user-images.githubusercontent.com/54808837/120473558-708a5200-c3a7-11eb-94cf-20ec4fb5e70d.png)
