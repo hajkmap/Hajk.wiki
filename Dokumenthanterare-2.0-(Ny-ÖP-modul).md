@@ -17,7 +17,7 @@ Välj därefter vilken karta som dokumentet skall kopplas till. Det går att kop
 Klicka på knappen _**Lägg till kapitel**_ för att lägga till en ny rubrik. 
 Ange därefter ett namn på kapitlet, tryck sedan på **OK** för att verkställa.
 
-![Bild på Ange kapitelnamn](https://user-images.githubusercontent.com/54808837/65253225-98198800-dafa-11e9-8cce-5c72d48cdfac.png)
+![Bild på Ange kapitelnamn](https://user-images.githubusercontent.com/54808837/120473558-708a5200-c3a7-11eb-94cf-20ec4fb5e70d.png)
 
 Kapitlet läggs då till i listan över kapitel. I startläget är kapitlet i infällt läge.
 
