@@ -8,7 +8,7 @@ Klicka på knappen _**Skapa nytt dokument**_.
 
 Fyll i namn på dokumentet. Namnet får inte innehålla åäö, specialtecken eller mellanslag. Det går inte heller att mata in dessa tecken i formuläret.
 
-![Bild på indatafält för namn på dokumentet.](https://user-images.githubusercontent.com/54808837/65250133-63570200-daf5-11e9-8873-f4f09dcc6bfa.png)
+![Bild på indatafält för namn på dokumentet.](https://user-images.githubusercontent.com/54808837/120472798-9fec8f00-c3a6-11eb-84d2-a3792165f5df.png)
 
 Välj därefter vilken karta som dokumentet skall kopplas till. Det går att koppla flera dokument till samma karta, men ett kan vara aktiverat åt gången. Gå till fliken _**Kartinställningar > Verktyg > Dokumenthanterare**_ för att välja aktivt dokument.
 
