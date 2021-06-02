@@ -6,6 +6,7 @@ Dokumentationen är inte färdigställd, mer info om vilka kapitel som är klara
 * [[Lagerhantering| Lagerhantering]]
 * [[Sök|Sök]]
 * [[Utskrift|Utskrift]]
+* [[Utskrift (på klienten)|Utskrift (på klienten)]]
 * [[Rita och mät|Rita och mäta]]
 * [[Infoklick|Infoklick]]
 * [[Mät|Mät]]
