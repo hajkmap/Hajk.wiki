@@ -6,6 +6,8 @@ väljer du format, marginaler, orientering, skala och filformat. Under fliken �
 (2) anger du titel och textfärg, kommentarer, väljer upplösning och om du vill lägga till norrpil, 
 skalstock och logotyp i kartbilden.
 
+![image](https://user-images.githubusercontent.com/54808837/120470078-6cf4cc00-c3a3-11eb-85a5-dd53340eef8e.png)
+
 ## Administration
 Tänk på att öka minnesanvändningen i GeoServer för WMS om du använder detta verktyg. Utskrifter med hög DPI och SingeTile kräver mycket minne. Standard för GeoServer är 128MB och det är inte säkert det räcker för att alla requests ska returneras korrekt. För att ändra minnesanvändningen i Geoserver:
 
