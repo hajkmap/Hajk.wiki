@@ -1,4 +1,4 @@
-**DETTA VERKTYG BÖR EJ ANVÄNDAS LÄNGRE. ANVÄND ISTÄLLET "Utskrift (på klienten)".**
+**__DETTA VERKTYG BÖR EJ ANVÄNDAS LÄNGRE. ANVÄND ISTÄLLET "Utskrift (på klienten)".__**
 
 Utskriftsverktyget gör det möjligt att exportera kartutsnitt som pdf- eller tiff-filer, som sedan i sin tur kan skrivas ut på vald skrivare om så önskas. Användaren har ett flertal möjligheter att styra var i kartan och hur stor utbredning utskriften ska vara på, liksom skala och upplösning.
 
