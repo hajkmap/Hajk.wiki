@@ -13,4 +13,5 @@ För att ändra minnesanvändningen i Geoserver:
 Logga in i GeoServer > Tjänster > WMS > Gränser för resursförbrukning > Max renderingsminne (KB).
 
 Exempel på inställningar i Hajk Admin:
+
 ![image](https://user-images.githubusercontent.com/54808837/120469539-c3153f80-c3a2-11eb-9d7d-dafe939eb0e5.png)
