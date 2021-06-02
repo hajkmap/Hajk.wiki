@@ -1,4 +1,4 @@
-Nya Dokumenthanteraren (som är vidareutvecklad av Göteborgs Stad) gör precis som den äldre det möjligt att lägga till utförliga texter och koppla dessa ett kartbokmärke. Den nya innehåller fler och bättre funktionalitet. Det går att skapa flera dokument men en karta kan endast ha ett dokument. 
+Nya Dokumenthanteraren (som är vidareutvecklad av Göteborgs Stad) gör precis som den äldre det möjligt att lägga till utförliga texter och koppla dessa till ett kartbokmärke. Den nya innehåller fler och bättre funktionalitet. Det går att skapa flera dokument men en karta kan endast ha ett dokument. 
 
 ## Användargränssnitt
 
