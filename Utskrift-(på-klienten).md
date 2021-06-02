@@ -1,5 +1,4 @@
-##Användning
+## Användargränssnitt
 Test
-
-##Administration
+## Administration
 Test
