@@ -9,4 +9,4 @@ skalstock och logotyp i kartbilden.
 ## Administration
 Tänk på att öka minnesanvändningen i GeoServer för WMS om du använder detta verktyg. Utskrifter med hög DPI och SingeTile kräver mycket minne. Standard för GeoServer är 128MB och det är inte säkert det räcker för att alla requests ska returneras korrekt.
 För att ändra minnesanvändningen:
-Logga in i GeoServer > Tjänster > WMS > Gränser för resursförbrukning > Max renderingsminne (KB)
+Logga in i GeoServer > Tjänster > WMS > Gränser för resursförbrukning > Max renderingsminne (KB).
