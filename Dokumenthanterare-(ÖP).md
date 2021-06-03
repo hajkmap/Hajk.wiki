@@ -86,17 +86,37 @@ Fyll i namn på dokumentet. Namnet får inte innehålla åäö, specialtecken el
 
 Välj därefter vilken karta som dokumentet skall kopplas till. Det går att koppla flera dokument till samma karta, men ett kan vara aktiverat åt gången. Gå till fliken _**Kartinställningar > Verktyg > Dokumenthanterare**_ för att välja aktivt dokument.
 
-![Bild på verktygsmenyer för Dokumenthanterare och val av dokument.](https://user-images.githubusercontent.com/54808837/65250169-71a51e00-daf5-11e9-9819-0ce8b7885401.png) 
+![Bild på verktygsmenyer för Dokumenthanterare och val av dokument.](https://user-images.githubusercontent.com/54808837/65250169-71a51e00-daf5-11e9-9819-0ce8b7885401.png)
 
-Här kan man ge en beskrivning av vad dokumentet innehåller. Sammanfattningen visas i verktygets fönster.
+_**Beskrivning**_ text som visas inne i widget-knappen om en sådan används.
 
-**Länk till tjänst** t ex: https://karta.se/mapservice/informative/load
+_**Rubrik**_ t ex vad som ska stå överst i text-fönstret.
 
-**Länk till export** t ex: https://karta.se/mapservice/export/document
+_**Titel**_ t ex Översiktsplan. 
 
-**Virtuell mapp till tjänst** t ex: https://karta.se/mapservice/temp/
+_**Sammanfattning**_ t ex en beskrivning av vad dokumentet innehåller. Sammanfattningen visas i verktygets fönster.
 
-Den sista mappen "temp" ska skapas i mappservice-mappen och den användare som IIS körs av behöver skrivrättigheter till denna. Det är här utskriften, i form av en Pdf-fil, temporärt hamnar som användaren sedan kan ladda ner och skriva ut.
+Resterande inställningar beror på om man har NodeJS eller .NET som backend.
+
+**Alternativ 1: NodeJS backend**
+
+_**Länk till tjänst**_ t ex: https://karta.se/api/v1/informative/load 
+
+_**Länk till export**_ t ex: https://karta.se/api/v1/export/document   **OBS! Ej bekräftat fungerande exempel**
+
+_**Virtuell mapp till tjänst**_ t ex: https://karta.se/api/v1/temp/    **OBS! Ej bekräftat fungerande exempel**
+
+**Alternativ 2: .NET backend**
+
+_**Länk till tjänst**_ t ex: https://karta.se/mapservice/informative/load 
+
+_**Länk till export**_ t ex: https://karta.se/mapservice/export/document
+
+_**Virtuell mapp till tjänst**_ t ex: https://karta.se/mapservice/temp/
+
+![Bild på övriga inställningar](https://user-images.githubusercontent.com/54808837/120639927-3043d600-c472-11eb-8095-17866fb789f2.png)
+
+Den sista mappen "temp" ska skapas i mappen under api/v1 (NodeJS) respektive mapservice (.NET) och den användare som IIS körs av (IIUSRS) behöver skrivrättigheter till denna. Det är här utskriften, i form av en Pdf-fil, temporärt hamnar som användaren sedan kan ladda ner och skriva ut.
 
 **Välj dokument**
 
