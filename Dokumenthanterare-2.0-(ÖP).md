@@ -6,7 +6,7 @@ _Denna dokumentation är huvudsakligen giltig för Hajk 3.5._
 
 Klicka på knappen _**Skapa nytt dokument**_.
 
-![Bild på knappen Skapa nytt dokument](https://user-images.githubusercontent.com/54808837/65250121-59350380-daf5-11e9-8e37-a265cab5c1e1.png)
+![Bild på knappen Skapa nytt dokument](https://user-images.githubusercontent.com/54808837/120620103-ebfa0b00-c45c-11eb-9ada-1186686aa3ab.png)
 
 Fyll i namn på dokumentet. Namnet får inte innehålla åäö, specialtecken eller mellanslag. Det går inte heller att mata in dessa tecken i formuläret.
 
