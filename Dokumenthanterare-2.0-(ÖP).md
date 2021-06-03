@@ -12,9 +12,9 @@ Fyll i namn på dokumentet. Namnet får inte innehålla åäö, specialtecken el
 
 ![Bild på indatafält för namn på dokumentet.](https://user-images.githubusercontent.com/54808837/120472798-9fec8f00-c3a6-11eb-84d2-a3792165f5df.png)
 
-Välj därefter vilken karta som dokumentet skall kopplas till. Det går att koppla flera dokument till samma karta, men ett kan vara aktiverat åt gången. Gå till fliken _**Kartinställningar > Verktyg > Dokumenthanterare**_ för att välja aktivt dokument.
+Välj därefter vilken karta som dokumentet skall kopplas till. Det går att koppla flera dokument till samma karta, men ett kan vara aktiverat åt gången. Gå till fliken _**Kartinställningar > Verktyg > Dokumenthanterare 2.0**_ för att välja aktivt dokument.
 
-![Bild på verktygsmenyer för Dokumenthanterare och val av dokument.](https://user-images.githubusercontent.com/54808837/65250169-71a51e00-daf5-11e9-9819-0ce8b7885401.png)
+![Bild på verktygsmenyer för Dokumenthanterare 2.0 och dess inställningar.](https://user-images.githubusercontent.com/54808837/120621549-4051ba80-c45e-11eb-9e04-3ac412ce71ac.png)
 
 Klicka på knappen _**KAPITEL**_ för att lägga till en ny rubrik. 
 Ange därefter ett namn på kapitlet, tryck sedan på **OK** för att verkställa.
