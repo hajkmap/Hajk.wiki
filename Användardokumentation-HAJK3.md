@@ -3,7 +3,8 @@ Dokumentationen är inte färdigställd, mer info om vilka kapitel som är klara
 
 
 ## Innehållsförteckning
-* [[Lagerhantering| Lagerhantering]]
+* [[Lagerhantering|Lagerhantering]]
+* [[Skapa söktjänster|Skapa söktjänster]]
 * [[Sök|Sök]]
 * [[Utskrift|Utskrift]]
 * [[Utskrift (på klienten)|Utskrift (på klienten)]]
