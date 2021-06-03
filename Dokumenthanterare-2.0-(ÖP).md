@@ -1,6 +1,8 @@
 Nya dokumenthanteraren är vidareutvecklad av Göteborgs Stad. Precis som den äldre dokumenthanteraren är den främst avsedd att fungera för översiktsplaner eller liknande tillämpningar. Det är det möjligt att lägga till utförliga texter och koppla dessa till ett kartbokmärke. Det går att skapa flera dokument, men en karta kan endast ha ett dokument. Den här nya dokumenthanteraren innehåller fler och bättre funktioner jämfört med den äldre varianten.  
 
-_Denna dokumentation är huvudsakligen giltig för Hajk 3.5._
+_Denna dokumentation är huvudsakligen giltig för Hajk 3.5 och framåt._
+
+**OBS! Arbete med denna dokumentation pågår f.n**
  
 ## Användargränssnitt
 
