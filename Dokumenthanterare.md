@@ -1,6 +1,6 @@
-**KAPITEL UNDER ARBETE! EJ FÄRDIGT**
+Dokumenthanteraren är ursprungligen utvecklad för Uddevalla kommuns behov. Den är främst avsedd att fungera för översiktsplaner eller liknande tillämpningar. Det är det möjligt att lägga till utförliga texter och koppla dessa till ett kartbokmärke. Det går att skapa flera dokument, men en karta kan endast ha ett dokument. Det finns en nyare dokumenthanterare (2.0) som innehåller fler och bättre funktioner jämfört med den här äldre varianten. 
 
-Dokumenthanteraren gör det möjligt att lägga till utförliga texter och koppla dessa ett kartbokmärke. Det går att skapa flera dokument men en karta kan endast ha ett dokument.
+_Denna dokumentation är huvudsakligen giltig för Hajk 3.1 och framåt._
 
 ## Användargränssnitt
 
