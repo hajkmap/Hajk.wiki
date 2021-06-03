@@ -1,4 +1,4 @@
-Du kan skapa egna söktjänster genom att använda WFS-tjänster från geoserver.
+Du kan skapa egna söktjänster genom att använda WFS-tjänster från geoserver. För att ställa in användningen i verktyget Sök, se mer på wikisidan "Sök".
 
 _Detta dokument är främst giltigt för Hajk 3.5 och framåt._
  
