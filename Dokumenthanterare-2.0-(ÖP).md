@@ -6,6 +6,10 @@ _Denna dokumentation är huvudsakligen giltig för Hajk 3.5 och framåt._
  
 ## Användargränssnitt
 
+![Bild på Göteborgs ÖP innehållsförteckning och text](https://user-images.githubusercontent.com/54808837/120623531-17cac000-c460-11eb-9db0-9bed2995fa11.png)
+
+## Administration
+
 Klicka på knappen _**Skapa nytt dokument**_.
 
 ![Bild på knappen Skapa nytt dokument](https://user-images.githubusercontent.com/54808837/120620103-ebfa0b00-c45c-11eb-9ada-1186686aa3ab.png)
@@ -78,7 +82,7 @@ Tryck på knappen _**Ta bort**_ för att radera kapitlet.
 
 **OBS! När ett kapitel raderas försvinner också dess underkapitel.**
 
-## Administration
+**Specifika inställningar**
 Här nedan förklaras de plugin-specifika inställningar som ställs in i HAJK:s administrationsgränssnitt.
 
 **Rubrik** 
