@@ -1,4 +1,4 @@
-Här beskrivs hur du ställer in användningen av söktjänster i verktyget Sök. Hur du först skapar dessa söktjänster finns beskrivet på wikisidan [Skapa söktjänster|Skapa söktjänster].
+Här beskrivs hur du ställer in användningen av söktjänster i verktyget Sök. Hur du först skapar dessa söktjänster finns beskrivet på wikisidan [[Skapa söktjänster|Skapa söktjänster]]
 
 _Detta dokument är främst giltigt för Hajk 3.5 och framåt._
  
