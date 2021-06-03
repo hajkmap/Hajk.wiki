@@ -1,4 +1,4 @@
-Nya dokumenthanteraren är vidareutvecklad av Göteborgs Stad. Precis som den äldre dokumenthanteraren är den främst avsedd att fungera för översiktsplaner eller liknande tillämpningar. Det är det möjligt att lägga till utförliga texter och koppla dessa till ett kartbokmärke. Det går att skapa flera dokument, men en karta kan endast ha ett dokument. Den här nya dokumenthanteraren innehåller fler och bättre funktioner jämfört med den äldre varianten.  
+Nya dokumenthanteraren är vidareutvecklad av Göteborgs Stad. Precis som den äldre dokumenthanteraren är den främst avsedd att fungera för översiktsplaner eller liknande tillämpningar. Det är möjligt att lägga till utförliga texter och koppla dessa till ett kartbokmärke. Det går att skapa flera dokument, men en karta kan endast ha ett dokument. Den här nya dokumenthanteraren innehåller fler och bättre funktioner jämfört med den äldre varianten.  
 
 _Denna dokumentation är huvudsakligen giltig för Hajk 3.5 och framåt._
 
@@ -18,9 +18,17 @@ Fyll i namn på dokumentet. Namnet får inte innehålla åäö, specialtecken el
 
 ![Bild på indatafält för namn på dokumentet.](https://user-images.githubusercontent.com/54808837/120472798-9fec8f00-c3a6-11eb-84d2-a3792165f5df.png)
 
-Välj därefter vilken karta som dokumentet skall kopplas till. Det går att koppla flera dokument till samma karta, men ett kan vara aktiverat åt gången. Gå till fliken _**Kartinställningar > Verktyg > Dokumenthanterare 2.0**_ för att välja aktivt dokument.
+Välj därefter vilken karta som dokumentet skall kopplas till. Det går att koppla flera dokument till samma karta, men ett kan vara aktiverat åt gången. Gå till fliken _**Kartinställningar > Verktyg > Dokumenthanterare 2.0**_ för att ange följande inställningar:
 
-![Bild på verktygsmenyer för Dokumenthanterare 2.0 och dess inställningar.](https://user-images.githubusercontent.com/54808837/120621549-4051ba80-c45e-11eb-9e04-3ac412ce71ac.png)
+![Bild på verktygsinitiering](https://user-images.githubusercontent.com/54808837/120626134-a93b3180-c462-11eb-93c6-2c45cda530ff.png)
+
+Startdokument: Dokument som ska vara öppet när kartan öppnas. Lämnas tomt om inget dokument ska visas.
+
+Paneltitel: Titel på dokumentverktygets panel. Detta visas högst upp i panelen.
+
+Knapptitel: Text på knapp som öppnar verktyget.
+
+![Bild på Generella inställningar](https://user-images.githubusercontent.com/54808837/120625851-5eb9b500-c462-11eb-8dbf-d002bb1cb65b.png)
 
 Klicka på knappen _**KAPITEL**_ för att lägga till en ny rubrik. 
 Ange därefter ett namn på kapitlet, tryck sedan på **OK** för att verkställa.
@@ -81,31 +89,4 @@ Byt namn på ett kapitel genom att trycka på knappen _**Byt namn**_, ange däre
 Tryck på knappen _**Ta bort**_ för att radera kapitlet.
 
 **OBS! När ett kapitel raderas försvinner också dess underkapitel.**
-
-**Specifika inställningar**
-Här nedan förklaras de plugin-specifika inställningar som ställs in i HAJK:s administrationsgränssnitt.
-
-**Rubrik** 
-
-Rubriken visas i verktygsmenyn och i verktygets fönster.
-
-**Titel**
-
-När användaren öppnar olika kapitel visas en navigeringshjälp överst i fönstret. Titeln anger den översta nivån och klickar man på den kommer man tillbaka till starten på dokumentet. Titeln kan t ex sättas till "Start".
-
-**Sammanfattning** 
-
-Här kan man ge en beskrivning av vad dokumentet innehåller. Sammanfattningen visas i verktygets fönster.
-
-**Länk till tjänst** t ex: https://karta.se/mapservice/informative/load
-
-**Länk till export** t ex: https://karta.se/mapservice/export/document
-
-**Virtuell mapp till tjänst** t ex: https://karta.se/mapservice/temp/
-
-Den sista mappen "temp" ska skapas i mappservice-mappen och den användare som IIS körs av behöver skrivrättigheter till denna. Det är här utskriften, i form av en Pdf-fil, temporärt hamnar som användaren sedan kan ladda ner och skriva ut.
-
-**Välj dokument**
-
-I samband med att man skapar dokument ska man ange till vilken karta dokumentet kan kopplas. De dokument som är kopplade till den aktuella kartan visas, och man väljer dokument i listan.
 
