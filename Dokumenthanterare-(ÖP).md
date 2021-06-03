@@ -1,8 +1,10 @@
-Dokumenthanteraren är ursprungligen utvecklad för Uddevalla kommuns behov. Den är främst avsedd att fungera för översiktsplaner eller liknande tillämpningar. Det är det möjligt att lägga till utförliga texter och koppla dessa till ett kartbokmärke. Det går att skapa flera dokument, men en karta kan endast ha ett dokument. Det finns en nyare dokumenthanterare (2.0) som innehåller fler och bättre funktioner jämfört med den här äldre varianten. 
+Dokumenthanteraren är ursprungligen utvecklad för Uddevalla kommuns behov, men sedan vidareutvecklad av andra "HAJK-kommuner". Den är främst avsedd att fungera för översiktsplaner eller liknande tillämpningar. Det är det möjligt att lägga till utförliga texter och koppla dessa till ett kartbokmärke. Det går att skapa flera dokument, men en karta kan endast ha ett dokument. Det finns en nyare dokumenthanterare (2.0) som innehåller fler och bättre funktioner jämfört med den här äldre varianten. 
 
 _Denna dokumentation är huvudsakligen giltig för Hajk 3.1 och framåt._
 
 ## Användargränssnitt
+
+Bilden nedan visar hur dokumenthanteraren möjliggör "samspel" mellan text och karta. Om du t ex klickar på knappen "Karta" i textfönstret till vänster, så visas motsvarande kartlager i kartan. Om du istället t ex klickar på kapitellänken "Natur och friluftsliv" i kartlagerfönstret till höger, så visas motsvarande textavsnitt i textfönstret. Att klicka på kapitellänkarna ovanför tar dig till motsvarande huvudkapitel etc.
 
 ![Bild på Uddevalla ÖP med textdokument och lagerhanterare](https://user-images.githubusercontent.com/54808837/120635966-59ae3300-c46d-11eb-9dda-4f9a2d31f7fd.png)
 
