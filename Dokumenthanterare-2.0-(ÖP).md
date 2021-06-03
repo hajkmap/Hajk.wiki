@@ -29,7 +29,7 @@ När ett kapitel är expanderat går det att redigera och läsa text. Tryck på 
 
 ![Bild på kapitel i expanderat läge.](https://user-images.githubusercontent.com/54808837/65253885-acaa5000-dafb-11e9-8f4c-d1783154cf4f.png)
 
-Skriv text och använd formateringsknapparna för att styra formatering och layout. **Ett tips:** Det kan vara en klar fördel att ha texten färdig i t ex ett Word-dokument och sedan göra "copy-paste" av texten till respektive inmatningsfält för text.
+Skriv text och använd formateringsknapparna för att styra formatering och layout.
 
 Bilder läggs till genom att trycka på knappen men en bild-ikon.![Bild på Bild-ikon](https://user-images.githubusercontent.com/54808837/65305651-09514d80-db84-11e9-9d11-2d63b3c995d3.png)
  
