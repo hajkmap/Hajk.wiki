@@ -21,3 +21,14 @@ Bocka i de WFS-söktjänster du vill använda. (Hur du skapar WFS-söktjänster 
 Bocka i de spatiala sökverktyg (sökmetoder) du vill att användaren ska kunna välja mellan. Ändra färginställningarna om så önskas.
 
 ![Bild på Spatiala sökverktyg](https://user-images.githubusercontent.com/54808837/120654966-79038b00-c482-11eb-9bc2-2307e427cc49.png)
+
+Ange eller ändra de värden du önskar nedan.
+
+![Bild på Alternativ för visning och träffikon](https://user-images.githubusercontent.com/54808837/120664888-9852e600-c48b-11eb-9333-a2678f9979e4.png)
+
+Ändra färger om så önskas.
+
+![Bild på inställningar för utseende](https://user-images.githubusercontent.com/54808837/120665292-ed8ef780-c48b-11eb-8827-1eb729edc82b.png)
+
+
+När du är nöjd klicka på **Spara**.
