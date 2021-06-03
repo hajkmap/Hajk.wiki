@@ -3,7 +3,8 @@ Du kan skapa egna söktjänster genom att använda WFS-tjänster från geoserver
 _Detta dokument är främst giltigt för Hajk 3.5 och framåt._
  
 ## Användargränssnitt
-Söktjänster är de sk WFS-tjänster som användaren kan använda genom att ange en söktext i sökfältet eller genom att använda någon av de spatiala sökverktyg i kartan. Se mer i [Guide för sökverktyget](https://github.com/hajkmap/Hajk/files/6276475/Guide_sok_HenrikH.pdf)
+
+Söktjänster är de sk WFS-tjänster som användaren kan använda genom att ange en söktext i sökfältet eller genom att använda någon av de spatiala sökverktyg i kartan. Se mer i [Guide för sökverktyget](https://github.com/hajkmap/Hajk/files/6276475/Guide_sok_HenrikH.pdf) som också finns tillgänglig på Hajks välkomstsida.
 
 ![Bild på sökfunktioner i kartan](https://user-images.githubusercontent.com/54808837/120659259-7b67e400-c486-11eb-95c2-9d0606285525.png)
 
