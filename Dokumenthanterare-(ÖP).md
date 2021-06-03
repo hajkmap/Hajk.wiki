@@ -8,6 +8,10 @@ _Denna dokumentation är huvudsakligen giltig för Hajk 3.1 och framåt._
 
 ## Bygga upp och redigera dokument
 
+För att skapa ett nytt dokument och anpassa inställningar, se nedan under avsnittet _Administration_.
+
+När du har skapat grunden för ett dokument, så gör du följande för att lägga till kapitel, text och bilder m.m:
+
 Klicka på knappen _**Lägg till kapitel**_ för att lägga till en ny rubrik. 
 Ange därefter ett namn på kapitlet, tryck sedan på **OK** för att verkställa.
 
