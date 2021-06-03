@@ -98,7 +98,7 @@ Ange värden för följande inställningar som visas i bilden nedan (med exempel
 
 **Sammanfattning** t ex en beskrivning av vad dokumentet innehåller. Sammanfattningen visas i verktygets fönster.
 
-Resterande inställningar beror på om man har NodeJS eller .NET som backend.
+Resterande inställningar beror på om man har NodeJS eller .NET som backend. _**OBS! Exemplen för .NodeJs-backendmiljö är för närvarande inte verifierade och fungerar kanske därför inte.**_
 
 **Länk till tjänst** t ex: _karta.se/api/v1/informative/load_ (för .NodeJs) eller _karta.se/mapservice/informative/load_ (för .NET)
 
@@ -106,14 +106,14 @@ Resterande inställningar beror på om man har NodeJS eller .NET som backend.
 
 **Virtuell mapp till tjänst** t ex: _karta.se/api/v1/temp/_  (för .NodeJs) eller _karta.se/mapservice/temp/_ (för .NET)
 
-_**OBS! Exemplen ovan för .NodeJs-backendmiljö är för närvarande inte verifierade och fungerar kanske därför inte.**_
 
-![Bild på övriga inställningar](https://user-images.githubusercontent.com/54808837/120639927-3043d600-c472-11eb-8095-17866fb789f2.png)
 
 Den sista mappen "temp" ska skapas i mappen under api/v1 (NodeJs) respektive mapservice (.NET) och den användare som IIS körs av (IISUSRS) behöver skrivrättigheter till denna. Det är här utskriften, i form av en Pdf-fil, temporärt hamnar som användaren sedan kan ladda ner och skriva ut.
 
-**Välj dokument**
+**Välj dokument**. I samband med att man skapar dokument ska man ange till vilken karta dokumentet kan kopplas. De dokument som är kopplade till den aktuella kartan visas, och man väljer dokument i listan.
 
-I samband med att man skapar dokument ska man ange till vilken karta dokumentet kan kopplas. De dokument som är kopplade till den aktuella kartan visas, och man väljer dokument i listan.
+![Bild på övriga inställningar](https://user-images.githubusercontent.com/54808837/120639927-3043d600-c472-11eb-8095-17866fb789f2.png)
+
+
 
 När dessa inställningar är klara är du redo för att lägga till kapitel, text och bilder m.m. Se ovan under avsnittet _Bygga upp och redigera dokument_.
