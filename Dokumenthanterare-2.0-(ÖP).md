@@ -89,9 +89,19 @@ Välj därefter vilken karta som dokumentet skall kopplas till. Det går att kop
 ![Bild på verktygsaktivering](https://user-images.githubusercontent.com/54808837/120626468-f8816200-c462-11eb-9023-ce964e5c9697.png)
 
 Startdokument: Dokument som ska vara öppet när kartan öppnas. Lämnas tomt om inget dokument ska visas.
+
 Paneltitel: Titel på dokumentverktygets panel. Detta visas högst upp i panelen.
+
 Knapptitel: Text på knapp som öppnar verktyget.
 
+Övriga styr om sökning, utskrift ska vara aktiverade samt vad som ska hända vid klick på kartlänk.
+
 ![Bild på Generella inställningar](https://user-images.githubusercontent.com/54808837/120625851-5eb9b500-c462-11eb-8dbf-d002bb1cb65b.png)
+
+Om du vill att innehållsförteckning ska vara aktiverad bockar du i detta samt anger en eventuell titel för denna. Man kan också ange hur många nivåer av innehållsförteckningen som ska visas (default 1).
+
+Nederst i faktarutan kan man styra färgerna för denna. Notera att detta kan åsidosätta dark/light-mode.
+
+![image](https://user-images.githubusercontent.com/54808837/120634876-10a9af00-c46c-11eb-8e93-ce17468873d2.png)
 
 När dessa inställningar är klara är du redo för att lägga till kapitel, text och bilder m.m. SE ovan under avsnittet _Bygga upp och redigera dokument_.
