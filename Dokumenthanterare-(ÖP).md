@@ -4,17 +4,9 @@ _Denna dokumentation är huvudsakligen giltig för Hajk 3.1 och framåt._
 
 ## Användargränssnitt
 
-Klicka på knappen _**Skapa nytt dokument**_.
+![Bild på Uddevalla ÖP med textdokument och lagerhanterare](https://user-images.githubusercontent.com/54808837/120635966-59ae3300-c46d-11eb-9dda-4f9a2d31f7fd.png)
 
-![Bild på knappen Skapa nytt dokument](https://user-images.githubusercontent.com/54808837/65250121-59350380-daf5-11e9-8e37-a265cab5c1e1.png)
-
-Fyll i namn på dokumentet. Namnet får inte innehålla åäö, specialtecken eller mellanslag. Det går inte heller att mata in dessa tecken i formuläret.
-
-![Bild på indatafält för namn på dokumentet.](https://user-images.githubusercontent.com/54808837/65250133-63570200-daf5-11e9-8873-f4f09dcc6bfa.png)
-
-Välj därefter vilken karta som dokumentet skall kopplas till. Det går att koppla flera dokument till samma karta, men ett kan vara aktiverat åt gången. Gå till fliken _**Kartinställningar > Verktyg > Dokumenthanterare**_ för att välja aktivt dokument.
-
-![Bild på verktygsmenyer för Dokumenthanterare och val av dokument.](https://user-images.githubusercontent.com/54808837/65250169-71a51e00-daf5-11e9-9819-0ce8b7885401.png)
+## Bygga upp och redigera dokument
 
 Klicka på knappen _**Lägg till kapitel**_ för att lägga till en ny rubrik. 
 Ange därefter ett namn på kapitlet, tryck sedan på **OK** för att verkställa.
@@ -87,7 +79,18 @@ Rubriken visas i verktygsmenyn och i verktygets fönster.
 
 När användaren öppnar olika kapitel visas en navigeringshjälp överst i fönstret. Titeln anger den översta nivån och klickar man på den kommer man tillbaka till starten på dokumentet. Titeln kan t ex sättas till "Start".
 
-**Sammanfattning** 
+## Administration
+Klicka på knappen _**Skapa nytt dokument**_.
+
+![Bild på knappen Skapa nytt dokument](https://user-images.githubusercontent.com/54808837/65250121-59350380-daf5-11e9-8e37-a265cab5c1e1.png)
+
+Fyll i namn på dokumentet. Namnet får inte innehålla åäö, specialtecken eller mellanslag. Det går inte heller att mata in dessa tecken i formuläret.
+
+![Bild på indatafält för namn på dokumentet.](https://user-images.githubusercontent.com/54808837/65250133-63570200-daf5-11e9-8873-f4f09dcc6bfa.png)
+
+Välj därefter vilken karta som dokumentet skall kopplas till. Det går att koppla flera dokument till samma karta, men ett kan vara aktiverat åt gången. Gå till fliken _**Kartinställningar > Verktyg > Dokumenthanterare**_ för att välja aktivt dokument.
+
+![Bild på verktygsmenyer för Dokumenthanterare och val av dokument.](https://user-images.githubusercontent.com/54808837/65250169-71a51e00-daf5-11e9-9819-0ce8b7885401.png) 
 
 Här kan man ge en beskrivning av vad dokumentet innehåller. Sammanfattningen visas i verktygets fönster.
 
