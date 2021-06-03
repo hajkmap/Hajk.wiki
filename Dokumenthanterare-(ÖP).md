@@ -73,17 +73,7 @@ Tryck på knappen _**Ta bort**_ för att radera kapitlet.
 **OBS! När ett kapitel raderas försvinner också dess underkapitel.**
 
 ## Administration
-Här nedan förklaras de plugin-specifika inställningar som ställs in i HAJK:s administrationsgränssnitt.
 
-**Rubrik** 
-
-Rubriken visas i verktygsmenyn och i verktygets fönster.
-
-**Titel**
-
-När användaren öppnar olika kapitel visas en navigeringshjälp överst i fönstret. Titeln anger den översta nivån och klickar man på den kommer man tillbaka till starten på dokumentet. Titeln kan t ex sättas till "Start".
-
-## Administration
 Klicka på knappen _**Skapa nytt dokument**_.
 
 ![Bild på knappen Skapa nytt dokument](https://user-images.githubusercontent.com/54808837/65250121-59350380-daf5-11e9-8e37-a265cab5c1e1.png)
@@ -109,3 +99,5 @@ Den sista mappen "temp" ska skapas i mappservice-mappen och den användare som I
 **Välj dokument**
 
 I samband med att man skapar dokument ska man ange till vilken karta dokumentet kan kopplas. De dokument som är kopplade till den aktuella kartan visas, och man väljer dokument i listan.
+
+När dessa inställningar är klara är du redo för att lägga till kapitel, text och bilder m.m. Se ovan under avsnittet _Bygga upp och redigera dokument_.
