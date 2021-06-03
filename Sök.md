@@ -1,6 +1,6 @@
 ## Användargränssnitt
 
-![Bild på Sökverktyget i HAJK Henriks dokumentation](https://user-images.githubusercontent.com/54808837/120653089-ab13ed80-c480-11eb-874c-37c711d46c0e.png)
+Se mer i [Guide för sökverktyget](https://github.com/hajkmap/Hajk/files/6276475/Guide_sok_HenrikH.pdf) som också finns tillgänglig på Hajks välkomstsida.
 
 ## Administration
 
