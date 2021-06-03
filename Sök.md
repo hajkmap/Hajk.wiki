@@ -14,7 +14,7 @@ Markera verktyget Sök i verktygslistan, aktivera denna och börja med att ange 
 
 ![Bild på Generella sökinställningar](https://user-images.githubusercontent.com/54808837/120653746-47d68b00-c481-11eb-9945-a3df70a93508.png)
 
-Bocka i de WFS-söktjänster du vill använda. (Hur du skapar WFS-söktjänster kan du läsa mer om på dokumentationssidan om Editering).
+Bocka i de WFS-söktjänster du vill använda.
 
 ![Bild på Söktjänster](https://user-images.githubusercontent.com/54808837/120654098-a56ad780-c481-11eb-92ac-0a32eade6740.png)
 
