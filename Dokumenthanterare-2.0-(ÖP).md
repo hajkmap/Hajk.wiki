@@ -104,4 +104,4 @@ Nederst i faktarutan kan man styra färgerna för denna. Notera att detta kan å
 
 ![image](https://user-images.githubusercontent.com/54808837/120634876-10a9af00-c46c-11eb-8e93-ce17468873d2.png)
 
-När dessa inställningar är klara är du redo för att lägga till kapitel, text och bilder m.m. SE ovan under avsnittet _Bygga upp och redigera dokument_.
+När dessa inställningar är klara är du redo för att lägga till kapitel, text och bilder m.m. Se ovan under avsnittet _Bygga upp och redigera dokument_.
