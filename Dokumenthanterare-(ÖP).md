@@ -88,35 +88,29 @@ Välj därefter vilken karta som dokumentet skall kopplas till. Det går att kop
 
 ![Bild på verktygsmenyer för Dokumenthanterare och val av dokument.](https://user-images.githubusercontent.com/54808837/65250169-71a51e00-daf5-11e9-9819-0ce8b7885401.png)
 
-_**Beskrivning**_ text som visas inne i widget-knappen om en sådan används.
+Ange värden för följande inställningar som visas i bilden nedan (med exempel från en NodeJs backend-miljö):
+ 
+**Beskrivning** text som visas inne i widget-knappen (om en sådan används).
 
-_**Rubrik**_ t ex vad som ska stå överst i text-fönstret.
+**Rubrik** t ex vad som ska stå överst i text-fönstret.
 
-_**Titel**_ t ex Översiktsplan. 
+**Titel** t ex Översiktsplan. 
 
-_**Sammanfattning**_ t ex en beskrivning av vad dokumentet innehåller. Sammanfattningen visas i verktygets fönster.
+**Sammanfattning** t ex en beskrivning av vad dokumentet innehåller. Sammanfattningen visas i verktygets fönster.
 
 Resterande inställningar beror på om man har NodeJS eller .NET som backend.
 
-**Alternativ 1: NodeJS backend**
+**Länk till tjänst** t ex: _karta.se/api/v1/informative/load_ (för .NodeJs) eller _karta.se/mapservice/informative/load_ (för .NET)
 
-_**Länk till tjänst**_ t ex: https://karta.se/api/v1/informative/load 
+**Länk till export** t ex: _karta.se/api/v1/export/document_ (för .NodeJs) eller _karta.se/mapservice/informative/load_ (för .NET)
 
-_**Länk till export**_ t ex: https://karta.se/api/v1/export/document   **OBS! Ej bekräftat fungerande exempel**
+**Virtuell mapp till tjänst** t ex: _karta.se/api/v1/temp/_  (för .NodeJs) eller _karta.se/mapservice/temp/_ (för .NET)
 
-_**Virtuell mapp till tjänst**_ t ex: https://karta.se/api/v1/temp/    **OBS! Ej bekräftat fungerande exempel**
-
-**Alternativ 2: .NET backend**
-
-_**Länk till tjänst**_ t ex: https://karta.se/mapservice/informative/load 
-
-_**Länk till export**_ t ex: https://karta.se/mapservice/export/document
-
-_**Virtuell mapp till tjänst**_ t ex: https://karta.se/mapservice/temp/
+_**OBS! Exemplen ovan för .NodeJs-backendmiljö är för närvarande inte verifierade och fungerar kanske därför inte.**_
 
 ![Bild på övriga inställningar](https://user-images.githubusercontent.com/54808837/120639927-3043d600-c472-11eb-8095-17866fb789f2.png)
 
-Den sista mappen "temp" ska skapas i mappen under api/v1 (NodeJS) respektive mapservice (.NET) och den användare som IIS körs av (IIUSRS) behöver skrivrättigheter till denna. Det är här utskriften, i form av en Pdf-fil, temporärt hamnar som användaren sedan kan ladda ner och skriva ut.
+Den sista mappen "temp" ska skapas i mappen under api/v1 (NodeJs) respektive mapservice (.NET) och den användare som IIS körs av (IISUSRS) behöver skrivrättigheter till denna. Det är här utskriften, i form av en Pdf-fil, temporärt hamnar som användaren sedan kan ladda ner och skriva ut.
 
 **Välj dokument**
 
