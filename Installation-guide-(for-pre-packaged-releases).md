@@ -41,7 +41,7 @@ _Please note: the instructions below assume Hajk release 3.5. Make sure to repla
 1. Unpack the zip file
 1. `cd hajk-v.3.5.0-nodejs`
 1. `npm install`
-1. `npm start`
+1. `node index.js`
 1. Go to `localhost:3002` for the client app
 1. Administration: use the full-fledged admin UI located on `localhost:3002/admin`. (There's even an API explorer, check out `localhost:3002/api-explorer` for the OpenAPI Specification of backend.) 
 1. For information on fine-tuning the setup, please refer to the following section.
