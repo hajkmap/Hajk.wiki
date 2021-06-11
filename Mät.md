@@ -11,7 +11,7 @@ Finns stöd för att rita
 Anger vilken plats i Drawer som verktyget ska få.
 
 #### Verktygsplacering:
-Fyra alternativ finns att välja på
+Fyra alternativ finns att välja på  
     _Drawer:_ Verktyger lägger sig i vänster spalten bland Kartverktygen  
     ![image](https://user-images.githubusercontent.com/50202826/121682964-05ceca00-cabd-11eb-93fa-0bfa0a28aace.png)  
     _Widget left/right:_ Visar verktyget i kartfönstret till vänster eller höger    
