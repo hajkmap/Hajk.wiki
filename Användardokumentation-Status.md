@@ -1,6 +1,6 @@
 | Kapitel  | Reviderad |
 | ------------- | --------- |
-| Lagerhantering  | 2020-11-24 |
+| Lagerhantering  | 2021-06-11 |
 | Skapa söktjänster  |  2021-06-03 |
 | Sök  |  2021-06-03 |
 | Utskrift  | 2021-06-03 |
