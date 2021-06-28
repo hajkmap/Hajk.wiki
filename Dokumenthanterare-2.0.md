@@ -1,5 +1,3 @@
-# Dokumenthanterare 2.0
-
 Dokumenthanterare 2.0 är ett plugin som används för att visa större mängder text i HAJK. Primär användning idag är för översiktsplaner men det skulle kunna användas för valfri textmängd.
 
 Dokumenten tillverkas och konfigureras separat i fliken Dokumenthanterare 2.0. Dokumenten är fristående och kan användas i flera kartor.
@@ -233,7 +231,6 @@ Det finns tre olika sorters länkar man kan lägga in i ett dokument. Det går a
 <details>
   <summary>Länka från kartlager till dokument eller webb</summary>
 
-.
 På samma sätt som man kan länka mellan eller inom dokument så kan man också länka från en extern plats till ett dokument eller ett specifikt kapitel i ett dokument. Ett exempel på det är att objekt i ett kartlager kan innehålla länkar så när man infoklickar på ett objekt i kartan så kan man därifrån klicka sig vidare in i ett dokument. Ett kartobjekt kan också ha länkar till en extern webbsida.
 
 ![infoklick](https://user-images.githubusercontent.com/23458086/123641726-d8a34b00-d822-11eb-86a7-7205bcf87be8.png)
