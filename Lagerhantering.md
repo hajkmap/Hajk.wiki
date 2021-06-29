@@ -169,6 +169,10 @@ Högsta zoomnivå där lagret visas. OBS! Man anger den nivå i sitt gridset dä
 
 Bocka i kryssrutan för att visa enklare metadata för användaren. Det går att lägga in text samt länka till externa dokument för mer information.
 
+#### Tidslinjedatum
+
+Används av [tidslinjevertyget](https://github.com/hajkmap/Hajk/wiki/Tidslinje) för att visa förändring över tid.
+
 ### Vektorlager
 
 #### Dataformat
