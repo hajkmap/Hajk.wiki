@@ -16,7 +16,7 @@ Dokumentationen är inte färdigställd, mer info om vilka kapitel som är klara
 * [[Länk till kartan|Länk till kartan]]
 * [[Skapa buffertzon|Skapa buffertzon]]
 * [[Dokumenthanterare (ÖP)|Dokumenthanterare (ÖP)]]
-* [[Dokumenthanterare 2.0 (ÖP)|Dokumenthanterare 2.0 (ÖP)]]
+* [[Dokumenthanterare 2.0|Dokumenthanterare 2.0]]
 * [[Navigation|Navigation]]
 * [[Om kartan|Om kartan]]
 * [[Snabbval|Snabbval]]
