@@ -3,11 +3,11 @@ Dokumentationen är inte färdigställd, mer info om vilka kapitel som är klara
 
 
 ## Innehållsförteckning
-* [[Lagerhantering|Lagerhantering]]                           _rev 2021-06-29_
-* [[Skapa söktjänster|Skapa söktjänster]]                     _rev 2021-08-26_
-* [[Sök|Sök]]                                                 _rev 2021-08-26_
+* [[Lagerhantering|Lagerhantering]]
+* [[Skapa söktjänster|Skapa söktjänster]]
+* [[Sök|Sök]]
 * [[Utskrift|Utskrift]]
-* [[Utskrift (på klienten)|Utskrift (på klienten)]]
+* [[Utskrift (aktuell version)|Utskrift (aktuell version)]]
 * [[Rita och mät|Rita och mäta]]
 * [[Infoklick|Infoklick]]
 * [[Mät|Mät]]
