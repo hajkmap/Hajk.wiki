@@ -3,9 +3,7 @@ Dokumentationen är inte färdigställd, mer info om vilka kapitel som är klara
 
 
 ## Innehållsförteckning
-| Kapitel  | Reviderad |
-| ------------- | --------- |
-| [[Lagerhantering|Lagerhantering]] | 2021-06-29 |
+* [[Lagerhantering|Lagerhantering]] 2021-06-29 |
 | [[Skapa söktjänster|Skapa söktjänster]] | 2021-08-26 |
 | [[Sök|Sök]] | 2021-08-26 |
 
