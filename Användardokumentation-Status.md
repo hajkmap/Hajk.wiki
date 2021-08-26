@@ -6,7 +6,7 @@
 | Experimental features | 2020-08-27 |
 | Google Street View | 2020-11-24 |
 | Infoklick | 2021-04-20 |
-| Installation guides | 2021-06-09 |
+| Installation guide | 2021-06-09 |
 | Lagerhantering | 2021-06-29 |
 | Länk till kartan | 2020-11-24 |
 | Mät | 2021-06-11 |
