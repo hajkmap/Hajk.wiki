@@ -2,17 +2,53 @@ Dokumenthanteraren är ursprungligen utvecklad för Uddevalla kommuns behov, men
 
 _Denna dokumentation är huvudsakligen giltig för Hajk 3.5 och framåt._
 
-## Användargränssnitt
-
 Bilden nedan visar hur dokumenthanteraren möjliggör "samspel" mellan text och karta. Om du t ex klickar på knappen "Karta" i textfönstret till vänster, så visas motsvarande kartlager i kartan. Om du istället t ex klickar på kapitellänken "Natur och friluftsliv" i kartlagerfönstret till höger, så visas motsvarande textavsnitt i textfönstret. Att klicka på kapitellänkarna ovanför tar dig till motsvarande huvudkapitel etc.
 
 ![Bild på Uddevalla ÖP med textdokument och lagerhanterare](https://user-images.githubusercontent.com/54808837/120635966-59ae3300-c46d-11eb-9dda-4f9a2d31f7fd.png)
 
-## Bygga upp och redigera dokument
+## Konfigurera verktyget
 
-För att skapa ett nytt dokument och anpassa inställningar, se nedan under avsnittet _Administration_.
+Klicka på knappen _**Skapa nytt dokument**_.
 
-När du har skapat grunden för ett dokument, så gör du följande för att lägga till kapitel, text och bilder m.m:
+![Bild på knappen Skapa nytt dokument](https://user-images.githubusercontent.com/54808837/65250121-59350380-daf5-11e9-8e37-a265cab5c1e1.png)
+
+Fyll i namn på dokumentet. Namnet får inte innehålla åäö, specialtecken eller mellanslag. Det går inte heller att mata in dessa tecken i formuläret.
+
+![Bild på indatafält för namn på dokumentet.](https://user-images.githubusercontent.com/54808837/65250133-63570200-daf5-11e9-8873-f4f09dcc6bfa.png)
+
+Välj därefter vilken karta som dokumentet skall kopplas till. Det går att koppla flera dokument till samma karta, men ett kan vara aktiverat åt gången. Gå till fliken _**Kartinställningar > Verktyg > Dokumenthanterare**_ för att välja aktivt dokument.
+
+![Bild på verktygsmenyer för Dokumenthanterare och val av dokument.](https://user-images.githubusercontent.com/54808837/65250169-71a51e00-daf5-11e9-9819-0ce8b7885401.png)
+
+Ange värden för följande inställningar som visas i bilden nedan (med exempel från en NodeJs backend-miljö):
+ 
+_**Beskrivning**_ text som visas inne i widget-knappen (om en sådan används).
+
+_**Rubrik**_ t ex vad som ska stå överst i text-fönstret.
+
+_**Titel**_ t ex Översiktsplan. 
+
+_**Sammanfattning**_ t ex en beskrivning av vad dokumentet innehåller. Sammanfattningen visas i verktygets fönster.
+
+Resterande inställningar beror på om man har NodeJS eller .NET som backend. **OBS! Exemplen för .NodeJs-backendmiljö är för närvarande inte verifierade och fungerar kanske därför inte.**
+
+**Länk till tjänst** t ex: _karta.se/api/v1/informative/load_ (för .NodeJs) eller _karta.se/mapservice/informative/load_ (för .NET)
+
+_**Länk till export**_ t ex: _karta.se/api/v1/export/document_ (för .NodeJs) eller _karta.se/mapservice/informative/load_ (för .NET)
+
+_**Virtuell mapp till tjänst**_ t ex: _karta.se/api/v1/temp/_  (för .NodeJs) eller _karta.se/mapservice/temp/_ (för .NET)
+
+Den sista mappen "temp" ska skapas i mappen under api/v1 (NodeJs) respektive mapservice (.NET) och den användare som IIS körs av (IISUSRS) behöver skrivrättigheter till denna. Det är här utskriften, i form av en Pdf-fil, temporärt hamnar som användaren sedan kan ladda ner och skriva ut.
+
+_**Välj dokument**_. I samband med att man skapar dokument ska man ange till vilken karta dokumentet kan kopplas. De dokument som är kopplade till den aktuella kartan visas, och man väljer dokument i listan.
+
+![Bild på övriga inställningar](https://user-images.githubusercontent.com/54808837/120639927-3043d600-c472-11eb-8095-17866fb789f2.png)
+
+När dessa inställningar är klara är du redo för att lägga till kapitel, text och bilder m.m. (se nedan).
+
+## Skapa dokument
+
+När du har konfigurerat grunden för ett dokument, så gör du följande för att lägga till kapitel, text och bilder m.m:
 
 Klicka på knappen _**Lägg till kapitel**_ för att lägga till en ny rubrik. 
 Ange därefter ett namn på kapitlet, tryck sedan på **OK** för att verkställa.
@@ -74,43 +110,3 @@ Tryck på knappen _**Ta bort**_ för att radera kapitlet.
 
 **OBS! När ett kapitel raderas försvinner också dess underkapitel.**
 
-## Administration
-
-Klicka på knappen _**Skapa nytt dokument**_.
-
-![Bild på knappen Skapa nytt dokument](https://user-images.githubusercontent.com/54808837/65250121-59350380-daf5-11e9-8e37-a265cab5c1e1.png)
-
-Fyll i namn på dokumentet. Namnet får inte innehålla åäö, specialtecken eller mellanslag. Det går inte heller att mata in dessa tecken i formuläret.
-
-![Bild på indatafält för namn på dokumentet.](https://user-images.githubusercontent.com/54808837/65250133-63570200-daf5-11e9-8873-f4f09dcc6bfa.png)
-
-Välj därefter vilken karta som dokumentet skall kopplas till. Det går att koppla flera dokument till samma karta, men ett kan vara aktiverat åt gången. Gå till fliken _**Kartinställningar > Verktyg > Dokumenthanterare**_ för att välja aktivt dokument.
-
-![Bild på verktygsmenyer för Dokumenthanterare och val av dokument.](https://user-images.githubusercontent.com/54808837/65250169-71a51e00-daf5-11e9-9819-0ce8b7885401.png)
-
-Ange värden för följande inställningar som visas i bilden nedan (med exempel från en NodeJs backend-miljö):
- 
-_**Beskrivning**_ text som visas inne i widget-knappen (om en sådan används).
-
-_**Rubrik**_ t ex vad som ska stå överst i text-fönstret.
-
-_**Titel**_ t ex Översiktsplan. 
-
-_**Sammanfattning**_ t ex en beskrivning av vad dokumentet innehåller. Sammanfattningen visas i verktygets fönster.
-
-Resterande inställningar beror på om man har NodeJS eller .NET som backend. **OBS! Exemplen för .NodeJs-backendmiljö är för närvarande inte verifierade och fungerar kanske därför inte.**
-
-**Länk till tjänst** t ex: _karta.se/api/v1/informative/load_ (för .NodeJs) eller _karta.se/mapservice/informative/load_ (för .NET)
-
-_**Länk till export**_ t ex: _karta.se/api/v1/export/document_ (för .NodeJs) eller _karta.se/mapservice/informative/load_ (för .NET)
-
-_**Virtuell mapp till tjänst**_ t ex: _karta.se/api/v1/temp/_  (för .NodeJs) eller _karta.se/mapservice/temp/_ (för .NET)
-
-Den sista mappen "temp" ska skapas i mappen under api/v1 (NodeJs) respektive mapservice (.NET) och den användare som IIS körs av (IISUSRS) behöver skrivrättigheter till denna. Det är här utskriften, i form av en Pdf-fil, temporärt hamnar som användaren sedan kan ladda ner och skriva ut.
-
-_**Välj dokument**_. I samband med att man skapar dokument ska man ange till vilken karta dokumentet kan kopplas. De dokument som är kopplade till den aktuella kartan visas, och man väljer dokument i listan.
-
-![Bild på övriga inställningar](https://user-images.githubusercontent.com/54808837/120639927-3043d600-c472-11eb-8095-17866fb789f2.png)
-
-
-När dessa inställningar är klara är du redo för att lägga till kapitel, text och bilder m.m. Se ovan under avsnittet _Bygga upp och redigera dokument_.
