@@ -22,7 +22,7 @@ Dokumentationen är inte färdigställd, mer info om vilka kapitel som är klara
 * [[Visa min position|Visa min position]]
 * [[Editering|Editering]]
 * [[Tyck till|Tyck till]]
-* [[Tidslinje][Tidslinje]]
+* [[Tidslinje|Tidslinje]]
 * [[Västtrafik|Västtrafik]]
 * [[Installation guide (for pre packaged releases)|Installation guide (for pre packaged releases)]]
 * [[Useful links for developers|Useful links for developers]]
