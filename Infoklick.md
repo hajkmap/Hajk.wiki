@@ -1,35 +1,44 @@
 ## Användargränssnitt
+
 Infoclick-rutor visas för:
+
 - **objekt i kartan** som användaren klickar och som returnerar värden
 - **sökresultat** när användaren klickar in sig i ett resultat och visar detaljvyn
 
 ## Administration
 
 ### Värden från databasen
+
 För att fånga upp värden från databaskolumner och visa i infoclickrutan ska man **hänvisa till kolumnens namn inom _curly brackets_**. Exempelvis hämtas värdet för kolumnen `postnr` på följande sätt:
+
 ```
 Postnummer: {postnr}
 ```
 
 och resulterar i följande ut till användaren:
+
 > Postnummer: 123 45
 
 Det är möjligt att **endast visa en viss text om ett visst värde finns**. Till det använder man if-syntaxen, enligt nedan:
+
 ```
-Den här texten visas alltid. 
+Den här texten visas alltid.
 {{if {anll_id1}}}Den här texten visas bara om anll_id1 har ett värde.{{/if}}
 {{if {anll_id1}="foobar"}}Den här texten visas bara om anll_id1s värde är "foobar".{{/if}}
 ```
 
 ### Formatering
+
 Formateringen av text som visas för användaren görs med hjälp av Markdown (rekommenderat tillvägagångssätt) eller HTML.
 
 #### Markdown
+
 Hajk stödjer hela Markdown enligt specifikationen för [GitHub Flavoured Markdown](https://github.github.com/gfm/).
 
-Exempel på bra ställen att börja med Markdown är [här](https://www.markdowntutorial.com/) och [här](https://remarkjs.github.io/react-markdown/). 
+Exempel på bra ställen att börja med Markdown är [här](https://www.markdowntutorial.com/) och [här](https://remarkjs.github.io/react-markdown/).
 
 Dessutom finns stöd för **tabeller**, de skapas så här:
+
 ```
 | Kolumn 1  | Kolumn 2 |
 | --------  | -------- |
@@ -39,19 +48,298 @@ Dessutom finns stöd för **tabeller**, de skapas så här:
 
 För ett längre exempel som kan användas rakt av i Hajk, se Appendix A.
 
+#### Hajk-specifika Markdown-filter och formateringsfunktioner
+
+#### roundToDecimals
+
+Beskrivning: Avrundar ett tal till x antal decimaler.
+
+Exempel:
+
+value = '45.32465456'
+
+`{value|roundToDecimals(2)}`
+
+Resultat: 45,32
+
+---
+
+#### replace
+
+Beskrivning: Ersätter alla förekomster av en stäng med en ny sträng.
+
+Exempel:
+
+value = 'This is working BAD!!'
+
+`{value|replace('BAD','GOOD')}`
+
+Resultat: This is working GOOD!!
+
+---
+
+#### default/fallback
+
+Beskrivning: Om attributet inte har ett värde, returnera då ett specificerat värde.
+
+Exempel:
+
+value = ''
+
+`{value|default('No value found')}`
+
+Resultat: No value found
+
+---
+
+#### equals
+
+Beskrivning: Om värdet är lika med funktionens första argument, returnera då andra argumentet, annars så returneras 3:dje.
+
+Exempel:
+
+value = 'true'
+
+`{value|equals('true', 'yes', 'no')}`
+
+Resultat: yes
+
+---
+
+#### notEquals
+
+Beskrivning: Om värdet inte är lika med funktionens första argument, returnera då andra argumentet, annars så returneras 3:dje.
+
+Exempel:
+
+value = 'false'
+
+`{value|notEquals('true', 'This value is not true', 'This value is true')}`
+
+Resultat: This value is not false
+
+---
+
+#### datetime
+
+Beskrivning: Funktionen formaterar från olika datum & tids-format till lokalt datum & tids-format.
+I exemplet skickas datum och tid med ISO-formatering in i funtionen.
+
+Exempel:
+
+value = '2021-06-03T13:04:12Z'
+
+`{value|datetime}`
+
+Resultat: 2021-06-03 13:04:12
+
+---
+
+#### date
+
+Beskrivning: Funktionen formaterar från olika datum & tids-format till lokalt datum-format.
+I exemplet skickas datum och tid med ISO-formatering in i funtionen.
+
+Exempel:
+
+value = '2021-06-03T13:04:12Z'
+
+`{value|date}`
+
+Resultat: 2021-06-03
+
+---
+
+#### time
+
+Beskrivning: Funktionen formaterar från olika datum & tids-format till lokalt tids-format.
+I exemplet skickas datum och tid med ISO-formatering in i funtionen.
+
+Exempel:
+
+value = '2021-06-03T13:04:12Z'
+
+`{value|time}`
+
+Resultat: 13:04:12
+
+---
+
+#### dateAddDays
+
+Beskrivning: Lägg till/tar bort x dagar på datumet.
+I exemplet skickas datum och tid med ISO-formatering in i funtionen.
+
+Exempel:
+
+value = '2021-06-03T13:04:12Z'
+
+`{value|dateAddDays(1)|datetime}`
+
+Resultat: 2021-06-04 13:04
+
+---
+
+Notera: Negativt värde flyttar datumet bakåt
+
+#### dateAddHours
+
+Beskrivning: Lägg till/tar bort x timmar på datumet.
+
+Exempel:
+
+value = '2021-06-03T13:04:12Z'
+
+`{value|dateAddHours(1)|datetime}`
+
+Resultat: 2021-06-03 14:04
+
+---
+
+Notera: Negativt värde flyttar tiden bakåt
+
+#### formatNumber
+
+Beskrivning: Lokal formatering av numret. Tusenseparator osv.
+
+Exempel:
+
+value = '98000'
+
+`{value|formatNumber}`
+
+Resultat: 98 000
+
+---
+
+#### toUpper
+
+Beskrivning: Gör texten till VERSALER
+
+Exempel:
+
+value = 'testing'
+
+`{value|toUpper}`
+
+Resultat: TESTING
+
+---
+
+#### toLower
+
+Beskrivning: Gör texten till gemener
+
+Exempel:
+
+value = 'TESTING'
+
+`{value|toLower}`
+
+Resultat: testing
+
+---
+
+#### capitalize
+
+Beskrivning: Gör första bokstaven i texten till versal.
+
+Exempel:
+
+value = 'testing'
+
+`{value|capitalize}`
+
+Resultat: Testing
+
+---
+
+#### substr
+
+Beskrivning: Returnerar specificerad del av texten.
+
+Exempel:
+
+value = 'abcdef'
+
+`{value|substr(2,4)}`
+
+Resultat: cdef
+
+---
+
+#### substring
+
+Beskrivning: Returnerar specificerad del av texten.
+
+Exempel:
+
+value = 'abcdef'
+
+`{value|substring(2,4)}`
+
+Resultat: cd
+
+---
+
+#### left
+
+Beskrivning: Returnerar allt till vänster om specificerad text.
+
+Exempel:
+
+value = 'probably_useful'
+
+`{value|left('_')}`
+
+Resultat: probably
+
+---
+
+#### right
+
+Beskrivning: Returnerar allt till höger om specificerad text.
+
+Exempel:
+
+`{'probably_useful'|right('_')}`
+
+Resultat: useful
+
+---
+
+#### trim
+
+Beskrivning: Rensa bort mellanslag etc från början och slutet av texten.
+
+Exempel:
+
+value = ' padded string '
+
+`{value|trim}`
+
+Resultat: 'padded string'
+
+---
+
 ### HTML
+
 Det är även möjligt - dock ej rekommenderat - att tillåta användning av HTML i infoclick. Inställningen hittas i administrationsgränsittet, under Verktyg->Infoclick. Det finns få anledningar att tillåta HTML då all formatering som kan uppnås med den kan lättare uppnås med Markdown.
 
 ### Läsa in värden från andra plugins
+
 Vissa plugins, exempelvis `DocumentHandler` kan tillhandahålla inforutan med komponenter som skapas inne i pluginet. Varje plugin har ett eget syntax för vad den förväntar sig för att skapa komponenten, se respektive plugins dokumentation. Det som är gemensamt är att den så kallade @@-syntaxen används, exempelvis:
+
 ```
 ** Länkar från dokumenthanteraren **
 {atag@@documenthandler}
 ```
 
 # Appendinx A. Ett längre Markdown-exempel
+
 Följande Markdown stöds fullt ut i FeatureInfo.
-```
+
+````
 # H1
 ## H2
 ### H3
@@ -79,22 +367,22 @@ Strikethrough uses two tildes. ~~Scratch this.~~
 
 1. First ordered list item
 2. Another item
-  * Unordered sub-list. 
+  * Unordered sub-list.
 1. Actual numbers don't matter, just that it's a number
   1. Ordered sub-list
 4. And another item.
 
     You can have properly indented paragraphs within list items. Notice the blank line above, and the leading spaces (at least one, but we'll use three here to also align the raw Markdown).
 
-    To have a line break without a paragraph, you will need to use two trailing spaces.  
-    Note that this line is separate, but within the same paragraph.  
+    To have a line break without a paragraph, you will need to use two trailing spaces.
+    Note that this line is separate, but within the same paragraph.
     (This is contrary to the typical GFM line break behaviour, where trailing spaces are not required.)
 
 * Unordered list can use asterisks
 - Or minuses
 + Or pluses
 
-# Links 
+# Links
 [I'm an inline-style link](https://www.google.com)
 
 [I'm an inline-style link with title](https://www.google.com "Google's Homepage")
@@ -107,8 +395,8 @@ Strikethrough uses two tildes. ~~Scratch this.~~
 
 Or leave it empty and use the [link text itself].
 
-URLs and URLs in angle brackets will automatically get turned into links. 
-http://www.example.com or <http://www.example.com> and sometimes 
+URLs and URLs in angle brackets will automatically get turned into links.
+http://www.example.com or <http://www.example.com> and sometimes
 example.com (but not on Github, for example).
 
 Some text to show that the reference links can follow later.
@@ -120,17 +408,17 @@ Some text to show that the reference links can follow later.
 # Images
 Here's our logo (hover to see the title text):
 
-Inline-style: 
+Inline-style:
 ![alt text](https://github.com/adam-p/markdown-here/raw/master/src/common/images/icon48.png "Logo Title Text 1")
 
-Reference-style: 
+Reference-style:
 ![alt text][logo]
 
 [logo]: https://github.com/adam-p/markdown-here/raw/master/src/common/images/icon48.png "Logo Title Text 2"
 
 # Code
 Inline `code` has `back-ticks around` it.
- 
+
 You can have blocks of code too, just use ``` and ``` on new lines.
 
 
@@ -144,7 +432,7 @@ Colons can be used to align columns.
 | zebra stripes | are neat      |    $1 |
 
 There must be at least 3 dashes separating each header cell.
-The outer pipes (|) are optional, and you don't need to make the 
+The outer pipes (|) are optional, and you don't need to make the
 raw Markdown line up prettily. You can also use inline Markdown.
 
 Markdown | Less | Pretty
@@ -158,7 +446,7 @@ Markdown | Less | Pretty
 
 Quote break.
 
-> This is a very long line that will still be quoted properly when it wraps. Oh boy let's keep writing to make sure this is long enough to actually wrap for everyone. Oh, you can *put* **Markdown** into a blockquote. 
+> This is a very long line that will still be quoted properly when it wraps. Oh boy let's keep writing to make sure this is long enough to actually wrap for everyone. Oh, you can *put* **Markdown** into a blockquote.
 
 # Breakes
 Three or more...
@@ -174,4 +462,4 @@ Asterisks
 ___
 
 Underscores
-```
+````
