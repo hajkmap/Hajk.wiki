@@ -12,9 +12,9 @@
 | Lagerhantering | 2021-06-29 |
 | Länk till kartan | 2020-11-24 |
 | Mät | 2021-06-11 |
-| Navigation |  |
+| Navigation | 2021-09-08 |
 | Om kartan |  2021-06-03 |
-| Rita och mät |  |
+| Rita och mät | 2021-09-08 |
 | Skapa buffertzon | 2020-11-24 |
 | Skapa söktjänster | 2021-08-26 |
 | Snabbval | 2020-11-24 |
