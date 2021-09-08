@@ -9,8 +9,8 @@ Klicka i kartan för att välja destination
 ![image](https://user-images.githubusercontent.com/50202826/132478920-b4eb59e0-5dde-4f9a-b7fb-6290107441cd.png)  
 Gå, bil, buss eller cykel
 
-När färdsättet är valt/ändras så presenteras färdvägen  
-![image](https://user-images.githubusercontent.com/50202826/132471335-cba6eb5a-88bc-4a32-9adc-6060ed3fb1d3.png)
-
+När färdsättet är valt/ändras så presenteras färdvägen, både som text och på kartan  
+![image](https://user-images.githubusercontent.com/50202826/132471335-cba6eb5a-88bc-4a32-9adc-6060ed3fb1d3.png)  
+![image](https://user-images.githubusercontent.com/50202826/132480111-1b3abe65-375b-4393-8f9e-dff2c756eb87.png)
 ## Administration
-Test
+![image](https://user-images.githubusercontent.com/50202826/132483017-1fee8bca-42a9-4257-9ddc-cf2173e27e40.png)
