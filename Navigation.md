@@ -13,4 +13,16 @@ När färdsättet är valt/ändras så presenteras färdvägen, både som text o
 ![image](https://user-images.githubusercontent.com/50202826/132471335-cba6eb5a-88bc-4a32-9adc-6060ed3fb1d3.png)  
 ![image](https://user-images.githubusercontent.com/50202826/132480111-1b3abe65-375b-4393-8f9e-dff2c756eb87.png)
 ## Administration
-![image](https://user-images.githubusercontent.com/50202826/132483017-1fee8bca-42a9-4257-9ddc-cf2173e27e40.png)
+#### Sorteringsordning
+Anger vilken plats i Drawer som verktyget ska få.
+
+#### Verktygsplacering:
+Fyra alternativ finns att välja på  
+    _Drawer:_ Verktyger lägger sig i vänster spalten bland Kartverktygen  
+    ![image](https://user-images.githubusercontent.com/50202826/132483017-1fee8bca-42a9-4257-9ddc-cf2173e27e40.png)  
+    _Widget left/right:_ Visar verktyget i kartfönstret till vänster eller höger  
+    ![image](https://user-images.githubusercontent.com/50202826/132483312-e6eebe58-d212-4219-beea-1208bc6b1c32.png)   
+    _Control button:_ Visar verktyget som en liten knapp till höger i kartfönstret  
+    ![image](https://user-images.githubusercontent.com/50202826/132483433-27254962-0119-4465-9fc5-cd5905b8238d.png)  
+
+
