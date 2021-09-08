@@ -4,11 +4,12 @@
 * Min position, plockar din gps-position som startpunkt
 * Välj i kartan, klicka i kartan för att välja startpunkt
 #### 2 Välj destination
-Klicka i kartan för att välja destinaion
+Klicka i kartan för att välja destination
 #### Välj färdsätt
-Gå, bill, buss eller cykel
+![image](https://user-images.githubusercontent.com/50202826/132478920-b4eb59e0-5dde-4f9a-b7fb-6290107441cd.png)  
+Gå, bil, buss eller cykel
 
-När färdsättet är valt/ändras så presenteras färdvägen i listan  
+När färdsättet är valt/ändras så presenteras färdvägen  
 ![image](https://user-images.githubusercontent.com/50202826/132471335-cba6eb5a-88bc-4a32-9adc-6060ed3fb1d3.png)
 
 ## Administration
