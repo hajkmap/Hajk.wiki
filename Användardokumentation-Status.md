@@ -1,7 +1,7 @@
 | Kapitel | Reviderad |
 | ------------- | --------- |
 | Användardokumentation HAJK 3 | 2021-08-26 |
-| Användardokumentation Status | 2021-08-26 |
+| Användardokumentation Status | 2021-09-08 |
 | Dokumenthanterare (ÖP) | 2021-08-26 |
 | Dokumenthanterare 2.0 | 2021-06-28 |
 | Editering | 2020-11-20 |
