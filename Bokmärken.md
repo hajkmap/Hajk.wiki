@@ -1,3 +1,11 @@
+## Användargränssnitt
+![image](https://user-images.githubusercontent.com/50202826/132459357-cd131c41-fdce-4041-9939-1e51db5cf55f.png)  
+Ange namn på bokmärket. Skapas flera bokmärken skapas en lista där den senaste som sparas läggs till sist i listan.  
+![image](https://user-images.githubusercontent.com/50202826/132486322-d03f1f4f-5695-4ed5-b245-dfcd6753b827.png)  
+Vid klick på sparas bokmärke zoomas/flyttas kartan till området och tänder lager som ska visas. 
+
+*_Bokmärkena sparas i cookien som används av kartan. Raderar/tömmer man webbläsarens cache så raderas även alla sparade bokmärken._*
+
 ## Administration
 #### Sorteringsordning
 Anger vilken plats i Drawer som verktyget ska få.
