@@ -26,4 +26,3 @@
 | [Utskrift (tidigare version)](https://github.com/hajkmap/Hajk/wiki/Utskrift-(tidigare-version)) | 3.x.x | 2021-06-10 |
 | [Visa min position](https://github.com/hajkmap/Hajk/wiki/Visa-min-position) | 3.x.x | 2020-11-24 |
 | [Västtrafik](https://github.com/hajkmap/Hajk/wiki/V%C3%A4sttrafik) | 3.x.x | 2021-05-17 |
-| [[Lagerhantering|Lagerhantering]] | 3.x.x | 2021-09-09 |
