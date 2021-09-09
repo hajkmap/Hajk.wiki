@@ -1,5 +1,5 @@
 ## Status på dokumentationen
-| Kapitel | Version på dokumentation | Reviderad |
+| Kapitel | Version | Reviderad |
 | ------------- | --------- | --------- |
 | [Bokmärken](https://github.com/hajkmap/Hajk/wiki/Bokm%C3%A4rken) | 3.7.0-rc1 | 2021-09-08 |
 | [Dokumenthanterare (ÖP)](https://github.com/hajkmap/Hajk/wiki/Dokumenthanterare-(%C3%96P)) | 3.x.x | 2021-08-26 |
