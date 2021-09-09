@@ -17,7 +17,7 @@
 | Om kartan |  2021-06-03 |
 | Rita och mät | 2021-09-08 |
 | Skapa buffertzon | 2020-11-24 |
-| (Skapa söktjänster)[https://github.com/hajkmap/Hajk/wiki/Skapa-s%C3%B6ktj%C3%A4nster] | 2021-08-26 |
+| [Skapa söktjänster](https://github.com/hajkmap/Hajk/wiki/Skapa-s%C3%B6ktj%C3%A4nster) | 2021-08-26 |
 | Snabbval | 2020-11-24 |
 | Sök | 2021-08-26 |
 | Tidslinje | 2021-05-20 |
