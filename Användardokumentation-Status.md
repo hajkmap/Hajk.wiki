@@ -1,6 +1,5 @@
 | Kapitel | Reviderad |
 | ------------- | --------- |
-| Användardokumentation HAJK (status) | 2021-09-08 |
 | [Bokmärken](https://github.com/hajkmap/Hajk/wiki/Bokm%C3%A4rken) | 2021-09-08 |
 | [Dokumenthanterare (ÖP)](https://github.com/hajkmap/Hajk/wiki/Dokumenthanterare-(%C3%96P)) | 2021-08-26 |
 | [Dokumenthanterare 2.0](https://github.com/hajkmap/Hajk/wiki/Dokumenthanterare-2.0) | 2021-06-28 |
