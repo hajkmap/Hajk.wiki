@@ -116,7 +116,7 @@ value = 'false'
 
 `{value|notEquals('true', 'This value is not true', 'This value is true')}`
 
-Resultat: This value is not false
+Resultat: This value is not true
 
 ---
 
