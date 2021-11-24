@@ -3,7 +3,12 @@
 ## Konfigurera verktyget
 <details>
   <summary>Konfigurera verktyget</summary>
-  Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum
+  Lorem ipsum dolor sit amet. In architecto voluptatem non mollitia Quis ut omnis obcaecati eos velit repellat et voluptatem labore in veniam iure. Vel sint voluptas et reprehenderit iure ea praesentium eius et molestiae natus aut tenetur dolorem. Qui atque beatae quo asperiores repellat eos magnam cupiditate rem ipsum dolores ea molestiae praesentium est delectus harum vel voluptatem dolore.
+
+Et ipsum laudantium ut assumenda officiis hic quos voluptas in tenetur voluptas hic necessitatibus odio? Qui suscipit doloribus qui quia obcaecati et reprehenderit internos. Ad eius obcaecati sit voluptate atque qui iure quia sed deleniti deserunt sit quisquam vero est maxime harum.
+
+In perferendis repellat sed fugit accusantium eum dolorum voluptatem! Qui voluptas beatae est sint minus est quaerat pariatur sit vero corporis.  
+
   <details>
   <summary>Menyinställningar</summary>
   </details>
