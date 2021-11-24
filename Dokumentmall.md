@@ -9,5 +9,4 @@
   </details>
 ### Konfigurera verktyget - Menyinställningar
 
-
 </details>
