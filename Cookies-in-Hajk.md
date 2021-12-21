@@ -32,11 +32,11 @@ OBS! The table below is not complete
 | Information | Information om kartan | pluginInformationMessageShown | LocalStorage | Functional | To be implemented  | |
 | Informative | ? | ? | ? | ? | ?  | |
 | LayerSwitcher | ? | ? | ? | ? | ?  | |
-| Location | ? | ? | ? | ? | ?  | |
+| Location | ? | ? | ? | 3rd Party | ?  | |
 | Measure | ? | ? | ? | ? | ?  | |
 | Print | Utskrift | N/A | N/A | N/A | N/A  | |
 | Routing | ? | ? | ? | ? | ?  | |
 | Search | Sök | map_options_[map_1] | LocalStorage | Functional | To be implemented  | |
-| StreetView | ? | ? | ? | ? | ?  | |
+| StreetView | ? | ? | ? | 3rd Party | ?  | |
 | Suggest | ? | ? | ? | ? | ?  | |
 | TimeSlider | ? | ? | ? | ? | ?  | |
