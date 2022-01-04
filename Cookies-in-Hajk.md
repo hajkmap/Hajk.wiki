@@ -6,7 +6,7 @@ See also issue [#939](https://github.com/hajkmap/Hajk/issues/939)
 * Common Name - Name used when refering to the component / plugin (swedish)
 * Key Name - Name used to identify the cookie / LocalStorage
 * Storage - LocalStorage or Cookie
-* Type - Type of cookie: Necessary, Functional or 3rd Party
+* Type - Type of cookie: Necessary, Functional or 3rd Part
 * Status - Does the component or plugin honor the cookie setting yet?
 * Comment - Any comments 
 
@@ -32,11 +32,11 @@ OBS! The table below is not complete
 | Information | Information om kartan | pluginInformationMessageShown | LocalStorage | Functional | To be implemented  | |
 | Informative | ? | ? | ? | ? | ?  | |
 | LayerSwitcher | ? | ? | ? | ? | ?  | |
-| Location | ? | ? | ? | 3rd Party | ?  | |
+| Location | ? | ? | ? | 3rd Part | ?  | |
 | Measure | ? | ? | ? | ? | ?  | |
 | Print | Utskrift | N/A | N/A | N/A | N/A  | |
 | Routing | ? | ? | ? | ? | ?  | |
 | Search | Sök | map_options_[map_1] | LocalStorage | Functional | To be implemented  | |
-| StreetView | ? | ? | ? | 3rd Party | ?  | |
+| StreetView | ? | ? | ? | 3rd Part | ?  | |
 | Suggest | ? | ? | ? | ? | ?  | |
 | TimeSlider | ? | ? | ? | ? | ?  | |
