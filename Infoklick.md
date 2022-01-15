@@ -92,6 +92,21 @@ Resultat: No value found
 
 ---
 
+#### lt - lessThan
+
+Description: If value is less than the first argument return the second argument, otherwise return the third argument.
+The original value will be returned if the second or the third argument is an empty string.
+
+Example:
+
+value = 10.3
+
+`{value|lt(11, 'lessThan', 'greaterThan')}`
+
+Result: lessThan
+
+---
+
 #### equals
 
 Beskrivning: Om värdet är lika med funktionens första argument, returnera då andra argumentet, annars så returneras 3:dje.
