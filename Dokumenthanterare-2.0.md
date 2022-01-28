@@ -95,6 +95,8 @@ Här anges generella inställningar för innehållsförteckningen. Dessa instäl
 **Titel**: Titel på innehållsförteckningen.
 
 **Antal kapitelnivåer**: Antal kapitelnivåer som ska ingå i innehållsförteckningen.
+
+**Välj hur innehållsförteckningen skall skivas ut**: Avgör hur innehållsförteckningen ska bete sig vid utskrift till pdf. Valet _Hela_ skriver ut innehållsförteckning för alla dokument oavsett om dokumenten är inkluderade i utskriften eller ej. Valet _Valda_ skriver endast ut innehållsförteckning för de dokument som är inkluderade i utskriften. Valet _Inga_ tar inte med någon innehållsförteckning i utskriften.
 </details>
 
 <details>
@@ -166,7 +168,7 @@ Nyckelord kan läggas till i ett kapitel för att möjliggöra sökträff på yt
 
 ### Skriva och redigera text
 
-![formatera_text](https://user-images.githubusercontent.com/23458086/123641005-0cca3c00-d822-11eb-9456-22fd0cb91587.png)
+![formatera_text_ver2](https://user-images.githubusercontent.com/23458086/151557376-fd3f591f-9bce-489a-bbd8-6d751e13285d.png)
 
 Text kan antingen skrivas direkt i textfältet eller kopieras in från exempelvis ett worddokument. För att formatera texten markerar man aktuell text och väljer med respektive knapp önskat format av Fet, Kursiv, Understruken, Punktlista eller Nummerlista.
 
@@ -181,6 +183,12 @@ Faktarutor är ett begrepp som används för en speciell form av formatering dä
 ![faktaruta_admin](https://user-images.githubusercontent.com/23458086/123641329-721e2d00-d822-11eb-81b3-6637aad768ee.png)
 
 Inställning av färg överrider de inställningar som angetts generellt för verktyget och kan göra att dark/light-mode inte fungerar för dem. I Admin visas alla faktarutor med samma färg men den färg som angetts slår igenom i klienten och är den som användaren ser.
+
+### Svävartext
+
+Det går att markera en text och ange en beskrivning som användaren ser när musmarkören förs över texten. Tryck på knappen för svävartext och skriv in i rutan den text som ska sväva. Markera sedan det ord eller text som beskrivningen hör till och tryck på OK. 
+
+![svavartext_admin](https://user-images.githubusercontent.com/23458086/151557497-3b679445-2556-4b87-93db-630c847cb3b4.PNG)
 
 ### Bilder
 
@@ -205,6 +213,18 @@ För att lägga till en bild så placera markören där bilden ska vara och tryc
 **Ändra inställningar:** För att i efterhand ändra inställningar för en bild så klickar man på bilden och en separat inställningsruta kommer upp. Gör önskade ändringar och tryck på Stäng. Därefter behöver ändringarna godkännas genom att klicka på bilden en gång till så att den gröna "Godkänn ändringar"-rutan försvinner. Som med andra redigeringar behöver man alltid Spara ändringarna med den blå "Spara"-knappen överst på sidan.
 
 ![bilder_andringar](https://user-images.githubusercontent.com/23458086/123641511-9da11780-d822-11eb-988f-3d544d0f3fa6.png)
+
+### Videoklipp
+
+För att lägga till ett videoklipp så placera markören där videon ska vara och tryck på knappen med video-ikon. Inställningarna görs på samma sätt som för bild, se ovan, med något enstaka undantag.
+
+![video_admin](https://user-images.githubusercontent.com/23458086/151557628-5974db76-d62d-4ee6-b72e-23bafcecea5b.PNG)
+
+### Ljudklipp
+
+För att lägga till ett ljudklipp så placera markören där ljudklippet ska vara och tryck på knappen med musik-ikon. Inställningarna görs på liknande sätt som för bild, se ovan, men med något färre inställningar.
+
+![ljud_admin](https://user-images.githubusercontent.com/23458086/151557680-fc8fff2f-6b4a-4b97-bf24-34dbf1c9cf88.PNG)
 
 ### Länkar
 
