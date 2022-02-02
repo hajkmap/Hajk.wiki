@@ -18,26 +18,26 @@ OBS! The table below is not complete
 | Bookmarks | ? | ? | ? | ? | ?  | |
 | Buffer | ? | ? | ? | ? | ?  | |
 | Collector | ? | ? | ? | ? | ?  | |
-| CookieNotice | Kakbanner | cookieLevel | LocalStorage | Required | OK | Implemented 2022-02-02 |
+| CookieNotice | Kakbanner | cookieLevel | LocalStorage | Required | OK | Implemented 2022-02-02, Rel 3.9 |
 | Coordinates | ? | ? | ? | ? | ?  | |
 | DocumentHandler | ? | ? | ? | ? | ?  | |
 | Draw | ? | ? | ? | ? | ?  | |
-| Drawer | Kartverktyg | activeDrawerContent | LocalStorage | Functional | OK | Implemented 2022-02-02 |
-| Drawer | Kartverktyg | drawerPermanent | LocalStorage | Functional | OK | Implemented 2022-02-02 |
+| Drawer | Kartverktyg | activeDrawerContent | LocalStorage | Functional | OK | Implemented 2022-02-02, Rel 3.9 |
+| Drawer | Kartverktyg | drawerPermanent | LocalStorage | Functional | OK | Implemented 2022-02-02, Rel 3.9 |
 | Dummy | ? | ? | ? | ? | ?  | |
 | Edit | ? | ? | ? | ? | ?  | |
 | Export | ? | ? | ? | ? | ?  | |
 | FmeServer | ? | ? | ? | ? | ?  | |
 | GeosuiteExport | ? | ? | ? | ? | ?  | |
-| Information | Information om kartan | pluginInformationMessageShown | LocalStorage | Functional | OK | Implemented 2022-02-02 |
+| Information | Information om kartan | pluginInformationMessageShown | LocalStorage | Functional | OK | Implemented 2022-02-02, Rel 3.9 |
 | Informative | ? | ? | ? | ? | ?  | |
-| Introduction | Introduktion | introductionShown | LocalStorage | Functional | OK | Implemented 2022-02-02 |
+| Introduction | Introduktion | introductionShown | LocalStorage | Functional | OK | Implemented 2022-02-02, Rel 3.9 |
 | LayerSwitcher | ? | ? | ? | ? | ?  | |
 | Location | ? | ? | ? | 3rd Part | ?  | |
 | Measure | ? | ? | ? | ? | ?  | |
 | Print | Utskrift | N/A | N/A | N/A | N/A  | No settings at this moment |
 | Routing | ? | ? | ? | ? | ?  | |
-| Search | Sök | map_options_[map_1] | LocalStorage | Functional | OK | Implemented 2022-02-02 |
+| Search | Sök | map_options_[map_1] | LocalStorage | Functional | OK | Implemented 2022-02-02, Rel 3.9 |
 | StreetView | ? | ? | ? | 3rd Part | ?  | |
 | Suggest | ? | ? | ? | ? | ?  | |
 | TimeSlider | ? | ? | ? | ? | ?  | |
