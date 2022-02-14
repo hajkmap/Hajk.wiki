@@ -4,14 +4,26 @@ Funktionen för Kartinställningar används för att skapa och hantera vald kart
 
 # Konfigurera verktyget
 
-
 ## Lagermeny
+<details>
+  <summary>Lagermeny</summary>
+
 Finns mer detaljerat beskrivet i guiden "Lagerhantering"
 
+</details>
+
 ## Ritordning
+<details>
+  <summary>Ritordning</summary>
 Drag och släpp lager för att redigera ritordningen. Det lager som syns överst i listan är också det lager som överlappar alla andra lager i listan.
 
+</details>
+
 ## Inställningar
+
+<details>
+  <summary>Inställningar</summary>
+
 Här anges titeln för kartan, zoom-begränsningar, extent, kartinteraktioner, cookie-hantering och färginställningar för kartan m.m.
 
 ### Kartinteraktioner
@@ -19,6 +31,13 @@ Från och med version 3.8, så finns inställningar  för hur användaren kan in
 
 ![image](https://user-images.githubusercontent.com/54808837/153904461-ce612c74-494d-4afb-a2ed-30e4191eeb4f.png)
 
+</details>
 
 ## Verktyg
+
+<details>
+  <summary>Verktyg</summary>
+
 Här skrivs inställningar för respektive kartverktyg in. Genom att klicka på valt verktyg så öppnas en meny för detta verktygs inställningar upp. Börja med att bocka i "Aktiverad", annars kommer aldrig verktyget att läggas till i kartan. Ange sedan fönsterinställningar och övriga inställningar som ska göras. Glöm inte sen att spara dina inställningar efter hand.
+
+</details>
