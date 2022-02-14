@@ -13,5 +13,9 @@ Drag och släpp lager för att redigera ritordningen. Det lager som syns överst
 ## Inställningar
 Här anges titeln för kartan, zoom-begränsningar, extent, kartinteraktioner, cookie-hantering och färginställningar för kartan m.m.
 
+### Kartinteraktioner
+Från och med version 3.8, så finns inställningar  för hur användaren kan interagera med kartan som t ex zoomning med dubbel-klick, scroll-hjulet på musen etc. I exempelbilden nedan har zoomning med hjälp av scroll-hjulet och panorering aktiverats. Om dessa inte anges så fungerar heller inte dessa i kartan, så ett bra tips är att åtminstone ha några av de mest använda "interaktionerna" ibockade.
+
+
 ## Verktyg
 Här skrivs inställningar för respektive kartverktyg in. Genom att klicka på valt verktyg så öppnas en meny för detta verktygs inställningar upp. Börja med att bocka i "Aktiverad", annars kommer aldrig verktyget att läggas till i kartan. Ange sedan fönsterinställningar och övriga inställningar som ska göras. Glöm inte sen att spara dina inställningar efter hand.
