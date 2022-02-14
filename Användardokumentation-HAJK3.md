@@ -9,6 +9,7 @@
 | [Google Street View](https://github.com/hajkmap/Hajk/wiki/Google-Street-View) | 3.x.x | 2020-11-24 |
 | [Infoklick](https://github.com/hajkmap/Hajk/wiki/Infoklick) | 3.x.x | 2021-04-20 |
 | [Installation guide](https://github.com/hajkmap/Hajk/wiki/Installation-guide-(for-pre-packaged-releases)) | 3.x.x | 2021-06-09 |
+| [Kartinställningar](https://github.com/hajkmap/Hajk/wiki/Kartinst%C3%A4llningar) | 3.8.0 | 2022-02-14 |
 | [Lagerhantering](https://github.com/hajkmap/Hajk/wiki/Lagerhantering) | 3.x.x | 2021-06-29 |
 | [Länk till kartan](https://github.com/hajkmap/Hajk/wiki/L%C3%A4nk-till-kartan) | 3.x.x | 2020-11-24 |
 | [Mät](https://github.com/hajkmap/Hajk/wiki/M%C3%A4t) | 3.x.x | 2021-06-11 |
