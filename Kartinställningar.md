@@ -1,5 +1,7 @@
 Funktionen för Kartinställningar används för att skapa och hantera vald karta. Inställningarna kan göras med hjälp av funktionens fyra undermenyer: Lagermeny, Ritordning, Inställningar och Verktyg. 
 
+![image](https://user-images.githubusercontent.com/54808837/153902687-b92b905b-ee50-49bf-8e91-9aa89ed40487.png)
+
 # Användargränssnitt
 
 ## Lagermeny
