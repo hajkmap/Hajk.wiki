@@ -6,7 +6,7 @@ Funktionen för Kartinställningar används för att skapa och hantera vald kart
 <details>
   <summary>Lagermeny</summary>
 
-Finns mer detaljerat beskrivet i guiden "Lagerhantering"
+Finns mer detaljerat beskrivet på wikisidan [[Lagerhantering|Lagerhantering]].
 
 </details>
 
