@@ -33,7 +33,7 @@ Från och med version 3.8, så finns inställningar  för hur användaren kan in
 
 ![image](https://user-images.githubusercontent.com/54808837/153904461-ce612c74-494d-4afb-a2ed-30e4191eeb4f.png)
 
-(_Pinch_ är när man t ex använder tumme och pekfinger samtidigt för zoom eller förflyttning i kartan på en surfplatta eller mobil).
+(_Pinch_ ("grepp") är när man använder tumme och pekfinger samtidigt för zoom eller rotation i kartan på en surfplatta eller mobil).
 
 </details>
 
