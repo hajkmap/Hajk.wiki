@@ -29,9 +29,11 @@ I exempelbilden nedan finns några värden som är satta för Uddevalla kommunka
 ![image](https://user-images.githubusercontent.com/54808837/154020284-acb899dc-d3e6-46b8-a2bb-d5e0fd6a6366.png)
 
 ### Kartinteraktioner
-Från och med version 3.8, så finns inställningar  för hur användaren kan interagera med kartan som t ex zoomning med dubbel-klick, scroll-hjulet på musen etc. I exempelbilden nedan har zoomning med hjälp av scroll-hjulet och panorering aktiverats. Om dessa inte anges så fungerar heller inte dessa i kartan, så ett bra tips är att åtminstone ha några av de mest använda "interaktionerna" ibockade.
+Från och med version 3.8, så finns inställningar  för hur användaren kan interagera med kartan som t ex zoomning med dubbel-klick, scroll-hjulet på musen etc. I exempelbilden nedan har zoomning med hjälp av scroll-hjulet och panorering aktiverats. Om dessa inte anges så fungerar heller inte dessa i kartan, så ett bra tips är att åtminstone ha några av de mest använda "interaktionerna" ibockade. På [OpenLayers-dokumentation](https://openlayers.org/en/latest/apidoc/module-ol_interaction.html#.defaults) finns detaljer kring vad varje inställning gör. 
 
 ![image](https://user-images.githubusercontent.com/54808837/153904461-ce612c74-494d-4afb-a2ed-30e4191eeb4f.png)
+
+(_Pinch_ är när man t ex använder tumme och pekfinger samtidigt för zoom eller förflyttning i kartan på en surfplatta eller mobil).
 
 </details>
 
