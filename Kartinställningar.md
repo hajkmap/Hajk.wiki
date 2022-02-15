@@ -23,6 +23,10 @@ Drag och släpp lager för att redigera ritordningen. Det lager som syns överst
   <summary>Inställningar</summary>
 
 Här anges titeln för kartan, zoom-begränsningar, extent, kartinteraktioner, cookie-hantering och färginställningar för kartan m.m.
+### Titel och grundinställningar för kartvisning
+I exempelbilden nedan finns några värden som är satta för Uddevalla kommunkarta.
+
+![image](https://user-images.githubusercontent.com/54808837/154020284-acb899dc-d3e6-46b8-a2bb-d5e0fd6a6366.png)
 
 ### Kartinteraktioner
 Från och med version 3.8, så finns inställningar  för hur användaren kan interagera med kartan som t ex zoomning med dubbel-klick, scroll-hjulet på musen etc. I exempelbilden nedan har zoomning med hjälp av scroll-hjulet och panorering aktiverats. Om dessa inte anges så fungerar heller inte dessa i kartan, så ett bra tips är att åtminstone ha några av de mest använda "interaktionerna" ibockade.
