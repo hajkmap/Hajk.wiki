@@ -29,11 +29,17 @@ I exempelbilden nedan finns några värden som är satta för Uddevalla kommunka
 ![image](https://user-images.githubusercontent.com/54808837/154020284-acb899dc-d3e6-46b8-a2bb-d5e0fd6a6366.png)
 
 ### Kartinteraktioner
-Från och med version 3.8, så finns inställningar  för hur användaren kan interagera med kartan som t ex zoomning med dubbel-klick, scroll-hjulet på musen etc. I exempelbilden nedan har zoomning med hjälp av scroll-hjulet och panorering aktiverats. Om dessa inte anges så fungerar heller inte dessa i kartan, så ett bra tips är att åtminstone ha några av de mest använda "interaktionerna" ibockade. På [OpenLayers-dokumentation](https://openlayers.org/en/latest/apidoc/module-ol_interaction.html#.defaults) finns detaljer kring vad varje inställning gör. 
+Från och med version 3.8, så finns inställningar för hur användaren kan interagera med kartan som t ex zoomning med dubbel-klick, scroll-hjulet på musen etc. På grund av en bugg så är inga av dessa aktiverade (ibockade), vilket gör att man varken kan zooma eller förflytta sig i kartan. Bilden nedan visar vilka som normalt sett bör vara aktiverade. 
+På [OpenLayers-dokumentation](https://openlayers.org/en/latest/apidoc/module-ol_interaction.html#.defaults) finns detaljer kring vad varje inställning gör.
 
-![image](https://user-images.githubusercontent.com/54808837/153904461-ce612c74-494d-4afb-a2ed-30e4191eeb4f.png)
+Några kommentarer:
+_Interact only when the map has the focus_ bör normalt inte vara ibockad eftersom det då kräver att användaren måste klicka på kartan för att kunna zooma eller förflytta sig i denna.
+_Pinch_ ("grepp") är när man använder tumme och pekfinger samtidigt för zoom eller rotation i kartan på en surfplatta eller mobil. Om man t ex vill visa en karta som "demo" på en storbildsskärm, bör pinch-interaktioner vara avaktiverade. Då slipper man att kartan "ofrivilligt" roteras eller visas skevt etc.
 
-(_Pinch_ ("grepp") är när man använder tumme och pekfinger samtidigt för zoom eller rotation i kartan på en surfplatta eller mobil).
+
+![image](https://user-images.githubusercontent.com/54808837/154228382-4db9177d-ed39-4719-8e72-bd64d52349ac.png)
+
+
 
 </details>
 
