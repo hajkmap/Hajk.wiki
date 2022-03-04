@@ -3,7 +3,7 @@
 PostGIS (som egentligen är namnet på spatialtillägget till PostgreSQL) är en av möjliga databaser för HAJK.
 
 # Administration
-För att administrera PostGIS-databaser behöver man ha ett bra adminstrationsverktyg, som t ex _pgAdmin_ eller _DBeaver_. pgAdmin följer oftast med i samband med att man installerar PostgreSQL. DBeaver anses kanske vara ett lite mer allroundverktyg men är lite svårare att lära sig, men det är en smak sak.
+För att administrera PostGIS-databaser behöver man ha ett bra adminstrationsverktyg, som t ex _pgAdmin_ eller _DBeaver_. PgAdmin följer oftast med i samband med att man installerar PostgreSQL. DBeaver anses kanske vara ett lite mer allroundverktyg men är lite svårare att lära sig, men det är en smak sak.
 
 # Tips
 
