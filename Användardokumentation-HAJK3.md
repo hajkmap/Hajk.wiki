@@ -2,10 +2,12 @@
 | Kapitel | Version | Reviderad |
 | ------------- | --------- | --------- |
 | [Bokmärken](https://github.com/hajkmap/Hajk/wiki/Bokm%C3%A4rken) | 3.7.0-rc1 | 2021-09-08 |
+| [Cookies in HAJK](https://github.com/hajkmap/Hajk/wiki/Cookies-in-HAJK) | 3.x.x | 2022-02-02 |
 | [Dokumenthanterare (ÖP)](https://github.com/hajkmap/Hajk/wiki/Dokumenthanterare-(%C3%96P)) | 3.x.x | 2021-08-26 |
 | [Dokumenthanterare 2.0](https://github.com/hajkmap/Hajk/wiki/Dokumenthanterare-2.0) | 3.x.x | 2021-06-28 |
 | [Editering](https://github.com/hajkmap/Hajk/wiki/Editering) | 3.x.x | 2020-11-20 |
 | [Experimental features](https://github.com/hajkmap/Hajk/wiki/Experimental-features) | 3.x.x | 2020-08-27 |
+| [Geoserver Tips och Trix](https://github.com/hajkmap/Hajk/wiki/Geoserver-Tips-och-Trix) | 3.x.x | 2022-01-05 |
 | [Google Street View](https://github.com/hajkmap/Hajk/wiki/Google-Street-View) | 3.x.x | 2020-11-24 |
 | [Infoklick](https://github.com/hajkmap/Hajk/wiki/Infoklick) | 3.x.x | 2021-04-20 |
 | [Installation guide](https://github.com/hajkmap/Hajk/wiki/Installation-guide-(for-pre-packaged-releases)) | 3.x.x | 2021-06-09 |
@@ -15,6 +17,7 @@
 | [Mät](https://github.com/hajkmap/Hajk/wiki/M%C3%A4t) | 3.x.x | 2021-06-11 |
 | [Navigation](https://github.com/hajkmap/Hajk/wiki/Navigation) | 3.x.x | 2021-09-08 |
 | [Om kartan](https://github.com/hajkmap/Hajk/wiki/Om-kartan) | 3.x.x | 2021-06-03 |
+| [PostGIS Tips och Trix](https://github.com/hajkmap/Hajk/wiki/PostGIS-Tips-och-Trix) | 3.x.x | 2022-03-04 |
 | [Rita och mät](https://github.com/hajkmap/Hajk/wiki/Rita-och-m%C3%A4ta) | 3.7.0-rc1 | 2021-09-08 |
 | [Skapa buffertzon](https://github.com/hajkmap/Hajk/wiki/Skapa-buffertzon) | 3.x.x | 2020-11-24 |
 | [Skapa söktjänster](https://github.com/hajkmap/Hajk/wiki/Skapa-s%C3%B6ktj%C3%A4nster) | 3.x.x | 2021-08-26 |
