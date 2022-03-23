@@ -13,22 +13,27 @@ För att HAJK och t ex Geoserver ska fungera mot PostGIS tabeller är det viktig
 ## Triggers
 Triggers kan vara användbara i många fall. En trigger är en slags funktion som utförs automatiskt i samband med en händelse i databasen, t ex att man skriver i en tabell. Ett användbart exempel är om man vill registrera tidpunkten för när ett objekt skapas och/eller redigeras.
 
-SQL kodexempel Triggerfunction _insert_createdate_editdate_columns_
+### SQL kodexempel Triggerfunktioner
+<details>
+  <summary>insert_skapaddat_revdat_columns</summary>
 
 BEGIN
-    NEW.createdate = now();
-    NEW.editdate = now();
+    NEW.skapaddat = now();
+    NEW.revdat = now();
     RETURN NEW;
 END;
+</details>
 
-SQL kodexempel Triggerfunction _update_editdate_column_
+<details>
+  <summary>update_revdat_column</summary>
 
 BEGIN
     IF row(NEW.*) IS DISTINCT FROM row(OLD.*) THEN
-        NEW.editdate = now();
+        NEW.revdat = now();
         RETURN NEW;
     ELSE
         RETURN OLD;
     END IF;
 END;
- 
+
+</details> 
