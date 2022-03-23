@@ -19,7 +19,7 @@
 | [Navigation](https://github.com/hajkmap/Hajk/wiki/Navigation) | 3.x.x | 2021-09-08 |
 | [Om kartan](https://github.com/hajkmap/Hajk/wiki/Om-kartan) | 3.x.x | 2021-06-03 |
 | [PostGIS Tips och Trix](https://github.com/hajkmap/Hajk/wiki/PostGIS-Tips-och-Trix) | 3.x.x | 2022-03-04 |
-| [Rita och mät](https://github.com/hajkmap/Hajk/wiki/Rita-och-m%C3%A4ta) | 3.7.0-rc1 | 2021-09-08 |
+| [Rita och mäta](https://github.com/hajkmap/Hajk/wiki/Rita-och-m%C3%A4ta) | 3.7.0-rc1 | 2021-09-08 |
 | [Skapa buffertzon](https://github.com/hajkmap/Hajk/wiki/Skapa-buffertzon) | 3.x.x | 2020-11-24 |
 | [Skapa söktjänster](https://github.com/hajkmap/Hajk/wiki/Skapa-s%C3%B6ktj%C3%A4nster) | 3.x.x | 2021-08-26 |
 | [Snabbval](https://github.com/hajkmap/Hajk/wiki/Snabbval) | 3.x.x | 2020-11-24 |
