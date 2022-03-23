@@ -9,3 +9,26 @@ För att administrera PostGIS-databaser behöver man ha ett bra adminstrationsve
 
 ## Behörigheter
 För att HAJK och t ex Geoserver ska fungera mot PostGIS tabeller är det viktigt att de har fått rätt och tillräckliga behörigheter. Detta gäller även t ex _sekvenser_ (sequence - funktion för att generera nya objekt-id) och _vyer_ (views). Om man exempelvis använder HAJKS editeringsverktyg för att skapa nya objekt, måste objektets tabell och sekvens ha redigeringsrättighet. Undvik dock att låta HAJK/geoserver använda _postgres_ (databas-administratörskontot) som användare mot PostGIS, eftersom denna kan göra "allt" med databasen. Använd hellre ett anpassat redigeringskonto som i princip endast tillåts skriva och läsa i avsedda scheman och tabeller.
+
+## Triggers
+Triggers kan vara användbara i många fall. En trigger är en slags funktion som utförs automatiskt i samband med en händelse i databasen, t ex att man skriver i en tabell. Ett användbart exempel är om man vill registrera tidpunkten för när ett objekt skapas och/eller redigeras.
+
+SQL kodexempel _insert_createeditdate_column_
+
+_BEGIN
+    NEW.createdate = now();
+    NEW.editdate = now();
+    RETURN NEW; 
+END;_
+
+SQL kodexempel _update_editdate_column_
+
+_BEGIN
+    IF row(NEW.*) IS DISTINCT FROM row(OLD.*)THEN
+        NEW.editdate = now();
+        RETURN NEW;
+    ELSE
+        RETURN OLD;
+    END IF;
+END;_
+ 
