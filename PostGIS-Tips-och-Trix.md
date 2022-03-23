@@ -17,23 +17,24 @@ Triggers kan vara användbara i många fall. En trigger är en slags funktion so
 <details>
   <summary>insert_skapaddat_revdat_columns</summary>
 
-BEGIN
-    NEW.skapaddat = now();
-    NEW.revdat = now();
-    RETURN NEW;
-END;
+BEGIN  
+    NEW.skapaddat = now();  
+    NEW.revdat = now();  
+    RETURN NEW;  
+END;  
+
 </details>
 
 <details>
   <summary>update_revdat_column</summary>
 
-BEGIN
-    IF row(NEW.*) IS DISTINCT FROM row(OLD.*) THEN
-        NEW.revdat = now();
-        RETURN NEW;
-    ELSE
-        RETURN OLD;
-    END IF;
+BEGIN  
+    IF row(NEW.*) IS DISTINCT FROM row(OLD.*) THEN  
+        NEW.revdat = now();  
+        RETURN NEW;  
+    ELSE  
+        RETURN OLD;  
+    END IF;  
 END;
 
 </details> 
