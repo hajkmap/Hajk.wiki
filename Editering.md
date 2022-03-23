@@ -23,7 +23,9 @@ När redigeringarna är klara sparas ändringar ner till databas med `Spara`.
 ## Administration
 I administrationsgränssnittet sätts nya redigeringslager upp i fliken `Redigeringstjänster`. För att sätta upp ett redigeringslager krävs att man har tillgång till en kartserver (ex. Geoserver eller ArcGIS Server) som har en eller flera `WFS-T`-tjänster uppsatta.
 
-HAJK letar själv upp kolumnnamnet på geometrikolumnen om det finns data sen tidigare i databastabellen. Finns det inte så antas det att kolumnen heter `geometry`.
+Det är viktigt att man ser till att korrekta skrivbehörigheter tilldelats för den tabell och sekvens (gäller t ex PostGIS-databaser) som 'WFS-T'-tjänsten bygger på. Annars kommer inte verktyget Editering att fungera. (Ett vanligt fel kan vara att det bara blir "tomt" i menyn vid användning, vilket t ex kan bero på att skrivbehörigheterna är felaktiga i databasen).
+
+HAJK letar själv upp kolumnnamnet på geometrikolumnen om det finns data sen tidigare i databastabellen. Finns det inte så antas det att kolumnen heter `geometry`. 
 
 Här nedan förklaras de plugin-specifika inställningar som ställs in i HAJK:s administrationsgränsnitt.
 
@@ -54,6 +56,8 @@ Efter att man tryckt på `Ladda lager` visas här alla lager som servern erbjude
 **Redigerbara fält**
 
 När man valt ett lager fylls alla attribut/fält i här. För att ett fält ska kunna fyllas i samt redigeras av användaren kryssas `Redigerbar` i. Kryssas `Dold` i så kommer fältet inte att dyka upp i användargränssnittet alls. Om datatypen på fältet är `string` kommer man att kunna välja olika typer av inmatningsmetoder i kolumnen `Typ`. Tillgängliga metoder är `Fritext`, `Datum`, `Lista` (enkelval i rullista), `Flerval` (kryssboxar) och `Url`. För typerna `Lista` och `Flerval` behöver fördefinierade val läggas till i kolumnen `Listvärden`. Detta görs genom att skriva ett värde och trycka `Enter`, fortsätt sen att fylla på valfritt antal värden på samma sätt. Ett standardvärde som är ifyllt/valt från början går även att fylla i under `Standardvärde`.
+
+Notera att i äldre versioner av HAJK (3.5 och bakåt) finns möjlighet att bocka i att geometrin (geom) kan vara redigerbar. Gör INTE detta (för då fungerar inte verktyget). Den ska m a o inte vara ibockad, trots att "logiken säger så". I de nyare versionerna av HAJK är geometrifältet inte med som ett alternativ bland redigerbara fält, och därmed är problemet borta.
 
 ![3](https://user-images.githubusercontent.com/3994163/65429795-133eaf00-de17-11e9-837e-0eda98848f4b.png)
 
