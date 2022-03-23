@@ -1,6 +1,4 @@
 ## Användargränssnitt
-![Skärmbild 2022-03-23 162151](https://user-images.githubusercontent.com/54808837/159736606-18b24712-b527-4f2c-b095-f60993cbc956.png)
-
 
 #### Aktivitet
 * Lägga till nya objekt (dvs rita nytt)
@@ -10,6 +8,8 @@
 * Spara ritade objekt
 * Ladda ner eller ladda upp ritade objekt
 * Ändra färg, linjebredd etc
+
+![Skärmbild 2022-03-23 162151](https://user-images.githubusercontent.com/54808837/159736606-18b24712-b527-4f2c-b095-f60993cbc956.png)
 
 Finns stöd för att rita/mäta
 * Cirkel
