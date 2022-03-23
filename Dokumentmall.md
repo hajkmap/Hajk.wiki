@@ -1,4 +1,5 @@
 # Dokumentmall
+Utgå förslagsvis från denna mall om du vill skapa nya wikisidor. Wikisidorna använder "MarkDown"-syntax - en slags förenklad HTML. MarkDown beskrivs t ex på [Markdown Guide](https://www.markdownguide.org/basic-syntax/).
 
 ## Konfigurera verktyget
 <details>
