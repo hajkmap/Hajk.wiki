@@ -5,7 +5,7 @@
 | [Cookies in HAJK](https://github.com/hajkmap/Hajk/wiki/Cookies-in-HAJK) | 3.x.x | 2022-02-02 |
 | [Dokumenthanterare (ÖP)](https://github.com/hajkmap/Hajk/wiki/Dokumenthanterare-(%C3%96P)) | 3.x.x | 2022-03-23 |
 | [Dokumenthanterare 2.0](https://github.com/hajkmap/Hajk/wiki/Dokumenthanterare-2.0) | 3.x.x | 2021-06-28 |
-| [Editering](https://github.com/hajkmap/Hajk/wiki/Editering) | 3.x.x | 2020-11-20 |
+| [Editering](https://github.com/hajkmap/Hajk/wiki/Editering) | 3.x.x | 2022-03-23 |
 | [Experimental features](https://github.com/hajkmap/Hajk/wiki/Experimental-features) | 3.x.x | 2020-08-27 |
 | [Geoserver Tips och Trix](https://github.com/hajkmap/Hajk/wiki/Geoserver-Tips-och-Trix) | 3.x.x | 2022-01-05 |
 | [GeoSuite Export](https://github.com/hajkmap/Hajk/wiki/GeoSuite-Export) | 3.x.x | 2021-12-16 |
