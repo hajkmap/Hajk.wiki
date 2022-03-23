@@ -1,22 +1,26 @@
 ## Användargränssnitt
-![image](https://user-images.githubusercontent.com/50202826/132454618-dd9dbf5b-fdfb-484b-8e90-70a33004fa0a.png)
-#### Visa mått på ritobjekt
-Visar längd på linjer, area på ytor.
+![Skärmbild 2022-03-23 162151](https://user-images.githubusercontent.com/54808837/159736606-18b24712-b527-4f2c-b095-f60993cbc956.png)
+
 
 #### Aktivitet
-* Lägga till objekt, rita nya objekt
-* Ta bort objekt, ta bort ritade objekt
-* Editera objekt, ändra på ritade objekt
-* Flytta objekt, flytta på ritade objekt
-* Importera/Exportera, läsa in/spara ritade objekt
+* Lägga till nya objekt (dvs rita nytt)
+* Redigera (ändra) existerande objekt
+* Flytta existerande objekt
+* Ta bort objekt
+* Spara ritade objekt
+* Ladda ner eller ladda upp ritade objekt
+* Ändra färg, linjebredd etc
 
 Finns stöd för att rita/mäta
-* Linje
-* Text
-* Yta
-* Rektangel (4 hörn, raka sidor)
 * Cirkel
-* Punkt (punkt eller symbol, symbol är inte tillgänglig just nu)
+* Linje
+* Rektangel (4 hörn, raka sidor)
+* Pil
+* Polygon (yta)
+* Punkt
+* Text
+
+![image](https://user-images.githubusercontent.com/54808837/159738745-d49234ae-b895-436a-8151-35c70637c805.png)
 
 #### Ritmanér
 Välj färg som ritobjektet ska ha.
