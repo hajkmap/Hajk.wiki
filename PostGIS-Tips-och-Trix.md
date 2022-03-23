@@ -41,7 +41,7 @@ END;
 
 </details>
 
-När triggerfunktionerna är skapade kan man knyta dem till triggers från önskade tabeller i schemat.
+När triggerfunktionerna är skapade kan man knyta dem till triggers från önskade tabeller i schemat. Notera att datumfälten måste ha samma namn som definerats i triggerfunktionerna (t ex _skapaddat_ resp _revdat_) och ha datatypen _timestamp_ (förslagsvis med _with time zone_).
 
 ### SQL kodexempel Triggers
 
