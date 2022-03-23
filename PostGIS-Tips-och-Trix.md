@@ -31,7 +31,7 @@ END;
   <summary>update_revdat</summary>
 
 BEGIN  
-IF row(NEW.*) IS DISTINCT FROM row(OLD.*) THEN  
+IF row(NEW.\*) IS DISTINCT FROM row(OLD.\*) THEN  
 NEW.revdat = now();  
 RETURN NEW;  
 ELSE  
