@@ -23,3 +23,8 @@ Här skapas själva formuläret. Valfritt antal sidor kan läggas till och flytt
 För att lägga in verktyg för användaren att lägga till en geometri skriver man `<div type="toolbar"></div>`. En verktygsrad med tre knappar kommer då upp i formuläret, en för varje geometrityp. Det är bara de geometrier som är redigeringsbara i redigeringstjänsten som kommer att vara möjliga att rita in. Om användaren väljer att inte rita in en geometri sparas ändå resten av informationen ner till databasen när formuläret skickas, detsamma gäller om man som administratör låter bli att lägga till geometriverktyget.
 
 Den sista sidan i formuläret får automatiskt knappen "Skicka" tillagd.
+
+Nedan ett exempel på hur det kan se ut under "Övriga inställningar" i HAJK Admin.
+
+![Skärmbild 2022-03-23 085625](https://user-images.githubusercontent.com/54808837/159651193-c3b53e42-6752-4cf6-9816-4c40be08071f.png)
+.
