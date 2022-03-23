@@ -8,7 +8,7 @@ Formuläret som användaren klickar sig igenom kan bestå av en eller flera sido
 
 
 ## Administration
-Som grund till formuläret används en av de redigeringstjänster som man sätter upp separat i editeringspluginet. Läs mer i avsnittet för editering för dokumentation av detta.
+Som grund till formuläret används en av de redigeringstjänster som man sätter upp separat i editeringspluginet. Läs mer i avsnittet för [Editering](https://github.com/hajkmap/Hajk/wiki/Editering) för dokumentation av detta.
 
 Här nedan förklaras de plugin-specifika inställningar som ställs in i HAJK:s administrationsgränsnitt.
 #### Visa tacksida
