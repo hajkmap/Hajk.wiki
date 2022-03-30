@@ -1,4 +1,4 @@
-# InfoDialog plugin (MapClickViewer)
+# InfoDialog plugin
 
 ## Summary
 Use this plugin to display an informative dialog to the user. 
