@@ -3,9 +3,9 @@
 | ------------- | --------- | --------- |
 | [Bokmärken](https://github.com/hajkmap/Hajk/wiki/Bokm%C3%A4rken) | 3.7.0-rc1 | 2021-09-08 |
 | [Cookies in HAJK](https://github.com/hajkmap/Hajk/wiki/Cookies-in-HAJK) | 3.x.x | 2022-02-02 |
-| [Dokumenthanterare (ÖP)](https://github.com/hajkmap/Hajk/wiki/Dokumenthanterare-(%C3%96P)) | 3.x.x | 2022-03-23 |
-| [Dokumenthanterare 2.0](https://github.com/hajkmap/Hajk/wiki/Dokumenthanterare-2.0) | 3.x.x | 2021-06-28 |
-| [Editering](https://github.com/hajkmap/Hajk/wiki/Editering) | 3.x.x | 2022-03-23 |
+| [Dokumenthanterare (ÖP)](https://github.com/hajkmap/Hajk/wiki/Dokumenthanterare-(%C3%96P)) | 3.x.x | 2022-03-30 |
+| [Dokumenthanterare 2.0](https://github.com/hajkmap/Hajk/wiki/Dokumenthanterare-2.0) | 3.x.x | 2022-03-30 |
+| [Editering](https://github.com/hajkmap/Hajk/wiki/Editering) | 3.x.x | 2022-03-30 |
 | [Experimental features](https://github.com/hajkmap/Hajk/wiki/Experimental-features) | 3.x.x | 2020-08-27 |
 | [Geoserver Tips och Trix](https://github.com/hajkmap/Hajk/wiki/Geoserver-Tips-och-Trix) | 3.x.x | 2022-01-05 |
 | [GeoSuite Export](https://github.com/hajkmap/Hajk/wiki/GeoSuite-Export) | 3.x.x | 2021-12-16 |
@@ -27,7 +27,7 @@
 | [Snabbval](https://github.com/hajkmap/Hajk/wiki/Snabbval) | 3.x.x | 2020-11-24 |
 | [Sök](https://github.com/hajkmap/Hajk/wiki/S%C3%B6k) | 3.x.x | 2021-08-26 |
 | [Tidslinje](https://github.com/hajkmap/Hajk/wiki/Tidslinje) | 3.x.x | 2021-05-20 |
-| [Tyck till](https://github.com/hajkmap/Hajk/wiki/Tyck-till) | 3.x.x | 2022-03-22 |
+| [Tyck till](https://github.com/hajkmap/Hajk/wiki/Tyck-till) | 3.x.x | 2022-03-30 |
 | [Useful links for developers](https://github.com/hajkmap/Hajk/wiki/Useful-links-for-developers) | 3.x.x | 2019-11-29 |
 | [Utskrift (aktuell version)](https://github.com/hajkmap/Hajk/wiki/Utskrift-(aktuell-version)) | 3.x.x | 2021-06-10 |
 | [Utskrift (tidigare version)](https://github.com/hajkmap/Hajk/wiki/Utskrift-(tidigare-version)) | 3.x.x | 2021-06-10 |
