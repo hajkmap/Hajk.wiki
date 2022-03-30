@@ -1,5 +1,5 @@
 
-Funktionen för editering används för att redigera och skapa objekt i fördefinierade redigeringstjänster. Via redigeringstjänsten sparas objekten ner till en databas. Verktyget låter användaren på ett enkelt sätt skapa och uppdatera information i olika kartlager.
+Verktyget för editering _(Edit)_ används för att redigera och skapa objekt i fördefinierade redigeringstjänster. Via redigeringstjänsten sparas objekten ner till en databas. Verktyget låter användaren på ett enkelt sätt skapa och uppdatera information i olika kartlager.
 
 ## Användargränssnitt
 Användaren väljer först vilket lager som ska redigeras längst ner i fönstret. Därefter kan man välja att skapa nya objekt eller redigera befintliga. 
