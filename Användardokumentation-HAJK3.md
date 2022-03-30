@@ -10,7 +10,7 @@
 | [Geoserver Tips och Trix](https://github.com/hajkmap/Hajk/wiki/Geoserver-Tips-och-Trix) | 3.x.x | 2022-01-05 |
 | [GeoSuite Export](https://github.com/hajkmap/Hajk/wiki/GeoSuite-Export) | 3.x.x | 2021-12-16 |
 | [Google Street View](https://github.com/hajkmap/Hajk/wiki/Google-Street-View) | 3.x.x | 2020-11-24 |
-| [InfoDialog plugin](https://github.com/hajkmap/Hajk/wiki/InfoDialog-plugin) | 3.9.0-rc1 | 2022-03-30 |
+| [InfoDialog plugin](https://github.com/hajkmap/Hajk/wiki/InfoDialog-plugin) | 3.9.0-rc1 | 2022-03-09 |
 | [Infoklick](https://github.com/hajkmap/Hajk/wiki/Infoklick) | 3.x.x | 2021-04-20 |
 | [Installation guide](https://github.com/hajkmap/Hajk/wiki/Installation-guide-(for-pre-packaged-releases)) | 3.x.x | 2021-06-09 |
 | [Kartinställningar](https://github.com/hajkmap/Hajk/wiki/Kartinst%C3%A4llningar) | 3.8.0 | 2022-02-14 |
