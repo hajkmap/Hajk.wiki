@@ -1,4 +1,4 @@
-Dokumenthanterare 2.0 är ett plugin som används för att visa större mängder text i HAJK. Primär användning idag är för översiktsplaner men det skulle kunna användas för valfri textmängd.
+Dokumenthanterare 2.0 _(DocumentHandler)_ är ett plugin som används för att visa större mängder text i HAJK. Primär användning idag är för översiktsplaner men det skulle kunna användas för valfri textmängd.
 
 Dokumenten tillverkas och konfigureras separat i fliken Dokumenthanterare 2.0. Dokumenten är fristående och kan användas i flera kartor.
 
