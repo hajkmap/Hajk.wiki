@@ -1,4 +1,4 @@
-**OBS! Denna version av dokumenthanteraren kommer inte att stödjas framöver. Vänligen använd den nya versionen [Dokumenthanterare 2.0](https://github.com/hajkmap/Hajk/wiki/Dokumenthanterare-2.0) istället.**
+_**OBS! Denna version av dokumenthanteraren kommer inte att stödjas framöver. Vänligen använd den nya versionen [Dokumenthanterare 2.0](https://github.com/hajkmap/Hajk/wiki/Dokumenthanterare-2.0) istället.**_
 
 Dokumenthanteraren _(Informative)_ är ursprungligen utvecklad för Uddevalla kommuns behov, men sedan vidareutvecklad av andra "HAJK-kommuner". Den är främst avsedd att fungera för översiktsplaner eller liknande tillämpningar. Det är det möjligt att lägga till utförliga texter och koppla dessa till ett kartbokmärke. Det går att skapa flera dokument, men en karta kan endast ha ett dokument. Det finns en nyare dokumenthanterare (2.0) som innehåller fler och bättre funktioner jämfört med den här äldre varianten. 
 
