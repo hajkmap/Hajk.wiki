@@ -2,6 +2,8 @@
 <details>
   <summary>Konfigurera AD-koppling</summary>
 
+Nedan följer en kort redogörelse på hur man sätter upp en AD-koppling i en **Node-uppsättning**, så att vissa lager filtreras, beroende på grupptillhörighet. 
+
 **1. Sätt upp en lastbalanserare eller proxy framför Hajk som autentiserar användaren och lägger på en header med användarnamnet**
 
 Det här är en absolut grundläggande förutsättning: Hajk-backenden behöver få in ett användarnamn från någon komponent i uppsättningen. _Användarnamnet ska skickas på varje request_, som en header. Standardnamnet på headern är X-Control-Header. Värdet som skickas ska vara användarens _sAMAccountName_.
