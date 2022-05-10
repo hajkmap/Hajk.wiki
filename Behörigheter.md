@@ -1,4 +1,6 @@
-# Konfigurera AD-koppling
+## Konfigurera AD-koppling
+<details>
+  <summary>Konfigurera AD-koppling</summary>
 
 **1. Sätt upp en lastbalanserare eller proxy framför Hajk som autentiserar användaren och lägger på en header med användarnamnet**
 
@@ -42,3 +44,4 @@ Motsvarande finns som sagt för lager:
 ![image](https://user-images.githubusercontent.com/54808837/167607508-07f2ca44-ed57-425a-a940-2b6e07940ef4.png)
 
 Det finns motsvarande för Redigeringstjänster, Söktjänster och Verktyg också. Leta efter rutan _Tillträde_.
+</details>
