@@ -36,6 +36,7 @@ Det görs genom att man generellt anger en kommaseparerad lista (med AD-gruppnam
 ![image](https://user-images.githubusercontent.com/54808837/167607295-dca33b34-7a00-45a4-a239-0366f3a73506.png)
  
 Motsvarande finns som sagt för lager:
- 
+
+![image](https://user-images.githubusercontent.com/54808837/167607508-07f2ca44-ed57-425a-a940-2b6e07940ef4.png)
 
 Det finns motsvarande för Redigeringstjänster, Söktjänster och Verktyg också. Leta efter rutan _Tillträde_.
