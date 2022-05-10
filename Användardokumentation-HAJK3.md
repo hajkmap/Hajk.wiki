@@ -1,6 +1,7 @@
 ## Status på dokumentationen
 | Kapitel | Version | Reviderad |
 | ------------- | --------- | --------- |
+| [Behörigheter](https://github.com/hajkmap/Hajk/wiki/Beh%C3%B6righeter) | 3.x.x | 2022-05-10 |
 | [Bokmärken](https://github.com/hajkmap/Hajk/wiki/Bokm%C3%A4rken) | 3.7.0-rc1 | 2021-09-08 |
 | [Cookies in HAJK](https://github.com/hajkmap/Hajk/wiki/Cookies-in-HAJK) | 3.x.x | 2022-02-02 |
 | [Dokumenthanterare (ÖP)](https://github.com/hajkmap/Hajk/wiki/Dokumenthanterare-(%C3%96P)) | 3.x.x | 2022-03-30 |
