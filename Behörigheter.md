@@ -1,6 +1,5 @@
 ## Konfigurera AD-koppling
-<details>
-  <summary>Konfigurera AD-koppling</summary>
+Konfigurera AD-koppling
 
 Nedan följer en kort redogörelse på hur man sätter upp en AD-koppling i en **Node-uppsättning**, så att vissa lager filtreras, beroende på grupptillhörighet. 
 
@@ -46,4 +45,3 @@ Motsvarande finns som sagt för lager:
 ![image](https://user-images.githubusercontent.com/54808837/167607508-07f2ca44-ed57-425a-a940-2b6e07940ef4.png)
 
 Det finns motsvarande för Redigeringstjänster, Söktjänster och Verktyg också. Leta efter rutan _Tillträde_.
-</details>
