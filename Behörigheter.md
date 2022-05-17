@@ -1,5 +1,4 @@
 ## Konfigurera AD-koppling
-Konfigurera AD-koppling
 
 Nedan följer en kort redogörelse på hur man sätter upp en AD-koppling i en **Node-uppsättning**, så att vissa lager filtreras, beroende på grupptillhörighet. 
 
