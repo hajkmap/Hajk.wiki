@@ -36,7 +36,12 @@ _[INFO] service.auth - AD_LOOKUP_ACTIVE is set to 'false' in .env. Not enabling 
 
 Nu när Backend får in ett användarnamn och kan slå upp grupptillhörigheterna direkt i LDAP så är vi redo att börja låsa ut kartor/lager/verktyg. 
 
-Det görs genom att man generellt anger en kommaseparerad lista (med AD-gruppnamnen) på de delar av Hajk som man vill låsa. Så här begränsar vi åtkomst till hela kartor:
+Det görs genom att man generellt anger en kommaseparerad lista (med AD-gruppnamnen) på de delar av Hajk som man vill låsa. För att dessa fält ska synas i Admin UI behöver följande sättas till true:
+    _"authentication_active": true_
+
+Du hittar [raden i config.json](https://github.com/hajkmap/Hajk/blob/f297e04dcea4378a0391d5e9cd78c8304ba5613e/new-admin/public/config.json#L44).
+
+Så här begränsar vi åtkomst till hela kartor:
 
 ![image](https://user-images.githubusercontent.com/54808837/167607295-dca33b34-7a00-45a4-a239-0366f3a73506.png)
  
