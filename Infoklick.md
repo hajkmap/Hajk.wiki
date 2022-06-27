@@ -19,12 +19,31 @@ och resulterar i följande ut till användaren:
 
 > Postnummer: 123 45
 
-Det är möjligt att **endast visa en viss text om ett visst värde finns**. Till det använder man if-syntaxen, enligt nedan:
+### Visa text endast om villkor uppfylls (if, if not)
+Det är möjligt att använda sig av if-satser för att **endast visa en viss text om ett visst villkor uppfylls**. Några exempel:
 
 ```
 Den här texten visas alltid.
-{{if {anll_id1}}}Den här texten visas bara om anll_id1 har ett värde.{{/if}}
-{{if {anll_id1}="foobar"}}Den här texten visas bara om anll_id1s värde är "foobar".{{/if}}
+
+{{if {foo}}}Den här texten visas bara om attributet "foo" har ett värde.{{/if}}
+{{if {foo}="bar"}}Den här texten visas bara om "foo"s värde är "bar".{{/if}}
+{{if {foo}=bar}}Den här texten visas bara om "foo"s värde är "bar". (Dvs samma som ovan, citattecken runt textsträngar är valfria.){{/if}}
+{{if {foo}={anotherFoo}}}Den här texten visas bara om "foo" och "anotherFoo" har samma värde.{{/if}}
+
+// OBS: "!=" är tillgängligt från Hajk 3.11 och senare
+{{if {foo}!="bar"}}Den här texten visas bara om "foo"s värde INTE är "bar".{{/if}}
+{{if {foo}!=bar}}Den här texten visas bara om "foo"s värde INTE är "bar". (Dvs samma som ovan, citattecken runt textsträngar är valfria.){{/if}}
+{{if {foo}!={anotherFoo}}}Den här texten visas bara om "foo" och "anotherFoo" INTE har samma värde.{{/if}}
+```
+
+Det går utmärkt att texten som ska visas om villkoret uppfylls innehåller HTML, MarkDown och/eller andra attributvärden. Ett exempel:
+
+```
+{{if {foo}={anotherFoo}}}
+_Värdet på foo är samma som på anotherFoo._
+Det är <span style="color: red;">värt att påpeka</span>.
+Det kan dessutom vara bra att veta att foo är {foo} och anotherFoo är {anotherFoo}.
+{{/if}}
 ```
 
 ### Formatering
