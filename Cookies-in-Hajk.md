@@ -17,6 +17,7 @@ OBS! The table below is not complete
 | Anchor | ? | ? | ? | ? | ?  | |
 | Announcement | Notiser | shownAnnouncementIds | LocalStorage | Required | OK  | Ensures that we don't show duplicate announcements in the UI |
 | App (generic) | Färgtema | userPreferredColorScheme | LocalStorage | Functional | OK  | Implemented 2022-08-08, Rel 3.11 |
+| App (generic) | Redan visade dialogrutor | plugin.{uniqueIdentifier}.alreadyShown | LocalStorage | Required | OK  | Used by dialog window plugins. Some dialog windows should only be shown once (e.g. some welcome information). This cookie ensures that it is possible to achieve that functionality.  |
 | Bookmarks | ? | ? | ? | ? | ?  | |
 | Buffer | ? | ? | ? | ? | ?  | |
 | Collector | ? | ? | ? | ? | ?  | |
