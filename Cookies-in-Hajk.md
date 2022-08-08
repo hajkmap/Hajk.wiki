@@ -41,7 +41,8 @@ OBS! The table below is not complete
 | Measure | ? | ? | ? | ? | ?  | |
 | Print | Utskrift | N/A | N/A | N/A | N/A  | No settings at this moment |
 | Routing | ? | ? | ? | ? | ?  | |
-| Search | Sök | map_options_[map_1] | LocalStorage | Functional | OK | Implemented 2022-02-02, Rel 3.9 |
+| Search | Sökinställningar | map_options_{mapName} | LocalStorage | Functional | OK | Implemented 2022-02-02, Rel 3.9 |
+| Sketch | Ritytor | map_options_{mapName} | LocalStorage | Functional | OK | Stores the drawings made in Sketch between sessions. Allows user to restore previously saved drawings. |
 | StreetView | ? | ? | ? | 3rd Part | ?  | |
 | Suggest | ? | ? | ? | ? | ?  | |
 | TimeSlider | ? | ? | ? | ? | ?  | |
