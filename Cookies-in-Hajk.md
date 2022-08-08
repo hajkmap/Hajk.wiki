@@ -36,6 +36,7 @@ OBS! The table below is not complete
 | Introduction | Introduktion | introductionShown | LocalStorage | Functional | OK | Implemented 2022-02-02, Rel 3.9 |
 | LayerSwitcher | ? | ? | ? | ? | ?  | |
 | Location | ? | ? | ? | 3rd Part | ?  | |
+| MapClickViewer | Infoclick | showKeyboardNavigationHint | LocalStorage | Functional | OK  | Determines whether to show the info about possible keyboard navigation (without this, the info will be visible all the time) |
 | Measure | ? | ? | ? | ? | ?  | |
 | Print | Utskrift | N/A | N/A | N/A | N/A  | No settings at this moment |
 | Routing | ? | ? | ? | ? | ?  | |
