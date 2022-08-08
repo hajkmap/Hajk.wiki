@@ -15,6 +15,7 @@ OBS! The table below is not complete
 | Component / Plugin | Common Name | Key Name | Storage | Type | Status | Comment |
 |--------------------|---------------|----------|---------|------|---------|---------|
 | Anchor | ? | ? | ? | ? | ?  | |
+| Announcement | Notiser | shownAnnouncementIds | LocalStorage | Required | OK  | Ensures that we don't show duplicate announcements in the UI |
 | App (generic) | Färgtema | userPreferredColorScheme | LocalStorage | Functional | OK  | Implemented 2022-08-08, Rel 3.11 |
 | Bookmarks | ? | ? | ? | ? | ?  | |
 | Buffer | ? | ? | ? | ? | ?  | |
