@@ -30,4 +30,20 @@ Längre ner kan man ange det attributfält som ska användas vid sökningen, det
 
 Klicka på **Spara** när du är nöjd.
 
+## Mer om visningsfält och kort visningsfält
+När en söktjänst sätts upp är det viktigt att förstå hur de olika inställningarna påverkar Hajks grässnitt. Därför går vi nedan igenom ett exempel.
+
+Utgångsläget är att vi ställer in att **ett lager ska ha tre visningsfält samt ett kort visningsfält**:
+![Skärmavbild 2022-08-30 kl  10 32 25](https://user-images.githubusercontent.com/110222/187389934-0c55b31e-545c-4771-97a6-82423679ae7a.png)
+
+Kort visningsfält kommer att **visas i kartan intill sökresultatet i ett tidigt läge**, vilket förutsätter att inställningen __Rita ut alla sökträffar i kartan automatiskt__ är aktivt för den valda kartan (detta ställs in i inställningarna för Sökverktyget under respektive karta).
+
+När resultatlistan visas i listvyn (dvs med samtliga träffar synliga - ej detaljvy för en träff) kommer användaren kunna **se de korta visningsfälten i kartan** samtidigt som **de vanliga visningsfälten kommer utgöra etiketterna i resultatlistan**:
+
+![Skärmavbild 2022-08-30 kl  10 28 47](https://user-images.githubusercontent.com/110222/187391017-4637893d-05ce-4f38-84a3-5c2652cd2563.png)
+
+Om användaren väljer att klicka sig in på ett resultat så kommer etiketten i kartan för det valda sökresultatet att omvandlas från kort visningsfält till att istället visa de "vanliga", långa, visningsfälten:
+![Skärmavbild 2022-08-30 kl  10 30 54](https://user-images.githubusercontent.com/110222/187391299-2c541024-a45d-458f-88a9-b2c51f42031b.png)
+
+Med hjälp av dessa två inställningar kan man bygga mycket anpassade kartor med hög flexibilitet av vad som visas eller döljs för användaren, utifrån behoven för respektive karta och lager.
 </details>
