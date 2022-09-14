@@ -8,7 +8,7 @@
 | [Dokumenthanterare 2.0](https://github.com/hajkmap/Hajk/wiki/Dokumenthanterare-2.0) | 3.x.x | 2022-03-30 |
 | [Editering](https://github.com/hajkmap/Hajk/wiki/Editering) | 3.x.x | 2022-03-30 |
 | [Experimental features](https://github.com/hajkmap/Hajk/wiki/Experimental-features) | 3.x.x | 2020-08-27 |
-| [Geoserver Tips och Trix](https://github.com/hajkmap/Hajk/wiki/Geoserver-Tips-och-Trix) | 3.x.x | 2022-01-05 |
+| [Geoserver Tips och Trix](https://github.com/hajkmap/Hajk/wiki/Geoserver-Tips-och-Trix) | 3.x.x | 2022-09-14 |
 | [GeoSuite Export](https://github.com/hajkmap/Hajk/wiki/GeoSuite-Export) | 3.x.x | 2021-12-16 |
 | [Google Street View](https://github.com/hajkmap/Hajk/wiki/Google-Street-View) | 3.x.x | 2020-11-24 |
 | [InfoDialog plugin](https://github.com/hajkmap/Hajk/wiki/InfoDialog-plugin) | 3.9.0-rc1 | 2022-03-09 |
