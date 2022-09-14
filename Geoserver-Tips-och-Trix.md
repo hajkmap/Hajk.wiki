@@ -9,10 +9,13 @@ Geoserver är en av möjliga plattformar för HAJK.
 
 _**Notera:**_ Innan detta görs, bör man förstås ha tillgång till en backup av stilfilerna i produktionsmiljön, ifall något skulle gå snett.
 
-	1. Öppna Windows uforskare eller CMD-fönstret i utvecklingsmiljön. Kopiera önskade Geoserver stilfiler (sld- **och** xml- samt ev pngfiler) från katalogen geoserver_data\styles till motsvarande katalog i produktionsmiljön.
-	2. Starta om Geoserver i produktionsmiljön, t ex genom Apache-servicen (om denna används)
-	3. Nu ska dessa styles synas i användargränssnittet och fungera i Geoserver i produktionsmiljön
-	4. Koppla stilarna till resp lager (publicering) om detta inte gjorts tidigare. Detta måste fortfarande göras manuellt genom geoservers användargränssnitt
+1. Öppna Windows uforskare eller CMD-fönstret i utvecklingsmiljön samt i produktionsmiljön.
+2. Kopiera önskade Geoserver stilfiler (sld- **och** xml- samt ev pngfiler) från katalogen 
+   geoserver_data\styles till motsvarande katalog i produktionsmiljön.
+3. Starta om Geoserver i produktionsmiljön, t ex genom Apache-servicen (om denna används)
+4. Nu ska dessa styles synas i användargränssnittet och fungera i Geoserver i produktionsmiljön
+5. Koppla stilarna till resp lager (publicering) om detta inte gjorts tidigare. 
+   (Detta måste fortfarande göras manuellt genom Geoservers användargränssnitt).
 
 
 ## Fler tips ##
