@@ -46,6 +46,19 @@ Det kan dessutom vara bra att veta att foo är {foo} och anotherFoo är {another
 {{/if}}
 ```
 
+### Värden från click (v3.11+)
+
+När man klickar i kartan sparas viss information som sedan kan användas i infoclick.
+Ett användningsområde kan tex vara när du vill länka till en annan instans av Hajk.
+Dessa värden går att formatera precis som du kan göra med värden från databasen.
+
+```
+{click:x}
+{click:y}
+{click:zoom}
+```
+
+
 ### Formatering
 
 Formateringen av text som visas för användaren görs med hjälp av Markdown (rekommenderat tillvägagångssätt) eller HTML.
@@ -67,7 +80,8 @@ Dessutom finns stöd för **tabeller**, de skapas så här:
 
 För ett längre exempel som kan användas rakt av i Hajk, se Appendix A.
 
-#### Hajk-specifika Markdown-filter och formateringsfunktioner
+
+### Hajk-specifika Markdown-filter och formateringsfunktioner
 
 #### roundToDecimals
 
@@ -80,6 +94,18 @@ value = '45.32465456'
 `{value|roundToDecimals(2)}`
 
 Resultat: 45,32
+
+---
+
+#### multiplyBy (v3.11)
+
+Beskrivning: Multiplicerar värdet. Use case: 0.08 meter görs om till 8 meter.
+
+Exempel:
+
+`{'0.08'|multiplyBy(100)}`
+
+Resultat: 8
 
 ---
 
@@ -353,6 +379,20 @@ value = ' padded string '
 `{value|trim}`
 
 Resultat: 'padded string'
+
+---
+
+#### toProjection (v3.11+)
+
+Beskrivning: Returnerar x eller y i efterfrågan projektion.
+
+Exempel:
+
+`{'166198.59821362677'|toProjection('x','xproperty', 'yproperty','EPSG:4326', 4)}`
+
+Resultat: 12.2675 (med 4:a decimaler..)
+
+_parameters: xOrY, xProp, yProp, targetProjection, numDecimals = 4_
 
 ---
 
