@@ -344,7 +344,7 @@ Beskrivning: Gör första bokstaven i texten till versal.
 
 Exempel:
 
-value = 'testing'
+value = 'testing' 
 
 `{value|capitalize}`
 
@@ -354,13 +354,13 @@ Resultat: Testing
 
 #### substr
 
-Beskrivning: Returnerar specificerad del av texten.
+Beskrivning: Returnerar specificerad del av texten. De båda parametrarna är **start** och **längd** för strängen som ska plockas ut.
 
 Exempel:
 
-value = 'abcdef'
+value = 'abcdef' 
 
-`{value|substr(2,4)}`
+`{value|substr(2,4)}` (start index 2, längd 4 tecken)
 
 Resultat: cdef
 
@@ -368,13 +368,13 @@ Resultat: cdef
 
 #### substring
 
-Beskrivning: Returnerar specificerad del av texten.
+Beskrivning: Returnerar specificerad del av texten. De båda parametrarna är **start** och **slut** för strängen som ska plockas ut.
 
 Exempel:
 
-value = 'abcdef'
+value = 'abcdef' 
 
-`{value|substring(2,4)}`
+`{value|substring(2,4)}` (start index 2, slut index 4)
 
 Resultat: cd
 
