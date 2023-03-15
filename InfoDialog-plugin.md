@@ -9,6 +9,25 @@ This allows for a number of use cases, such as help boxes, what's new-boxes, or 
 
 The contents of the dialog can be written using MarkDown or HTML (when the `useLegacyRenderer` flag is enabled).
 
+## Available options
+The following properties are valid for the `options` property. Refer to these to see what's available, then go to the next paragraph for a complete configuration example.
+
+```js
+allowDangerousHtml: boolean // Set to true to allow HTML inside MD
+buttonText: string // Text on the close dialog button
+description: string // Longer description, shown below title in widget buttons
+headerText: null | string // Shown as a head inside the dialog
+icon: string // See MUI Icons for valid icon names
+name: string // a-z only, no other characters allowed - used as a unique identifier
+showOnlyOnce: boolean // If true, user will see this dialog on start only once. Requires visibleAtStart===true.
+target: string // Valid values: "control" | "left" | "right" | "toolbar"
+text: string // Markdown and/or HTML, if allowDangerousHtml is true
+title: string // Main title, shown in button that opens the dialog
+useLegacyNonMarkdownRenderer: boolean
+visibleAtStart: boolean
+visibleForGroups: string[] // Array of string with valid AD group names, default empty means that anyone will is allowed to see this
+```
+
 ## Example configuration
 **This plugin must be configured by editing the JSON map configuration directly, due to limitations in current Admin UI.**
 
