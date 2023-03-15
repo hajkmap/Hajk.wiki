@@ -47,6 +47,7 @@ Please see comments for further explanation.
           "useLegacyNonMarkdownRenderer": false,
           "buttonText": "Ok, uppfattat!",
           "title": "Visa nyheter",
+          "description": "Texten under 'title' i knappen",
           "visibleAtStart": true,
           "showOnlyOnce": true,
           "visibleForGroups": []
