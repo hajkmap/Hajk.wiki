@@ -252,9 +252,9 @@ value = '2021-06-03T13:04:12Z'
 
 Resultat: 2021-06-04 13:04
 
----
-
 Notera: Negativt värde flyttar datumet bakåt
+
+---
 
 #### dateAddHours
 
@@ -268,9 +268,9 @@ value = '2021-06-03T13:04:12Z'
 
 Resultat: 2021-06-03 14:04
 
----
-
 Notera: Negativt värde flyttar tiden bakåt
+
+---
 
 #### formatNumber
 
