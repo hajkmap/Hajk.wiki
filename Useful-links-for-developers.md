@@ -46,3 +46,71 @@ Hajk's plugins are found in `new-client/src/plugins`.
 As Client is a React application, everything that gets rendered is a Component. Both Core and the different Plugins consist of Components. 
 
 A Component (whether being part of Core or Plugin) will often consist of several more Components, which is a normal pattern for React components.
+
+# Practical matters
+## Debugging in VSCode
+Here's an example of `.vscode/launch.json` that allows you to set breakpoints and debug the three Hajk applications (Client, Admin and NodeJS Backend).
+
+```js
+{
+  // Use IntelliSense to learn about possible attributes.
+  // Hover to view descriptions of existing attributes.
+  // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Client in Firefox (ensure it's already running on 3000)",
+      "type": "firefox",
+      "request": "launch",
+      "reAttach": true,
+      "url": "http://localhost:3000",
+      "webRoot": "${workspaceFolder}",
+      "skipFiles": [
+        "<node_internals>/**",
+        "${workspaceFolder}/new-client/node_modules/**/*.js",
+        "${workspaceFolder}/new-client/node_modules/**",
+        "${workspaceFolder}/node_modules/**/*.js",
+        "${workspaceFolder}/node_modules/**"
+      ]
+    },
+    {
+      "name": "Admin in Firefox (ensure it's already running on 3001)",
+      "type": "firefox",
+      "request": "launch",
+      "reAttach": true,
+      "url": "http://localhost:3001",
+      "webRoot": "${workspaceRoot}",
+      "skipFiles": [
+        "<node_internals>/**",
+        "${workspaceFolder}/new-admin/node_modules/**/*.js",
+        "${workspaceFolder}/new-admin/node_modules/**",
+        "${workspaceFolder}/node_modules/**/*.js",
+        "${workspaceFolder}/node_modules/**"
+      ]
+    },
+    {
+      "name": "Backend (Start and attach debugger)",
+      "cwd": "${workspaceFolder}/new-backend",
+      "type": "node",
+      "request": "launch",
+      "runtimeExecutable": "${workspaceFolder}/new-backend/node_modules/nodemon/bin/nodemon.js",
+      "runtimeArgs": ["--inspect"],
+      "program": "server/index.js",
+      "restart": true,
+      "console": "integratedTerminal",
+      "internalConsoleOptions": "neverOpen",
+      "outputCapture": "std",
+      "skipFiles": [
+        "<node_internals>/**",
+        "${workspaceFolder}/new-backend/node_modules/**/*.js",
+        "${workspaceFolder}/new-backend/lib/**/*.js"
+      ],
+      "serverReadyAction": {
+        "pattern": "Launched on port ([0-9]+)",
+        "uriFormat": "http://localhost:%s",
+        "action": "openExternally"
+      }
+    }
+  ]
+}
+```
