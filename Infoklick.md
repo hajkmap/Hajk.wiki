@@ -165,6 +165,19 @@ value = 10.3
 Result: lessThan
 
 ---
+#### hasValue (v3.12+)
+
+Beskrivning: Om parametern har ett värde, returnera det första argumentet. Annars returnera det andra. Båda argumenten har default-värde av tom sträng, vilket gör det möjligt att hoppa över det andra argumentet och endast ange det som ska skrivas ut om värde finns.
+
+Exempel:
+
+value = 'A text string'
+
+`{value|hasValue('There is a value', Sorry, no value here.')}`
+
+Resultat: It has a value
+
+---
 
 #### equals
 
