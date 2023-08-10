@@ -83,18 +83,6 @@ För ett längre exempel som kan användas rakt av i Hajk, se Appendix A.
 
 ### Hajk-specifika Markdown-filter och formateringsfunktioner
 
-#### Använd attributnamn som argument till filter (v3.12+)
-
-Exempel:
-
-propName1 = NULL från db
-
-propName2 = "Fallback value from database!"
-
-`{propName1|fallback(propName2)|toUpper}`
-
-Resultat: "FALLBACK VALUE FROM DATABASE!"
-
 ---
 
 #### roundToDecimals
@@ -148,6 +136,18 @@ value = ''
 `{value|default('No value found')}`
 
 Resultat: No value found
+
+##### Tillägg sedan v3.12: Använd attributnamn som argument till filter
+
+Exempel:
+
+propName1 = NULL från db
+
+propName2 = "Fallback value from database!"
+
+`{propName1|fallback(propName2)|toUpper}`
+
+Resultat: "FALLBACK VALUE FROM DATABASE!"
 
 ---
 
