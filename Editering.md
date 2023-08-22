@@ -64,3 +64,36 @@ Notera att i äldre versioner av HAJK (3.6 och bakåt) finns möjlighet att bock
 **Geometrityper**
 
 Vid geometrityper ställer man in vilka geometrier som ska vara möjliga att rita in. De geometrityper man tillåter måste även databastabellen man skriver mot tillåta.
+
+### Förenklat editeringsläge
+Sedan Hajk 3.13 finns möjligheten att förenkla användarupplevelsen och endast tillåta så kallat "enkelt redigeringsläge". Se issue #1377 för beskrivning av funktionaliteten. 
+
+Nedan följer dokumentation av nödvändiga inställningar som måste göras direkt i JSON-filerna.
+
+De två nycklar som tillkommer är:
+- `simpleEditWorkflow`
+- `correspondingWMSLayerId`
+
+```jsonc
+// Example of how to setup the Edit plugin to use the new simple workflow for a certain source
+{
+      "type": "edit",
+      "index": 0,
+      "options": {
+        "target": "toolbar",
+        "instruction": "",
+        "activeServices": [
+          {
+            "id": "eb113d24-9704-9ac1-49d7-1a1244e1e23e", // corresponds to the ID in layers.json->wfstlayers
+            "visibleForGroups": [],
+            "simpleEditWorkflow": true, // This enables the simple workflow
+            "correspondingWMSLayerId": "ulh1ou" // Corresponds to the WMS layer that will
+             // be enabled automatically once user enables the edit sources. The ID is the same as in 
+             // layers.json->wmslayers
+          }
+        ],
+        "visibleAtStart": false,
+        "visibleForGroups": []
+      }
+    }
+```
