@@ -87,15 +87,24 @@ För ett längre exempel som kan användas rakt av i Hajk, se Appendix A.
 
 #### roundToDecimals
 
-Beskrivning: Avrundar ett tal till x antal decimaler.
+Beskrivning: Avrundar ett tal till x antal decimaler.  
+(v3.13+) Om value ibland är en sträng kan man ange att roundToDecimals tyst ska returnera value. 
 
-Exempel:
+_Exempel 1:_
 
 value = '45.32465456'
 
 `{value|roundToDecimals(2)}`
 
 Resultat: 45,32
+
+_Exempel 2: (v3.13+)_
+
+value = 'Not a number'
+
+`{value|roundToDecimals(2,1)}`
+
+Resultat: 'Not a number'
 
 ---
 
@@ -160,9 +169,44 @@ Example:
 
 value = 10.3
 
-`{value|lt(11, 'lessThan', 'greaterThan')}`
+`{value|lt('11', 'lessThan', 'greaterThan')}`
 
-Result: lessThan
+Result: 'lessThan'
+
+---
+#### gt - greaterThan (v3.13+)
+
+Description: If value is greater than the first argument return the second argument, otherwise return the third argument.
+The original value will be returned if the second or the third argument is an empty string.
+
+Example:
+
+value = 10.3
+
+`{value|gt('9.2', 'greaterThan', 'lessThan')}`
+
+Result: 'greaterThan'
+
+---
+#### naNToNum (v3.13+)
+
+Description: If value is NaN or undef returns num as a number, otherwise returns value
+
+_Example 1:_
+
+value = NaN
+
+`{value|naNToNum('-1000')}`
+
+Result: -1000
+
+_Example 2:_
+
+value = 10.3
+
+`{value|naNToNum('-1000')}`
+
+Result: 10.3
 
 ---
 #### hasValue (v3.12+)
