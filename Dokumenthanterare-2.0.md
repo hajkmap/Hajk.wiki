@@ -269,3 +269,22 @@ Exempel:
 ![lankar](https://user-images.githubusercontent.com/23458086/123642294-68e19000-d823-11eb-87ed-6a1ece4b699f.png)
 
 </details>
+
+## Använda en mappstruktur i för dokumenten
+
+<details>
+  <summary>Så här aktiverar du mappar i Dokumenthanteraren</summary>
+Sedan Hajk 3.13 finns det möjlighet att skapa en tydligare struktur bland dokumenten genom att använda mappar. För att aktivera funktionaliteten behöver du göra ett par ändringar i Admin UI:s inställningsfil, `config.json`. De nycklar som ska läggas till är följande:
+
+```json
+  "mapsettings": {
+    "url_folder_list": "/api/v2/informative/folderlist",
+    "use_document_folders": true
+  },
+  "documenthandler": {
+    "url_create_folder": "/api/v2/informative/createfolder",
+    "url_folder_list": "/api/v2/informative/folderlist",
+    "use_document_folders": true
+  }
+```
+</details>
