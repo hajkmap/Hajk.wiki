@@ -190,7 +190,7 @@ Result: 'greaterThan'
 ---
 #### naNToNum (v3.13+)
 
-Description: If value is NaN or undef returns num as a number, otherwise returns value
+Description: If value is NaN or undef returns argument as a number, otherwise returns value
 
 _Example 1:_
 
