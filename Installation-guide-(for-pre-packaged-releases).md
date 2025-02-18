@@ -60,7 +60,7 @@ Pre-requirements: Any OS, any web server
 1. Unpack the zip file
 1. Copy the contents of `hajk-v.4.0.0-simple` directory to your web server of choice
 1. Hajk is now available on the specified path/port of your web server (refer to your web server's setup)
-1. Administration: edit the `simpleMapConfig.json` and `simpleLayersConfig.json` to configure your map
+1. Administration: edit `simpleMapAndLayersConfig.json` to configure your map
 
 ## Fine-tuning your installation
 
@@ -74,7 +74,7 @@ One particularly nice feature of the Backend is the API explorer. It is availabl
 
 ### Simple edition
 
-The Simple edition does not contain the Admin and Backend applications, hence the post-install fine-tuning is limited to configuring the Client application and its layers. That can be done in the `layers.json` and `map_1.json` files.
+The Simple edition does not contain the Admin and Backend applications, hence the post-install fine-tuning is limited to configuring the Client application and its layers. That can be done in the `simpleMapAndLayersConfig.json ` file.
 
 ## Docker deployment
 
