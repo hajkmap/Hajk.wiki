@@ -58,6 +58,27 @@ Dessa värden går att formatera precis som du kan göra med värden från datab
 {click:zoom}
 ```
 
+### Göm trasiga länkar (v4.4+)
+Använd med varsamhet.
+
+```
+[Open document](document_url){link-check=true}
+```
+Optional. Det går att ange attributet link-check-fallback där du anger text som ska visas istället för en trasig länk:
+```
+[Open document](document_url){link-check=true link-check-fallback="Document not available"}
+```
+
+Exempel på renderad output efter att länkar har kontrollerats:
+
+```html
+<a href="https://brokenlink" link-check link-check-result="404">Im broken</a>
+<span class="link-check-fallback">Document not available</span>
+
+<a href="https://workinglink" link-check-result="200">Im Ok!</a>
+```
+
+Observera: den fungerande länken har fått `link-check` borttaget (vilket gör den synlig), medan den trasiga länken behåller det (vilket håller den dold via CSS). I link-check-result kan man se http result code.
 
 ### Formatering
 
