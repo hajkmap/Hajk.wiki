@@ -66,7 +66,7 @@ Använd med varsamhet.
 ```
 Optional. Det går att ange attributet link-check-fallback där du anger text som ska visas istället för en trasig länk:
 ```
-[Open document](document_url){link-check=true link-check-fallback="Document not available"}
+[Open document](document_url){link-check=true link-check-fallback='Document not available'}
 ```
 
 Exempel på renderad output efter att länkar har kontrollerats:
