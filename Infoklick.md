@@ -141,6 +141,18 @@ Resultat: 8
 
 ---
 
+#### divideBy (v4.5+)
+
+Beskrivning: Dividerar värdet. Motsvarigheten till multiplyBy. Use case: 1500 meter görs om till 1.5 kilometer. Division med 0 returnerar det ursprungliga värdet.
+
+Exempel:
+
+`{'1500'|divideBy(1000)}`
+
+Resultat: 1.5
+
+---
+
 #### replace
 
 Beskrivning: Ersätter alla förekomster av en stäng med en ny sträng.
@@ -209,6 +221,30 @@ value = 10.3
 Result: 'greaterThan'
 
 ---
+#### between (v4.5+)
+
+Beskrivning: Om värdet ligger mellan första och andra argumentet (gränserna inräknade) returneras tredje argumentet, annars det fjärde.
+Det ursprungliga värdet returneras om tredje eller fjärde argumentet saknas, eller om värdet inte är ett tal.
+Negativa tal och decimaltal som gränser måste skrivas inom citattecken, t.ex. `'-5'` och `'0.5'`.
+
+_Exempel 1:_
+
+value = '3'
+
+`{value|between(0, 10, 'Shallow', 'Deep')}`
+
+Resultat: Shallow
+
+_Exempel 2:_
+
+value = '-2'
+
+`{value|between('-5', '0.5', 'Near freezing', 'Other')}`
+
+Resultat: Near freezing
+
+---
+
 #### naNToNum (v3.13+)
 
 Description: If value is NaN or undef returns argument as a number, otherwise returns value
@@ -269,6 +305,56 @@ value = 'false'
 `{value|notEquals('true', 'This value is not true', 'This value is true')}`
 
 Resultat: This value is not true
+
+---
+
+#### startsWith (v4.5+)
+
+Beskrivning: Om värdet börjar med funktionens första argument returneras det andra argumentet, annars det tredje. Saknas andra eller tredje argumentet returneras det ursprungliga värdet. Skillnad görs på versaler och gemener.
+
+Exempel:
+
+value = 'https://example.com'
+
+`{value|startsWith('https', 'Secure', 'Not secure')}`
+
+Resultat: Secure
+
+---
+
+#### endsWith (v4.5+)
+
+Beskrivning: Om värdet slutar med funktionens första argument returneras det andra argumentet, annars det tredje. Saknas andra eller tredje argumentet returneras det ursprungliga värdet. Skillnad görs på versaler och gemener.
+
+Exempel:
+
+value = 'document-2024.pdf'
+
+`{value|endsWith('.pdf', 'PDF document', 'Other file')}`
+
+Resultat: PDF document
+
+---
+
+#### contains (v4.5+)
+
+Beskrivning: Om värdet innehåller funktionens första argument returneras det andra argumentet, annars det tredje. Saknas andra eller tredje argumentet returneras det ursprungliga värdet. Skillnad görs på versaler och gemener, använd `toLower` först om det inte ska spela roll.
+
+_Exempel 1:_
+
+value = 'Vägen är stängd'
+
+`{value|contains('stängd', 'Closed', 'Open')}`
+
+Resultat: Closed
+
+_Exempel 2:_
+
+value = 'Stängd'
+
+`{value|toLower|contains('stängd', 'Closed', 'Open')}`
+
+Resultat: Closed
 
 ---
 
@@ -350,6 +436,42 @@ Notera: Negativt värde flyttar tiden bakåt
 
 ---
 
+#### year (v4.5+)
+
+Beskrivning: Returnerar årtalet från ett datum. Fungerar med samma datumformat som `date`, även `20210603`.
+
+Exempel:
+
+value = '2021-06-03T13:04:12Z'
+
+`{value|year}`
+
+Resultat: 2021
+
+---
+
+#### age (v4.5+)
+
+Beskrivning: Visar hur länge sedan (eller hur länge tills) ett datum är, på webbläsarens språk. Som standard används den största hela enheten av år, månader, dagar, timmar och minuter. Ange en enhet för att alltid använda den: `'years'`, `'months'`, `'days'`, `'hours'` eller `'minutes'`.
+
+_Exempel 1:_ (dagens datum är 2026-11-26)
+
+value = '2026-11-23'
+
+`{value|age}`
+
+Resultat: för 3 dagar sedan
+
+_Exempel 2:_ (dagens datum är 2026-11-26)
+
+value = '1979-12-01'
+
+`{value|age('years')}`
+
+Resultat: för 46 år sedan
+
+---
+
 #### formatNumber
 
 Beskrivning: Lokal formatering av numret. Tusenseparator osv.
@@ -361,6 +483,61 @@ value = '98000'
 `{value|formatNumber}`
 
 Resultat: 98 000
+
+---
+
+#### formatArea (v4.5+)
+
+Beskrivning: Formaterar en yta i kvadratmeter med lämplig enhet och lokal formatering. Under 10 000 m² visas m², under 1 000 000 m² hektar (ha) och däröver km².
+Ange en enhet (`'m2'`, `'ha'` eller `'km2'`) för att alltid använda den, och antal decimaler som andra argument (standard 2).
+Notera: från 100 ha visas ytan i km². Använd `formatArea('ha')` för att alltid visa hektar.
+
+_Exempel 1:_
+
+value = '12500'
+
+`{value|formatArea}`
+
+Resultat: 1,25 ha
+
+_Exempel 2:_
+
+value = '12500'
+
+`{value|formatArea('m2', 0)}`
+
+Resultat: 12 500 m²
+
+_Exempel 3:_
+
+value = '1500000'
+
+`{value|formatArea('ha')}`
+
+Resultat: 150 ha
+
+---
+
+#### formatLength (v4.5+)
+
+Beskrivning: Formaterar en längd i meter med lämplig enhet och lokal formatering. Under 1 000 m visas m, däröver km.
+Ange en enhet (`'m'` eller `'km'`) för att alltid använda den, och antal decimaler som andra argument (standard 2).
+
+_Exempel 1:_
+
+value = '1500'
+
+`{value|formatLength}`
+
+Resultat: 1,5 km
+
+_Exempel 2:_
+
+value = '1500'
+
+`{value|formatLength('m', 0)}`
+
+Resultat: 1 500 m
 
 ---
 
@@ -458,6 +635,28 @@ Resultat: cd
 
 ---
 
+#### truncate (v4.5+)
+
+Beskrivning: Kortar texten till angivet antal tecken och lägger till `…`. Ange en egen avslutning som andra argument. Kortare texter returneras oförändrade.
+
+_Exempel 1:_
+
+value = 'Lorem ipsum dolor sit amet'
+
+`{value|truncate(20)}`
+
+Resultat: Lorem ipsum dolor si…
+
+_Exempel 2:_
+
+value = 'Lorem ipsum dolor sit amet'
+
+`{value|truncate(20, '...')}`
+
+Resultat: Lorem ipsum dolor si...
+
+---
+
 #### left
 
 Beskrivning: Returnerar allt till vänster om specificerad text.
@@ -484,6 +683,29 @@ Resultat: useful
 
 ---
 
+#### split (v4.5+)
+
+Beskrivning: Delar texten vid angiven avgränsare och returnerar delen på angiven position, räknat från 0. Utan position returneras första delen.
+Ett negativt index räknas från slutet och måste skrivas inom citattecken, t.ex. `'-1'` för sista delen. Finns ingen del på positionen returneras en tom sträng, vilket kan kombineras med `default`.
+
+_Exempel 1:_
+
+value = 'a.b.c'
+
+`{value|split('.', 1)}`
+
+Resultat: b
+
+_Exempel 2:_
+
+value = 'a.b.c'
+
+`{value|split('.', '-1')}`
+
+Resultat: c
+
+---
+
 #### trim
 
 Beskrivning: Rensa bort mellanslag etc från början och slutet av texten.
@@ -495,6 +717,21 @@ value = ' padded string '
 `{value|trim}`
 
 Resultat: 'padded string'
+
+---
+
+#### urlEncode (v4.5+)
+
+Beskrivning: Kodar värdet så att det kan användas i en länk, t.ex. som sökparameter. Mellanslag, `&`, `/`, `?` m.m. kodas.
+Notera: fungerar i absoluta länkar (som börjar med `http://` eller `https://`). I relativa länkar kodas värdet två gånger.
+
+Exempel:
+
+value = 'Kungsgatan 1 & 3'
+
+`[Sök](https://example.com/search?q={value|urlEncode})`
+
+Resultat: en länk till https://example.com/search?q=Kungsgatan%201%20%26%203
 
 ---
 
